@@ -1,0 +1,39 @@
+{
+ "calls": 6,
+ "counted_est": 1228886,
+ "problems": 14,
+ "passed": 0,
+ "drafts": 0,
+ "prs": 0,
+ "by_model": {
+  "free/gemini-4-hydrogen": {
+   "calls": 5,
+   "counted_est": 1094990,
+   "passed": 0,
+   "problems": 4,
+   "fails": 1
+  },
+  "free/deepseek-v4-pro-0813": {
+   "calls": 1,
+   "counted_est": 133896,
+   "passed": 0,
+   "problems": 4,
+   "fails": 0
+  },
+  "free/glm-5.3": {
+   "calls": 0,
+   "counted_est": 0,
+   "passed": 0,
+   "problems": 3,
+   "fails": 0
+  },
+  "free/qwen-3.8-max": {
+   "calls": 0,
+   "counted_est": 0,
+   "passed": 0,
+   "problems": 3,
+   "fails": 0
+  }
+ },
+ "errors": 2
+}

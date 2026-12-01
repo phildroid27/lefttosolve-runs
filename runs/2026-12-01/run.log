@@ -1,0 +1,851 @@
+14:33:38 free/gemini-4-hydrogen on key1: 4s in 388 out 2 ~counted 1,950 (rem before 15,576,111)
+14:33:57 free/deepseek-v4-pro-0813 on key1: 19s in 394 out 2 ~counted 1,188 (rem before 15,576,111)
+14:34:00 free/glm-5.3 on key1: 3s in 400 out 2 ~counted 1,608 (rem before 15,576,111)
+14:34:02 free/qwen-3.8-max on key1: 1s in 396 out 2 ~counted 1,990 (rem before 15,576,111)
+14:36:07 DRY RUN: key1 15576111 key2 0 lean_ready False omr_busy False deadline 2026-12-01 15:55:00
+14:36:08 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+14:36:08 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:12 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:17 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:20 desk next open -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:24 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:29 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:31 desk next open -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:34 desk next open -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:37 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:40 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:43 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:46 desk next open -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:49 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:52 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:57 desk next open -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:36:58 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:37:01 desk next open -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:37:04 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:37:07 desk next open -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:37:10 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:37:13 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:37:16 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:37:20 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:37:22 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:37:26 desk next step -> 429 {"error":"queue_full","open":59157,"cap":55000,"hint":"The repository has 59157 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:37:28 desk next step -> 429 {"error":"queue_full","open":59109,"cap":55000,"hint":"The repository has 59109 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:37:31 desk next open -> 429 {"error":"queue_full","open":59157,"cap":55000,"hint":"The repository has 59157 open pull requests (limit 55000): above that GitHub cannot keep up and every new pull request slows everyone's verdicts.
+14:38:25 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+14:38:29 [free/gemini-4-hydrogen] took arxiv-1905.08210 (open, diff 70)
+14:38:35 free/gemini-4-hydrogen on key1: 5s in 10668 out 218 ~counted 54,430 (rem before 15,576,111)
+14:38:38 [free/deepseek-v4-pro-0813] took oeis-a074208 (open, diff 37)
+14:38:41 [free/gemini-4-hydrogen] took RingelConjecture.ringel_conjecture.R2.H2 (step, diff None)
+14:38:41 free/gemini-4-hydrogen on key1: 5s in 10943 out 218 ~counted 55,805 (rem before 15,576,111)
+14:38:47 free/gemini-4-hydrogen on key1: 5s in 11218 out 218 ~counted 57,180 (rem before 15,576,111)
+14:38:53 free/gemini-4-hydrogen on key1: 11s in 2871 out 1093 ~counted 19,820 (rem before 15,576,111)
+14:38:56 [free/deepseek-v4-pro-0813] took oeis-a085807.R1.H1 (step, diff None)
+14:38:57 free/gemini-4-hydrogen on key1: 4s in 4019 out 118 ~counted 20,685 (rem before 15,576,111)
+14:39:00 free/deepseek-v4-pro-0813 on key1: 21s in 8946 out 308 ~counted 27,762 (rem before 15,576,111)
+14:39:01 free/deepseek-v4-pro-0813 on key1: 5s in 3402 out 217 ~counted 10,857 (rem before 15,576,111)
+14:39:01 free/gemini-4-hydrogen on key1: 3s in 4197 out 102 ~counted 21,495 (rem before 15,576,111)
+14:39:02 [free/glm-5.3] took oeis-a234344.R1.H2 (step, diff None)
+14:39:04 free/deepseek-v4-pro-0813 on key1: 2s in 3649 out 49 ~counted 11,094 (rem before 15,576,111)
+14:39:05 free/deepseek-v4-pro-0813 on key1: 4s in 9311 out 322 ~counted 28,899 (rem before 15,576,111)
+14:39:05 [free/glm-5.3] took oeis-a171751 (open, diff 45)
+14:39:06 free/deepseek-v4-pro-0813 on key1: 2s in 3725 out 45 ~counted 11,310 (rem before 15,576,111)
+14:39:14 [free/qwen-3.8-max] took mo-333683 (open, diff 55)
+14:39:24 [free/qwen-3.8-max] took oeis-a166051 (open, diff 45)
+14:39:26 [free/gemini-4-hydrogen] took arxiv-1812.05930.R1.H3 (step, diff None)
+14:39:35 [free/gemini-4-hydrogen] took oeis-a214923 (open, diff 37)
+14:39:36 free/qwen-3.8-max on key1: 6s in 6125 out 103 ~counted 31,140 (rem before 15,576,111)
+14:39:38 [free/deepseek-v4-pro-0813] took OeisA38771.conjecture1.R1.H2 (step, diff None)
+14:39:45 free/gemini-4-hydrogen on key1: 6s in 6568 out 415 ~counted 34,915 (rem before 15,576,111)
+14:39:49 free/deepseek-v4-pro-0813 on key1: 7s in 3120 out 127 ~counted 9,741 (rem before 15,576,111)
+14:39:55 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+14:40:00 [free/gemini-4-hydrogen] took oeis-a084745 (open, diff 45)
+14:40:08 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:09 [free/gemini-4-hydrogen] took opg-domination-in-plane-triangulations (open, diff 72)
+14:40:11 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:14 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+14:40:18 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:19 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:23 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:27 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:36 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:36 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:43 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:47 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:48 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:50 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:52 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:40:57 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:41:16 [free/deepseek-v4-pro-0813] took WrittenOnTheWallII.GraphConjecture133.conjecture133.R1.H1.R2.H1 (step, diff None)
+14:41:19 [free/qwen-3.8-max] took wpc-smale-6-central-configurations.R1.H2 (step, diff None)
+14:41:19 free/deepseek-v4-pro-0813 on key1: 3s in 2447 out 93 ~counted 7,620 (rem before 15,576,111)
+14:41:19 [free/deepseek-v4-pro-0813] WrittenOnTheWallII.GraphConjecture133.conjecture133.R1.H1.R2.H1 r0 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:41:20 [free/qwen-3.8-max] took oeis-a079104 (open, diff 45)
+14:41:21 free/qwen-3.8-max on key1: 2s in 2383 out 85 ~counted 12,340 (rem before 15,568,491)
+14:41:21 [free/qwen-3.8-max] wpc-smale-6-central-configurations.R1.H2 r0 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:41:23 free/deepseek-v4-pro-0813 on key1: 3s in 2597 out 189 ~counted 8,358 (rem before 15,568,491)
+14:41:25 free/qwen-3.8-max on key1: 4s in 3643 out 117 ~counted 18,800 (rem before 15,556,151)
+14:41:25 [free/qwen-3.8-max] oeis-a079104 r0 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:41:25 free/qwen-3.8-max on key1: 4s in 2525 out 138 ~counted 13,315 (rem before 15,556,151)
+14:41:25 [free/qwen-3.8-max] wpc-smale-6-central-configurations.R1.H2 r1 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:41:27 [free/deepseek-v4-pro-0813] took arxiv-2609.33420 (open, diff 70)
+14:41:29 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:41:31 free/qwen-3.8-max on key1: 6s in 2724 out 398 ~counted 15,610 (rem before 15,515,678)
+14:41:32 free/deepseek-v4-pro-0813 on key1: 9s in 2838 out 190 ~counted 9,084 (rem before 15,547,793)
+14:41:32 free/deepseek-v4-pro-0813 on key1: 4s in 3708 out 329 ~counted 12,111 (rem before 15,515,678)
+14:41:32 [free/deepseek-v4-pro-0813] arxiv-2609.33420 r0 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:41:33 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:41:36 free/deepseek-v4-pro-0813 on key1: 4s in 4092 out 329 ~counted 13,263 (rem before 15,478,873)
+14:41:36 [free/deepseek-v4-pro-0813] arxiv-2609.33420 r1 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:41:37 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:41:38 free/qwen-3.8-max on key1: 12s in 3817 out 286 ~counted 20,515 (rem before 15,515,678)
+14:41:42 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:41:42 [free/deepseek-v4-pro-0813] took wpc-one-way-functions.R1.H2 (step, diff None)
+14:41:42 free/deepseek-v4-pro-0813 on key1: 6s in 4478 out 329 ~counted 14,421 (rem before 15,465,610)
+14:41:42 [free/deepseek-v4-pro-0813] arxiv-2609.33420 r2 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:41:43 free/qwen-3.8-max on key1: 5s in 4153 out 286 ~counted 22,195 (rem before 15,445,095)
+14:41:46 [free/qwen-3.8-max] took Constant6a.c6a_eq_half.R1.H2 (step, diff None)
+14:41:52 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:41:55 [free/glm-5.3] took wp-1-3-2-3-conjecture.R1.H2.R1.H2 (step, diff None)
+14:42:07 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:11 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:12 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:15 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:18 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:20 free/deepseek-v4-pro-0813 on key1: 4s in 3298 out 107 ~counted 10,215 (rem before 15,430,674)
+14:42:20 [free/deepseek-v4-pro-0813] wpc-one-way-functions.R1.H2 r0 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:42:21 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:23 free/qwen-3.8-max on key1: 2s in 3529 out 116 ~counted 18,225 (rem before 15,408,479)
+14:42:23 [free/qwen-3.8-max] Constant6a.c6a_eq_half.R1.H2 r0 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:42:24 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:25 free/qwen-3.8-max on key1: 2s in 3705 out 113 ~counted 19,090 (rem before 15,247,279)
+14:42:25 [free/qwen-3.8-max] Constant6a.c6a_eq_half.R1.H2 r1 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:42:27 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:29 free/qwen-3.8-max on key1: 3s in 3873 out 113 ~counted 19,930 (rem before 15,228,189)
+14:42:29 [free/qwen-3.8-max] Constant6a.c6a_eq_half.R1.H2 r2 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:42:30 free/deepseek-v4-pro-0813 on key1: 7s in 3462 out 895 ~counted 13,071 (rem before 15,265,504)
+14:42:30 [free/deepseek-v4-pro-0813] wpc-one-way-functions.R1.H2 r1 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:42:32 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:33 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:35 free/glm-5.3 on key1: 16s in 4521 out 1446 ~counted 23,868 (rem before 15,408,479)
+14:42:35 [free/glm-5.3] wp-1-3-2-3-conjecture.R1.H2.R1.H2 r0 rejected: pre-check: banned token (sorry/axiom/native_decide/#command/double quote/attribute etc.) found
+14:42:39 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:43 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:46 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:48 free/glm-5.3 on key1: 13s in 6026 out 1325 ~counted 29,404 (rem before 15,171,320)
+14:42:51 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:51 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:55 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:42:57 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:00 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:04 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:09 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:13 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:17 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:18 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:20 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:22 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+14:43:24 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:29 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:33 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:35 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:40 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:43 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:47 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:55 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:56 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:43:59 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:44:07 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:44:07 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:45:43 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:45:57 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:46:03 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:46:04 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:46:10 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:46:13 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:46:17 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:46:20 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:46:25 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:46:28 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:46:38 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:46:42 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:47:33 offline pool 863 problems
+14:47:33 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+14:47:41 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:47:43 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:47:44 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:47:46 [free/gemini-4-hydrogen] took Erdos936.erdos_936.variants.factorial_sub_one (open, diff 47)
+14:47:49 [free/gemini-4-hydrogen] took OeisA196698.conjecture_2 (open, diff 52)
+14:47:54 [free/gemini-4-hydrogen] took Erdos270.erdos_270.variants.monotone (open, diff 47)
+14:47:54 free/gemini-4-hydrogen on key1: 5s in 5186 out 304 ~counted 27,450 (rem before 15,576,111)
+14:47:54 [free/gemini-4-hydrogen] OeisA196698.conjecture_2 r0 rejected: pre-check: forbidden token '#check' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper
+14:47:55 [free/deepseek-v4-pro-0813] took ErdosMoser.erdos_moser_conjecture (open, diff 59)
+14:47:58 [free/deepseek-v4-pro-0813] took Erdos17.erdos_17 (open, diff 58)
+14:47:58 free/gemini-4-hydrogen on key1: 3s in 5583 out 90 ~counted 28,365 (rem before 15,548,661)
+14:47:58 [free/gemini-4-hydrogen] OeisA196698.conjecture_2 r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:47:59 free/deepseek-v4-pro-0813 on key1: 4s in 4453 out 129 ~counted 13,746 (rem before 15,548,661)
+14:47:59 [free/deepseek-v4-pro-0813] ErdosMoser.erdos_moser_conjecture r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:48:00 free/gemini-4-hydrogen on key1: 5s in 7186 out 439 ~counted 38,125 (rem before 15,548,661)
+14:48:00 [free/gemini-4-hydrogen] Erdos270.erdos_270.variants.monotone r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:48:01 [free/deepseek-v4-pro-0813] took OeisA238568.conjecture_1 (open, diff 52)
+14:48:03 [free/glm-5.3] took Erdos102.erdos_102.variants.five (open, diff 46)
+14:48:03 free/gemini-4-hydrogen on key1: 5s in 5767 out 197 ~counted 29,820 (rem before 15,520,296)
+14:48:03 [free/gemini-4-hydrogen] OeisA196698.conjecture_2 r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:48:04 free/deepseek-v4-pro-0813 on key1: 5s in 8662 out 195 ~counted 26,571 (rem before 15,520,296)
+14:48:04 [free/deepseek-v4-pro-0813] Erdos17.erdos_17 r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:48:06 [free/deepseek-v4-pro-0813] Erdos17.erdos_17 error RuntimeError: HTTP 429 b'{"error":{"message":"Too many concurrent requests for this account. Wait for in-flight requests to finish.","type":"rate_limit_error","code":"concurrency_limit"}}'
+14:48:06 free/deepseek-v4-pro-0813 on key1: 5s in 4676 out 125 ~counted 14,403 (rem before 15,468,425)
+14:48:06 [free/deepseek-v4-pro-0813] ErdosMoser.erdos_moser_conjecture r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:48:06 free/deepseek-v4-pro-0813 on key1: 3s in 8458 out 148 ~counted 25,818 (rem before 15,468,425)
+14:48:06 [free/deepseek-v4-pro-0813] OeisA238568.conjecture_1 r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:48:08 free/gemini-4-hydrogen on key1: 4s in 6058 out 152 ~counted 31,050 (rem before 15,412,034)
+14:48:08 [free/gemini-4-hydrogen] OeisA196698.conjecture_2 r3 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:48:08 free/gemini-4-hydrogen on key1: 8s in 7719 out 439 ~counted 40,790 (rem before 15,468,425)
+14:48:08 [free/gemini-4-hydrogen] Erdos270.erdos_270.variants.monotone r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:48:09 [free/glm-5.3] took Erdos889.erdos_889.variants.general (open, diff 47)
+14:48:11 [free/glm-5.3] took Erdos789.erdos_789 (open, diff 58)
+14:48:13 [free/qwen-3.8-max] took OeisA167918.conjecture_infinite (open, diff 52)
+14:48:18 [free/qwen-3.8-max] took Erdos151.erdos_151 (open, diff 49)
+14:48:20 [free/qwen-3.8-max] took ABC.abc (open, diff 59)
+14:48:37 [free/deepseek-v4-pro-0813] took OeisA182126.conjecture1 (open, diff 53)
+14:48:50 free/gemini-4-hydrogen on key1: 64s in 6135 out 11 ~counted 30,730 (rem before 15,576,111)
+14:48:58 free/gemini-4-hydrogen on key1: 3s in 6307 out 152 ~counted 32,295 (rem before 15,299,973)
+14:48:58 [free/gemini-4-hydrogen] OeisA196698.conjecture_2 r4 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:49:00 [free/gemini-4-hydrogen] OeisA196698.conjecture_2 error RuntimeError: HTTP 429 b'{"error":{"message":"Too many concurrent requests for this account. Wait for in-flight requests to finish.","type":"rate_limit_error","code":"concurrency_limit"}}'
+14:49:00 free/glm-5.3 on key1: 4s in 6146 out 214 ~counted 25,440 (rem before 15,299,973)
+14:49:00 [free/glm-5.3] Erdos889.erdos_889.variants.general r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:49:00 free/glm-5.3 on key1: 5s in 6766 out 376 ~counted 28,568 (rem before 15,299,973)
+14:49:00 [free/glm-5.3] Erdos789.erdos_789 r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:49:03 free/deepseek-v4-pro-0813 on key1: 4s in 8701 out 278 ~counted 26,937 (rem before 15,371,813)
+14:49:03 [free/deepseek-v4-pro-0813] OeisA238568.conjecture_1 r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:49:05 [free/glm-5.3] Erdos789.erdos_789 error RuntimeError: HTTP 429 b'{"error":{"message":"Too many concurrent requests for this account. Wait for in-flight requests to finish.","type":"rate_limit_error","code":"concurrency_limit"}}'
+14:49:05 [free/glm-5.3] Erdos889.erdos_889.variants.general error RuntimeError: HTTP 429 b'{"error":{"message":"Too many concurrent requests for this account. Wait for in-flight requests to finish.","type":"rate_limit_error","code":"concurrency_limit"}}'
+14:49:05 free/gemini-4-hydrogen on key1: 4s in 8253 out 439 ~counted 43,460 (rem before 15,299,973)
+14:49:05 [free/gemini-4-hydrogen] Erdos270.erdos_270.variants.monotone r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:49:06 free/qwen-3.8-max on key1: 19s in 16266 out 256 ~counted 82,610 (rem before 15,299,973)
+14:49:06 [free/qwen-3.8-max] Erdos151.erdos_151 r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:49:09 free/qwen-3.8-max on key1: 8s in 11246 out 1035 ~counted 61,405 (rem before 15,299,973)
+14:49:09 [free/qwen-3.8-max] ABC.abc r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:49:09 free/glm-5.3 on key1: 66s in 8382 out 257 ~counted 34,556 (rem before 15,412,034)
+14:49:09 [free/glm-5.3] Erdos102.erdos_102.variants.five r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:49:25 free/gemini-4-hydrogen on key1: 22s in 6175 out 3328 ~counted 47,515 (rem before 15,269,243)
+14:49:31 [free/gemini-4-hydrogen] took OeisA233549.conjecture_3 (open, diff 53)
+14:49:35 [free/glm-5.3] took BetrothedNumbers.infinitely_many_betrothed (open, diff 59)
+14:49:40 [free/glm-5.3] took PrimesAndPerfectSquares.infinite_prime_sq_add_one (open, diff 58)
+14:49:48 free/deepseek-v4-pro-0813 on key1: 43s in 9073 out 462 ~counted 28,605 (rem before 15,156,003)
+14:49:48 [free/deepseek-v4-pro-0813] OeisA238568.conjecture_1 r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:50:23 offline pool 863 problems
+14:50:23 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+14:50:31 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:50:33 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:50:33 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:50:38 [free/gemini-4-hydrogen] took OeisA249609.conjecture (open, diff 52)
+14:50:41 [free/gemini-4-hydrogen] took OeisA233549.conjecture_1 (open, diff 52)
+14:50:41 [free/gemini-4-hydrogen] OeisA249609.conjecture error RuntimeError: HTTP 525 b'error code: 525\n'
+14:50:43 sub key1 failed HTTPError
+14:50:43 [free/gemini-4-hydrogen] took OeisA262781.conjecture_2 (open, diff 52)
+14:50:45 sub key2 failed HTTPError
+14:50:45 [free/gemini-4-hydrogen] stop: budget floor reached (remaining (None, None))
+14:50:53 [free/deepseek-v4-pro-0813] took OeisA238281.conjecture_1 (open, diff 52)
+14:50:53 [free/deepseek-v4-pro-0813] took FlintCooksonHills.cookson_hills_series_converges (open, diff 59)
+14:51:00 [free/glm-5.3] took RiemannZetaValues.irrational_odd (open, diff 59)
+14:51:00 [free/glm-5.3] took OeisA219055.conjecture_1 (open, diff 52)
+14:51:03 free/deepseek-v4-pro-0813 on key1: 5s in 6172 out 152 ~counted 18,972 (rem before 15,576,111)
+14:51:04 [free/glm-5.3] took TwinPrimes.twin_primes (open, diff 58)
+14:51:05 [free/qwen-3.8-max] took Mersenne.new_mersenne_conjecture.variants.prime (open, diff 47)
+14:51:08 [free/qwen-3.8-max] took Erdos649.erdos_649.variants.tong_question (open, diff 47)
+14:51:09 free/glm-5.3 on key1: 8s in 7253 out 548 ~counted 31,204 (rem before 15,576,111)
+14:51:11 [free/qwen-3.8-max] took MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval (open, diff 48)
+14:51:13 [free/gemini-4-hydrogen] took Erdos1107.erdos_1107 (open, diff 59)
+14:51:51 free/gemini-4-hydrogen on key1: 66s in 12450 out 10 ~counted 62,300 (rem before 15,576,111)
+14:51:55 free/glm-5.3 on key1: 50s in 8805 out 265 ~counted 36,280 (rem before 15,557,139)
+14:51:55 [free/glm-5.3] TwinPrimes.twin_primes r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:52:00 free/deepseek-v4-pro-0813 on key1: 65s in 6552 out 13 ~counted 19,695 (rem before 15,576,111)
+14:52:04 free/glm-5.3 on key1: 63s in 5915 out 15 ~counted 23,720 (rem before 15,576,111)
+14:52:05 free/qwen-3.8-max on key1: 56s in 9433 out 109 ~counted 47,710 (rem before 15,557,139)
+14:52:12 free/glm-5.3 on key1: 62s in 7852 out 729 ~counted 34,324 (rem before 15,525,935)
+14:52:25 free/deepseek-v4-pro-0813 HTTP 503, retry in 20s
+14:52:28 free/gemini-4-hydrogen on key1: 36s in 12488 out 54 ~counted 62,710 (rem before 15,463,635)
+14:52:28 [free/gemini-4-hydrogen] OeisA262781.conjecture_2 r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:52:32 free/glm-5.3 on key1: 37s in 9167 out 219 ~counted 37,544 (rem before 15,427,355)
+14:52:32 [free/glm-5.3] TwinPrimes.twin_primes r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:52:58 free/qwen-3.8-max on key1: 112s in 7316 out 14 ~counted 36,650 (rem before 15,557,139)
+14:53:09 free/qwen-3.8-max on key1: 117s in 17020 out 14 ~counted 85,170 (rem before 15,525,935)
+14:53:44 offline pool 228 problems
+14:53:44 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+14:53:57 [free/gemini-4-hydrogen] took oeis-a113575 (open, diff 45)
+14:53:59 [free/gemini-4-hydrogen] took OeisA56777.comesFromPrimeQuadruple_of_a.R1.H2 (step, diff None)
+14:54:01 free/gemini-4-hydrogen on key1: 3s in 3747 out 96 ~counted 19,215 (rem before 15,576,111)
+14:54:05 free/gemini-4-hydrogen on key1: 2s in 3871 out 97 ~counted 19,840 (rem before 15,556,896)
+14:54:06 [free/gemini-4-hydrogen] took Erdos810.erdos_810.R1.H2 (step, diff None)
+14:54:08 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:54:08 free/gemini-4-hydrogen on key1: 3s in 3999 out 80 ~counted 20,395 (rem before 15,537,056)
+14:54:13 free/gemini-4-hydrogen on key1: 4s in 4104 out 87 ~counted 20,955 (rem before 15,516,661)
+14:54:17 [free/deepseek-v4-pro-0813] took OeisA233549.conjecture_3 (open, diff 53)
+14:54:19 free/gemini-4-hydrogen on key1: 5s in 4220 out 89 ~counted 21,545 (rem before 15,495,706)
+14:54:22 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:54:23 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+14:54:24 free/gemini-4-hydrogen on key1: 4s in 4336 out 89 ~counted 22,125 (rem before 15,474,161)
+14:54:26 [free/deepseek-v4-pro-0813] took Erdos1095.erdos_1095.variants.log_equivalent (open, diff 48)
+14:54:29 [free/deepseek-v4-pro-0813] took oeis-a007850.R2.H1 (step, diff None)
+14:54:32 [free/qwen-3.8-max] took Erdos889.erdos_889.variants.general (open, diff 47)
+14:54:34 [free/qwen-3.8-max] Erdos889.erdos_889.variants.general error RuntimeError: HTTP 525 b'error code: 525\n'
+14:54:39 [free/qwen-3.8-max] took Erdos242.erdos_242.variants.schinzel_generalization (open, diff 40)
+14:54:42 [free/glm-5.3] took oeis-a127208 (open, diff 45)
+14:54:43 free/glm-5.3 HTTP 429, retry in 20s
+14:54:44 [free/qwen-3.8-max] took Erdos542.erdos_542.variants.only_two (open, diff 47)
+14:54:45 free/qwen-3.8-max HTTP 429, retry in 20s
+14:54:47 [free/glm-5.3] took Erdos458.erdos_458 (open, diff 49)
+14:54:49 free/glm-5.3 HTTP 429, retry in 20s
+14:54:51 [free/glm-5.3] took Erdos967.erdos_967.variants.finite (open, diff 48)
+14:54:52 [free/glm-5.3] Erdos967.erdos_967.variants.finite error RuntimeError: HTTP 525 b'error code: 525\n'
+14:54:55 [free/gemini-4-hydrogen] took Erdos913.erdos_913.variants.infinite_many_8p_sq_add_one_primes (open, diff 47)
+14:54:59 free/gemini-4-hydrogen HTTP 429, retry in 20s
+14:55:02 free/gemini-4-hydrogen on key1: 62s in 3177 out 11 ~counted 15,940 (rem before 15,576,111)
+14:55:04 free/glm-5.3 HTTP 429, retry in 40s
+14:55:05 [free/qwen-3.8-max] took Erdos23.erdos_23 (open, diff 50)
+14:55:06 free/qwen-3.8-max HTTP 429, retry in 40s
+14:55:07 free/qwen-3.8-max HTTP 429, retry in 20s
+14:55:09 free/gemini-4-hydrogen on key1: 62s in 2704 out 10 ~counted 13,570 (rem before 15,537,056)
+14:55:09 free/gemini-4-hydrogen HTTP 429, retry in 20s
+14:55:11 free/glm-5.3 on key1: 24s in 4879 out 49 ~counted 19,712 (rem before 15,452,036)
+14:55:12 [free/glm-5.3] Erdos458.erdos_458 r0 rejected: checker produced no verdict: 
+14:55:15 free/glm-5.3 on key1: 2s in 4964 out 37 ~counted 20,004 (rem before 15,402,814)
+14:55:15 [free/glm-5.3] Erdos458.erdos_458 r1 rejected: checker produced no verdict: 
+14:55:18 free/glm-5.3 on key1: 2s in 5039 out 29 ~counted 20,272 (rem before 15,382,810)
+14:55:18 [free/glm-5.3] Erdos458.erdos_458 r2 rejected: checker produced no verdict: 
+14:55:20 free/glm-5.3 HTTP 429, retry in 20s
+14:55:21 free/deepseek-v4-pro-0813 on key1: 63s in 6701 out 13 ~counted 20,142 (rem before 15,495,706)
+14:55:23 [free/glm-5.3] took Erdos789.erdos_789.variants.sq_isBigO (open, diff 47)
+14:55:24 free/glm-5.3 HTTP 429, retry in 20s
+14:55:27 free/qwen-3.8-max HTTP 429, retry in 40s
+14:55:30 free/gemini-4-hydrogen HTTP 429, retry in 40s
+14:55:30 free/deepseek-v4-pro-0813 on key1: 63s in 6173 out 15 ~counted 18,564 (rem before 15,452,036)
+14:55:31 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+14:55:33 free/deepseek-v4-pro-0813 on key1: 63s in 4104 out 12 ~counted 12,348 (rem before 15,452,036)
+14:55:33 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+14:55:41 free/glm-5.3 HTTP 429, retry in 40s
+14:55:41 free/qwen-3.8-max on key1: 62s in 8628 out 14 ~counted 43,210 (rem before 15,452,036)
+14:55:44 free/qwen-3.8-max HTTP 429, retry in 20s
+14:55:45 free/glm-5.3 HTTP 429, retry in 60s
+14:55:46 free/glm-5.3 HTTP 429, retry in 40s
+14:55:48 free/qwen-3.8-max HTTP 429, retry in 60s
+14:55:54 free/deepseek-v4-pro-0813 HTTP 429, retry in 40s
+14:55:55 free/deepseek-v4-pro-0813 HTTP 429, retry in 40s
+14:56:06 free/gemini-4-hydrogen on key1: 63s in 3214 out 10 ~counted 16,120 (rem before 15,436,096)
+14:56:08 free/gemini-4-hydrogen on key1: 2s in 3251 out 9 ~counted 16,300 (rem before 15,252,154)
+14:56:11 free/gemini-4-hydrogen on key1: 2s in 3288 out 9 ~counted 16,485 (rem before 15,235,854)
+14:56:13 free/gemini-4-hydrogen on key1: 64s in 2741 out 60 ~counted 14,005 (rem before 15,422,526)
+14:56:13 [free/gemini-4-hydrogen] Erdos810.erdos_810.R1.H2 r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:56:14 free/gemini-4-hydrogen on key1: 2s in 3325 out 9 ~counted 16,670 (rem before 15,219,369)
+14:56:15 sub key1 failed HTTPError
+14:56:16 [free/gemini-4-hydrogen] stop: budget floor reached (remaining (None, 0))
+14:56:17 free/gemini-4-hydrogen on key1: 4s in 2895 out 60 ~counted 14,775 (rem before 15,205,364)
+14:56:17 [free/gemini-4-hydrogen] Erdos810.erdos_810.R1.H2 r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:56:22 free/gemini-4-hydrogen on key1: 85s in 6104 out 13 ~counted 30,585 (rem before 15,452,036)
+14:56:23 free/gemini-4-hydrogen on key1: 5s in 3050 out 60 ~counted 15,550 (rem before 15,173,919)
+14:56:23 [free/gemini-4-hydrogen] Erdos810.erdos_810.R1.H2 r3 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:56:24 free/glm-5.3 on key1: 65s in 5108 out 33 ~counted 20,564 (rem before 15,362,538)
+14:56:25 [free/glm-5.3] Erdos458.erdos_458 r3 rejected: checker produced no verdict: 
+14:56:27 free/glm-5.3 HTTP 429, retry in 60s
+14:56:28 free/gemini-4-hydrogen on key1: 3s in 3203 out 60 ~counted 16,315 (rem before 15,127,784)
+14:56:28 [free/gemini-4-hydrogen] Erdos810.erdos_810.R1.H2 r4 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:56:30 free/glm-5.3 on key1: 4s in 5176 out 21 ~counted 20,788 (rem before 15,107,220)
+14:56:30 [free/glm-5.3] Erdos458.erdos_458 r4 rejected: checker produced no verdict: 
+14:56:32 free/gemini-4-hydrogen on key1: 4s in 3357 out 60 ~counted 17,085 (rem before 15,090,905)
+14:56:32 [free/gemini-4-hydrogen] Erdos810.erdos_810.R1.H2 r5 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+14:56:33 free/glm-5.3 on key1: 3s in 5235 out 22 ~counted 21,028 (rem before 15,070,117)
+14:56:34 [free/glm-5.3] Erdos458.erdos_458 r5 rejected: checker produced no verdict: 
+14:56:35 free/deepseek-v4-pro-0813 HTTP 429, retry in 60s
+14:56:35 [free/gemini-4-hydrogen] took Erdos850.erdos_850 (open, diff 50)
+14:56:36 free/deepseek-v4-pro-0813 HTTP 429, retry in 60s
+14:56:37 free/deepseek-v4-pro-0813 HTTP 503, retry in 20s
+14:56:37 free/gemini-4-hydrogen HTTP 429, retry in 20s
+14:56:38 [free/glm-5.3] took Erdos359.erdos_359.variants.isGoodFor_1_asymptotic (open, diff 47)
+14:56:40 free/glm-5.3 HTTP 429, retry in 20s
+14:56:46 [free/glm-5.3] oeis-a127208 error RuntimeError: HTTP 525 b'error code: 525\n'
+14:56:49 [free/qwen-3.8-max] Erdos542.erdos_542.variants.only_two error RuntimeError: HTTP 429 b'{"error":{"message":"Rate limit exceeded. Max 15 requests per minute for this account. Retry in 16s. Upgrade to 30\xe2\x80\x93200 RPM: https://apinex.bond/subscriptions","type":"rate_limit_error","param":null,"code":null}}'
+14:56:57 free/deepseek-v4-pro-0813 HTTP 429, retry in 40s
+14:56:58 free/gemini-4-hydrogen HTTP 429, retry in 40s
+14:57:01 free/glm-5.3 HTTP 429, retry in 40s
+14:57:10 free/qwen-3.8-max on key1: 125s in 12366 out 12 ~counted 61,890 (rem before 15,436,096)
+14:57:15 free/qwen-3.8-max on key1: 93s in 8767 out 801 ~counted 47,840 (rem before 15,268,274)
+14:57:16 [free/qwen-3.8-max] Erdos242.erdos_242.variants.schinzel_generalization r1 rejected: checker produced no verdict: Traceback (most recent call last):   File "<string>", line 1, in <module>     import json;print(json.load(open("/c/Users/PHILIP~1/flint-agent/lts/oma-check/data/catalog.js
+14:57:17 free/qwen-3.8-max on key1: 7s in 12405 out 436 ~counted 64,205 (rem before 14,970,114)
+14:57:18 [free/qwen-3.8-max] Erdos23.erdos_23 r1 rejected: checker produced no verdict: 
+14:57:21 [free/glm-5.3] took Erdos677.erdos_677 (open, diff 50)
+14:57:22 free/qwen-3.8-max on key1: 4s in 12880 out 332 ~counted 66,060 (rem before 14,858,069)
+14:57:23 [free/qwen-3.8-max] took Erdos936.erdos_936.variants.factorial_sub_one (open, diff 47)
+14:57:23 [free/qwen-3.8-max] Erdos23.erdos_23 r2 rejected: checker produced no verdict: 
+14:57:23 free/qwen-3.8-max on key1: 7s in 9742 out 545 ~counted 51,435 (rem before 14,922,274)
+14:57:24 [free/qwen-3.8-max] Erdos242.erdos_242.variants.schinzel_generalization r2 rejected: checker produced no verdict: Traceback (most recent call last):   File "<string>", line 1, in <module>     import json;print(json.load(open("/c/Users/PHILIP~1/flint-agent/lts/oma-check/data/catalog.js
+14:57:25 free/gemini-4-hydrogen on key1: 63s in 6141 out 10 ~counted 30,755 (rem before 15,143,334)
+14:57:29 free/qwen-3.8-max on key1: 5s in 13249 out 332 ~counted 67,905 (rem before 14,740,574)
+14:57:29 [free/qwen-3.8-max] Erdos23.erdos_23 r3 rejected: checker produced no verdict: 
+14:57:30 free/gemini-4-hydrogen on key1: 4s in 6179 out 9 ~counted 30,940 (rem before 14,709,819)
+14:57:30 free/qwen-3.8-max on key1: 6s in 10462 out 545 ~counted 55,035 (rem before 14,740,574)
+14:57:33 released stale lease -> 200
+14:57:36 released stale lease -> 200
+14:58:15 offline pool 227 problems
+14:58:15 === start; lean_ready=True models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+14:58:24 [free/gemini-4-hydrogen] took AlgebraicGeometry.Scheme.harthshorne_conjecture (open, diff 59)
+14:58:27 [free/gemini-4-hydrogen] took Erdos142.erdos_142.variants.lower.R2.H1.R3.H2.R1.H1 (step, diff None)
+14:58:29 free/gemini-4-hydrogen on key1: 5s in 5191 out 221 ~counted 27,060 (rem before 15,576,111)
+14:58:34 free/gemini-4-hydrogen on key1: 4s in 5440 out 140 ~counted 27,900 (rem before 15,549,051)
+14:58:38 free/gemini-4-hydrogen on key1: 3s in 5607 out 137 ~counted 28,720 (rem before 15,521,151)
+14:58:39 [free/gemini-4-hydrogen] took Erdos950.erdos_950.parts.ii.R1.H2 (step, diff None)
+14:58:41 free/gemini-4-hydrogen on key1: 3s in 5773 out 137 ~counted 29,550 (rem before 15,492,431)
+14:58:48 free/gemini-4-hydrogen on key1: 6s in 5938 out 137 ~counted 30,375 (rem before 15,462,881)
+14:58:49 [free/deepseek-v4-pro-0813] took Erdos418.erdos_418.variants.odd_noncototient (open, diff 48)
+14:58:52 [free/deepseek-v4-pro-0813] took mo-379789.R1.H2 (step, diff None)
+14:58:52 free/gemini-4-hydrogen on key1: 3s in 6103 out 137 ~counted 31,200 (rem before 15,432,506)
+14:58:56 free/deepseek-v4-pro-0813 on key1: 6s in 6604 out 302 ~counted 20,718 (rem before 15,432,506)
+14:58:58 [free/deepseek-v4-pro-0813] took WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2 (step, diff None)
+14:59:03 released stale lease -> 202
+14:59:04 released stale lease -> 202
+14:59:07 released stale lease -> 202
+14:59:10 released stale lease -> 202
+14:59:14 released stale lease -> 200
+14:59:16 released stale lease -> 200
+14:59:19 released stale lease -> 200
+14:59:52 offline pool 225 problems
+14:59:52 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+14:59:58 [free/gemini-4-hydrogen] took mo-21125 (open, diff 55)
+15:00:09 [free/gemini-4-hydrogen] took Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R3.H1.R1.H2.R2.H1.R1.H1 (step, diff None)
+15:00:17 [free/gemini-4-hydrogen] took Erdos1135.erdos_1135.R2.H2 (step, diff None)
+15:00:20 [free/deepseek-v4-pro-0813] took oeis-a281229 (open, diff 45)
+15:00:26 [free/deepseek-v4-pro-0813] took mo-46311 (open, diff 55)
+15:00:35 [free/deepseek-v4-pro-0813] took oeis-a363097 (open, diff 45)
+15:00:44 [free/glm-5.3] took Erdos376.erdos_376 (open, diff 59)
+15:00:51 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:00:52 [free/glm-5.3] took Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R1.H1.R2.H2.R1.H2 (step, diff None)
+15:00:56 [free/glm-5.3] took mo-326123.R1.H2 (step, diff None)
+15:00:59 [free/qwen-3.8-max] took oeis-a376118.R1.H2 (step, diff None)
+15:01:03 [free/qwen-3.8-max] took OeisA1146.conjecture.R2.H1 (step, diff None)
+15:01:04 free/gemini-4-hydrogen on key1: 64s in 4603 out 11 ~counted 23,070 (rem before 15,576,111)
+15:01:05 [free/qwen-3.8-max] took Erdos205.erdos_205.variants.odd_counterexamples (open, diff 50)
+15:01:13 free/gemini-4-hydrogen on key1: 62s in 3262 out 11 ~counted 16,365 (rem before 15,576,111)
+15:01:21 free/gemini-4-hydrogen on key1: 61s in 2518 out 10 ~counted 12,640 (rem before 15,576,111)
+15:01:23 free/deepseek-v4-pro-0813 on key1: 63s in 3600 out 11 ~counted 10,833 (rem before 15,576,111)
+15:01:30 free/deepseek-v4-pro-0813 on key1: 63s in 3943 out 12 ~counted 11,865 (rem before 15,576,111)
+15:01:38 free/deepseek-v4-pro-0813 on key1: 63s in 4630 out 12 ~counted 13,926 (rem before 15,576,111)
+15:02:07 free/glm-5.3 on key1: 82s in 5126 out 15 ~counted 20,564 (rem before 15,576,111)
+15:02:16 free/glm-5.3 on key1: 83s in 3419 out 14 ~counted 13,732 (rem before 15,576,111)
+15:02:28 free/qwen-3.8-max on key1: 88s in 2480 out 229 ~counted 13,545 (rem before 15,576,111)
+15:02:33 free/qwen-3.8-max on key1: 90s in 2803 out 13 ~counted 14,080 (rem before 15,576,111)
+15:02:34 free/glm-5.3 on key1: 98s in 3228 out 13 ~counted 12,964 (rem before 15,576,111)
+15:02:54 released stale lease -> 202
+15:02:57 released stale lease -> 200
+15:03:00 released stale lease -> 200
+15:03:03 released stale lease -> 200
+15:03:06 released stale lease -> 200
+15:03:09 released stale lease -> 200
+15:03:12 released stale lease -> 200
+15:03:15 released stale lease -> 200
+15:03:18 released stale lease -> 200
+15:03:21 released stale lease -> 200
+15:03:24 released stale lease -> 200
+15:03:57 offline pool 226 problems
+15:03:57 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+15:04:12 [free/gemini-4-hydrogen] took MinimalPrime.base_seventeen_f19_family_minimal_prime_question.R1.H2 (step, diff None)
+15:04:16 [free/gemini-4-hydrogen] took Erdos1087.erdos_1087 (open, diff 59)
+15:04:21 [free/gemini-4-hydrogen] took TwinPrimes.twin_primes.R1.H2 (step, diff None)
+15:04:24 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:04:27 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:04:27 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:04:30 [free/deepseek-v4-pro-0813] took Erdos687.erdos_687.variants.maier_pomerance.R3.H2 (step, diff None)
+15:04:33 free/gemini-4-hydrogen on key1: 16s in 7224 out 1621 ~counted 44,225 (rem before 15,576,111) fin=stop
+15:04:34 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:04:36 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:04:39 [free/deepseek-v4-pro-0813] took Erdos694.erdos_694.variants.carmichael (open, diff 49)
+15:04:43 [free/deepseek-v4-pro-0813] took Erdos340.erdos_340.variants.sub_hasPosDensity (open, diff 47)
+15:04:45 [free/glm-5.3] took Erdos936.erdos_936.variants.factorial_sub_one (open, diff 47)
+15:04:48 [free/qwen-3.8-max] took Erdos137.erdos_137 (open, diff 49)
+15:04:52 [free/qwen-3.8-max] took Erdos1113.erdos_1113.variants.filaseta_finch_kozek (open, diff 47)
+15:04:55 [free/qwen-3.8-max] took Erdos340.erdos_340.variants._33_mem_sub (open, diff 47)
+15:04:57 free/gemini-4-hydrogen on key1: 24s in 8895 out 2994 ~counted 59,445 (rem before 15,531,886) fin=stop
+15:04:57 [free/glm-5.3] took LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best (open, diff 47)
+15:05:00 [free/glm-5.3] took Erdos385.erdos_385.variants.lb (open, diff 47)
+15:05:15 free/gemini-4-hydrogen on key1: 62s in 2551 out 10 ~counted 12,805 (rem before 15,576,111) fin=stop txt='Gemini here. Google built me.'
+15:05:25 free/gemini-4-hydrogen on key1: 63s in 4098 out 10 ~counted 20,540 (rem before 15,576,111) fin=stop txt="I'm Gemini, made by Google."
+15:05:35 free/deepseek-v4-pro-0813 on key1: 64s in 2950 out 15 ~counted 8,895 (rem before 15,576,111) fin=stop txt="I'm DeepSeek. DeepSeek is the company behind me."
+15:05:36 free/qwen-3.8-max on key1: 43s in 9604 out 1103 ~counted 53,535 (rem before 15,531,886) fin=stop
+15:05:43 free/qwen-3.8-max on key1: 48s in 9629 out 625 ~counted 51,270 (rem before 15,531,886) fin=stop
+15:05:43 [free/qwen-3.8-max] Erdos340.erdos_340.variants._33_mem_sub r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:05:45 free/deepseek-v4-pro-0813 on key1: 64s in 6599 out 11 ~counted 19,830 (rem before 15,531,886) fin=stop txt='DeepSeek here. DeepSeek built me.'
+15:05:50 free/gemini-4-hydrogen on key1: 53s in 11937 out 1498 ~counted 67,175 (rem before 15,472,441) fin=stop
+15:05:54 released stale lease -> 200
+15:05:56 released stale lease -> 200
+15:06:01 released stale lease -> 200
+15:06:02 released stale lease -> 200
+15:06:35 offline pool 226 problems
+15:06:35 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+15:06:44 [free/gemini-4-hydrogen] took Erdos890.erdos_890.parts.a (open, diff 60)
+15:06:50 [free/gemini-4-hydrogen] took oeis-a076768.R1.H1 (step, diff None)
+15:06:59 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:07:04 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:07:05 [free/deepseek-v4-pro-0813] took mse-3925067.R1.H2 (step, diff None)
+15:07:06 [free/gemini-4-hydrogen] took oeis-a351928.R1.H4 (step, diff None)
+15:07:10 free/gemini-4-hydrogen on key1: 3s in 3070 out 80 ~counted 15,750 (rem before 15,576,111) fin=stop
+15:07:10 [free/gemini-4-hydrogen] oeis-a351928.R1.H4 r0 rejected: pre-check: forbidden token '#check' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper
+15:07:11 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:07:16 free/gemini-4-hydrogen on key1: 5s in 3240 out 65 ~counted 16,525 (rem before 15,560,361) fin=stop
+15:07:16 [free/gemini-4-hydrogen] oeis-a351928.R1.H4 r1 rejected: pre-check: forbidden token '#check' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper
+15:07:17 [free/deepseek-v4-pro-0813] took Erdos242.erdos_242.variants.schinzel_generalization (open, diff 40)
+15:07:17 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:07:21 [free/deepseek-v4-pro-0813] took Erdos695.erdos_695.variants.upperBound (open, diff 48)
+15:07:21 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:07:24 [free/qwen-3.8-max] took Erdos967.erdos_967.variants.two_three_five (open, diff 48)
+15:07:26 [free/qwen-3.8-max] took Erdos789.erdos_789.variants.sq_isBigO (open, diff 47)
+15:07:31 free/deepseek-v4-pro-0813 on key1: 13s in 8623 out 1424 ~counted 30,141 (rem before 15,543,836) fin=stop
+15:07:33 [free/qwen-3.8-max] took Erdos340.erdos_340.variants.co_density_zero_sub (open, diff 47)
+15:07:34 [free/glm-5.3] took Erdos323.erdos_323.variants.k_gt_2 (open, diff 47)
+15:07:35 [free/glm-5.3] took Erdos5.erdos_5.variants.dense (open, diff 47)
+15:07:40 [free/glm-5.3] took Erdos366.erdos_366 (open, diff 49)
+15:07:48 free/gemini-4-hydrogen on key1: 63s in 5735 out 11 ~counted 28,730 (rem before 15,576,111) fin=stop txt="You're talking to Gemini, from Google."
+15:07:54 free/gemini-4-hydrogen on key1: 63s in 2589 out 10 ~counted 12,995 (rem before 15,576,111) fin=stop txt='Gemini here. Google built me.'
+15:08:07 free/gemini-4-hydrogen on key1: 50s in 3398 out 5721 ~counted 45,595 (rem before 15,543,836) fin=stop
+15:08:09 free/deepseek-v4-pro-0813 on key1: 63s in 3626 out 12 ~counted 10,914 (rem before 15,576,111) fin=stop txt="I'm DeepSeek, made by DeepSeek."
+15:08:13 free/qwen-3.8-max on key1: 40s in 6508 out 444 ~counted 34,760 (rem before 15,513,695) fin=stop
+15:08:14 free/glm-5.3 on key1: 40s in 6007 out 260 ~counted 25,068 (rem before 15,513,695) fin=stop
+15:08:25 free/deepseek-v4-pro-0813 on key1: 64s in 5339 out 13 ~counted 16,056 (rem before 15,543,836) fin=stop txt="You're talking to DeepSeek, from DeepSeek."
+15:08:30 free/glm-5.3 on key1: 44s in 8273 out 1069 ~counted 37,368 (rem before 15,513,695) fin=stop
+15:08:30 [free/glm-5.3] Erdos5.erdos_5.variants.dense r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:08:33 free/qwen-3.8-max on key1: 69s in 7877 out 16 ~counted 39,465 (rem before 15,543,836) fin=stop txt="I'm Qwen. Alibaba is the company behind me."
+15:08:34 free/gemini-4-hydrogen on key1: 28s in 2626 out 372 ~counted 14,990 (rem before 15,471,970) fin=stop
+15:08:35 free/gemini-4-hydrogen on key1: 28s in 7859 out 43 ~counted 39,510 (rem before 15,426,375) fin=stop txt='Let me look at the module file to understand the definitions.\n```shell\nfind / -name "*oeis_a351928*" 2>/dev/null | head '
+15:08:38 free/qwen-3.8-max on key1: 20s in 6981 out 97 ~counted 35,390 (rem before 15,355,633) fin=stop
+15:08:41 free/glm-5.3 on key1: 24s in 6294 out 295 ~counted 26,356 (rem before 15,355,633) fin=stop
+15:08:41 [free/glm-5.3] Erdos323.erdos_323.variants.k_gt_2 r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:08:42 free/deepseek-v4-pro-0813 on key1: 21s in 3666 out 111 ~counted 11,331 (rem before 15,415,461) fin=stop
+15:08:42 [free/deepseek-v4-pro-0813] mse-3925067.R1.H2 r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:08:51 free/glm-5.3 on key1: 20s in 9437 out 1069 ~counted 42,024 (rem before 15,302,209) fin=stop
+15:08:51 [free/glm-5.3] Erdos5.erdos_5.variants.dense r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:08:51 free/qwen-3.8-max on key1: 85s in 7589 out 12 ~counted 38,005 (rem before 15,543,836) fin=stop txt='Qwen here. Alibaba built me.'
+15:08:53 free/gemini-4-hydrogen on key1: 18s in 3050 out 170 ~counted 16,100 (rem before 15,208,244) fin=stop
+15:08:56 free/gemini-4-hydrogen on key1: 20s in 7929 out 42 ~counted 39,855 (rem before 15,208,244) fin=stop txt='Let me try to find the module file using shell.\n```shell\nfind / -name "*oeis_a351928*" 2>/dev/null | head -20\n```'
+15:08:58 free/qwen-3.8-max on key1: 12s in 7104 out 84 ~counted 35,940 (rem before 15,172,854) fin=stop
+15:09:10 free/deepseek-v4-pro-0813 on key1: 18s in 3870 out 144 ~counted 12,042 (rem before 15,135,167) fin=stop
+15:09:12 free/deepseek-v4-pro-0813 HTTP 503, retry in 20s
+15:09:18 free/gemini-4-hydrogen on key1: 10s in 3270 out 170 ~counted 17,200 (rem before 15,039,038) fin=stop
+15:09:20 free/qwen-3.8-max on key1: 10s in 7215 out 86 ~counted 36,505 (rem before 14,963,243) fin=stop
+15:09:20 free/glm-5.3 on key1: 88s in 15349 out 15 ~counted 61,456 (rem before 15,513,695) fin=stop txt="Name's GLM. I come from Zhipu AI."
+15:09:24 free/gemini-4-hydrogen on key1: 5s in 3492 out 170 ~counted 18,310 (rem before 14,934,001) fin=stop
+15:09:27 released stale lease -> 200
+15:09:30 released stale lease -> 200
+15:09:33 released stale lease -> 200
+15:09:36 released stale lease -> 200
+15:10:09 offline pool 226 problems
+15:10:09 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+15:10:22 [free/gemini-4-hydrogen] took Erdos425.erdos_425.parts.ii (open, diff 60)
+15:10:32 [free/gemini-4-hydrogen] took OeisA109671.conjecture.R1.H2.R1.H1 (step, diff None)
+15:10:33 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:10:35 desk next open -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:10:37 [free/gemini-4-hydrogen] took Erdos457.erdos_457.variants.one_sub.R1.H2 (step, diff None)
+15:10:40 [free/deepseek-v4-pro-0813] took Erdos588.erdos_588.R1.H1.R1.H2 (step, diff None)
+15:10:42 free/gemini-4-hydrogen on key1: 16s in 47569 out 351 ~counted 239,600 (rem before 15,576,111) fin=stop
+15:10:42 [free/gemini-4-hydrogen] Erdos425.erdos_425.parts.ii r0 rejected: pre-check: forbidden token '#check' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper
+15:10:44 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:10:47 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:10:49 [free/deepseek-v4-pro-0813] took Erdos1057.erdos_1057.variants.pomerance (open, diff 47)
+15:10:51 [free/glm-5.3] took Erdos102.erdos_102.variants.five (open, diff 46)
+15:10:53 free/deepseek-v4-pro-0813 on key1: 8s in 44847 out 193 ~counted 135,120 (rem before 15,336,511) fin=stop
+15:10:53 free/gemini-4-hydrogen on key1: 10s in 48014 out 518 ~counted 242,660 (rem before 15,336,511) fin=stop
+15:10:53 [free/gemini-4-hydrogen] Erdos425.erdos_425.parts.ii r1 rejected: pre-check: forbidden token '#eval' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:10:54 [free/deepseek-v4-pro-0813] took Erdos398.erdos_398 (open, diff 50)
+15:10:59 [free/qwen-3.8-max] took Erdos137.erdos_137.variants.multiple_powerful_factors (open, diff 38)
+15:11:00 [free/qwen-3.8-max] took Erdos789.erdos_789.variants.sq_isBigO (open, diff 47)
+15:11:00 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+15:11:00 free/deepseek-v4-pro-0813 on key1: 7s in 45066 out 146 ~counted 135,636 (rem before 14,958,731) fin=stop
+15:11:02 free/deepseek-v4-pro-0813 on key1: 8s in 44943 out 433 ~counted 136,128 (rem before 14,958,731) fin=stop
+15:11:04 [free/qwen-3.8-max] took Erdos359.erdos_359.variants.isGoodFor_1_asymptotic (open, diff 47)
+15:11:04 free/qwen-3.8-max HTTP 429, retry in 20s
+15:11:05 free/qwen-3.8-max HTTP 429, retry in 20s
+15:11:05 free/deepseek-v4-pro-0813 on key1: 4s in 45242 out 147 ~counted 136,167 (rem before 14,823,095) fin=stop
+15:11:06 [free/glm-5.3] took Erdos940.erdos_940.variants.large_integers (open, diff 48)
+15:11:07 free/deepseek-v4-pro-0813 on key1: 5s in 45406 out 200 ~counted 136,818 (rem before 14,686,967) fin=stop
+15:11:10 [free/glm-5.3] took CramerConjecture.cramer_conjecture.variants.strict_bound (open, diff 47)
+15:11:25 free/qwen-3.8-max HTTP 429, retry in 40s
+15:11:25 free/qwen-3.8-max HTTP 429, retry in 40s
+15:11:28 free/glm-5.3 HTTP 429, retry in 20s
+15:11:43 free/deepseek-v4-pro-0813 on key1: 5s in 45414 out 88 ~counted 136,506 (rem before 14,550,800) fin=stop
+15:11:45 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+15:11:48 free/glm-5.3 HTTP 429, retry in 20s
+15:11:48 free/deepseek-v4-pro-0813 on key1: 7s in 45634 out 200 ~counted 137,502 (rem before 14,413,982) fin=stop
+15:11:53 free/gemini-4-hydrogen HTTP 503, retry in 20s
+15:11:56 free/gemini-4-hydrogen HTTP 503, retry in 20s
+15:12:01 free/deepseek-v4-pro-0813 on key1: 6s in 45859 out 200 ~counted 138,177 (rem before 14,139,974) fin=stop
+15:12:04 free/glm-5.3 on key1: 69s in 48348 out 107 ~counted 193,820 (rem before 14,958,731) fin=stop
+15:12:04 free/gemini-4-hydrogen on key1: 71s in 48627 out 510 ~counted 245,685 (rem before 14,958,731) fin=stop
+15:12:06 free/gemini-4-hydrogen HTTP 429, retry in 20s
+15:12:06 free/qwen-3.8-max HTTP 429, retry in 60s
+15:12:06 free/qwen-3.8-max HTTP 429, retry in 60s
+15:12:06 free/deepseek-v4-pro-0813 on key1: 5s in 46090 out 200 ~counted 138,870 (rem before 14,001,797) fin=stop
+15:12:08 free/glm-5.3 HTTP 429, retry in 40s
+15:12:09 free/deepseek-v4-pro-0813 on key1: 26s in 45530 out 150 ~counted 137,040 (rem before 14,277,476) fin=stop
+15:12:10 free/glm-5.3 on key1: 5s in 48482 out 106 ~counted 194,352 (rem before 13,562,292) fin=stop
+15:12:11 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+15:12:11 free/glm-5.3 HTTP 429, retry in 20s
+15:12:14 free/deepseek-v4-pro-0813 on key1: 7s in 46316 out 200 ~counted 139,548 (rem before 13,423,422) fin=stop
+15:12:15 [free/deepseek-v4-pro-0813] took Erdos338.erdos_338.variants.eq_order (open, diff 48)
+15:12:20 free/gemini-4-hydrogen HTTP 429, retry in 40s
+15:12:27 free/gemini-4-hydrogen HTTP 429, retry in 40s
+15:12:28 free/gemini-4-hydrogen HTTP 429, retry in 40s
+15:12:28 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+15:12:31 free/deepseek-v4-pro-0813 HTTP 429, retry in 40s
+15:12:32 free/glm-5.3 HTTP 429, retry in 40s
+15:12:39 free/deepseek-v4-pro-0813 HTTP 502, retry in 40s
+15:12:53 free/glm-5.3 on key1: 86s in 48199 out 72 ~counted 193,084 (rem before 14,413,982) fin=stop
+15:13:01 free/deepseek-v4-pro-0813 on key1: 44s in 51322 out 471 ~counted 155,379 (rem before 12,952,482) fin=stop
+15:13:07 [free/qwen-3.8-max] Erdos137.erdos_137.variants.multiple_powerful_factors error RuntimeError: HTTP 429 b'{"error":{"message":"Too many concurrent requests for this account. Wait for in-flight requests to finish.","type":"rate_limit_error","code":"concurrency_limit"}}'
+15:13:07 free/deepseek-v4-pro-0813 on key1: 6s in 51821 out 198 ~counted 156,057 (rem before 12,604,019) fin=stop
+15:13:08 free/gemini-4-hydrogen on key1: 151s in 41468 out 313 ~counted 208,905 (rem before 15,576,111) fin=stop
+15:13:09 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+15:13:09 free/gemini-4-hydrogen HTTP 429, retry in 20s
+15:13:11 free/qwen-3.8-max HTTP 503, retry in 20s
+15:13:14 free/glm-5.3 HTTP 429, retry in 60s
+15:13:15 free/deepseek-v4-pro-0813 on key1: 65s in 45708 out 89 ~counted 137,391 (rem before 13,092,030) fin=stop
+15:13:20 [free/deepseek-v4-pro-0813] took Erdos1095.erdos_1095.variants.lower_conjecture (open, diff 48)
+15:13:22 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+15:13:23 free/gemini-4-hydrogen on key1: 79s in 49161 out 1848 ~counted 255,045 (rem before 13,562,292) fin=stop
+15:13:24 free/gemini-4-hydrogen HTTP 429, retry in 20s
+15:13:30 free/deepseek-v4-pro-0813 HTTP 429, retry in 40s
+15:13:30 free/gemini-4-hydrogen HTTP 429, retry in 40s
+15:13:32 free/qwen-3.8-max HTTP 429, retry in 40s
+15:13:37 [free/qwen-3.8-max] took Erdos660.erdos_660.variants.Er75f (open, diff 47)
+15:13:39 free/qwen-3.8-max HTTP 429, retry in 20s
+15:13:40 free/qwen-3.8-max on key1: 156s in 45782 out 4428 ~counted 251,050 (rem before 14,686,967) fin=stop
+15:13:41 free/qwen-3.8-max HTTP 429, retry in 20s
+15:13:43 free/deepseek-v4-pro-0813 HTTP 429, retry in 40s
+15:13:45 free/gemini-4-hydrogen HTTP 429, retry in 40s
+15:13:58 free/glm-5.3 on key1: 132s in 48236 out 57 ~counted 193,172 (rem before 14,413,982) fin=stop txt='PLAN: Prove the statement by reducing it to the case n < 50 (verified by computation) and n ≥ 50 (using the existing bou'
+15:14:04 free/glm-5.3 on key1: 6s in 48320 out 349 ~counted 194,676 (rem before 11,402,399) fin=stop
+15:14:04 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.strict_bound r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:14:10 free/deepseek-v4-pro-0813 HTTP 429, retry in 60s
+15:14:11 free/gemini-4-hydrogen HTTP 429, retry in 60s
+15:14:11 free/glm-5.3 on key1: 7s in 48761 out 349 ~counted 196,440 (rem before 11,207,723) fin=stop
+15:14:11 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.strict_bound r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:14:12 free/glm-5.3 HTTP 429, retry in 20s
+15:14:12 free/glm-5.3 HTTP 503, retry in 20s
+15:14:18 free/glm-5.3 on key1: 128s in 48617 out 106 ~counted 194,892 (rem before 13,092,030) fin=stop
+15:14:23 free/gemini-4-hydrogen HTTP 503, retry in 60s
+15:14:24 free/glm-5.3 on key1: 6s in 48750 out 106 ~counted 195,424 (rem before 10,816,391) fin=stop
+15:14:26 free/gemini-4-hydrogen HTTP 429, retry in 60s
+15:14:28 free/glm-5.3 on key1: 3s in 48885 out 106 ~counted 195,964 (rem before 10,620,967) fin=stop
+15:14:28 free/deepseek-v4-pro-0813 on key1: 209s in 45677 out 640 ~counted 138,951 (rem before 14,958,731) fin=stop
+15:14:33 free/glm-5.3 HTTP 429, retry in 40s
+15:14:33 free/glm-5.3 HTTP 429, retry in 40s
+15:14:34 free/glm-5.3 on key1: 6s in 49017 out 106 ~counted 196,492 (rem before 10,286,052) fin=stop
+15:14:35 [free/glm-5.3] took Erdos1072.erdos_1072.variants.littleo (open, diff 47)
+15:14:37 free/qwen-3.8-max on key1: 57s in 50258 out 4407 ~counted 273,325 (rem before 11,595,571) fin=stop
+15:14:37 free/glm-5.3 HTTP 429, retry in 20s
+15:14:37 free/deepseek-v4-pro-0813 on key1: 9s in 46341 out 658 ~counted 140,997 (rem before 10,286,052) fin=stop
+15:14:38 free/qwen-3.8-max HTTP 429, retry in 20s
+15:14:38 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+15:14:58 free/glm-5.3 HTTP 429, retry in 40s
+15:14:59 free/qwen-3.8-max HTTP 429, retry in 40s
+15:15:05 free/qwen-3.8-max on key1: 87s in 46511 out 62 ~counted 232,865 (rem before 11,846,621) fin=stop
+15:15:05 [free/qwen-3.8-max] Erdos660.erdos_660.variants.Er75f r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:15:06 free/deepseek-v4-pro-0813 on key1: 29s in 47050 out 658 ~counted 143,124 (rem before 9,675,238) fin=stop
+15:15:14 free/glm-5.3 HTTP 429, retry in 60s
+15:15:14 free/glm-5.3 HTTP 429, retry in 60s
+15:15:15 free/deepseek-v4-pro-0813 on key1: 9s in 47759 out 658 ~counted 145,251 (rem before 9,299,249) fin=stop
+15:15:15 free/gemini-4-hydrogen on key1: 127s in 41807 out 71 ~counted 209,390 (rem before 12,239,057) fin=stop
+15:15:17 free/qwen-3.8-max on key1: 204s in 61939 out 295 ~counted 311,170 (rem before 14,413,982) fin=stop
+15:15:17 [free/qwen-3.8-max] Erdos359.erdos_359.variants.isGoodFor_1_asymptotic r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:15:19 free/gemini-4-hydrogen on key1: 3s in 41905 out 70 ~counted 209,875 (rem before 8,944,608) fin=stop
+15:15:21 free/deepseek-v4-pro-0813 on key1: 133s in 52048 out 736 ~counted 158,352 (rem before 12,447,962) fin=stop
+15:15:22 free/deepseek-v4-pro-0813 on key1: 7s in 48468 out 658 ~counted 147,378 (rem before 8,944,608) fin=stop
+15:15:23 free/gemini-4-hydrogen on key1: 3s in 42004 out 67 ~counted 210,355 (rem before 8,423,563) fin=stop
+15:15:25 free/qwen-3.8-max on key1: 7s in 62325 out 231 ~counted 312,780 (rem before 8,633,438) fin=stop
+15:15:25 [free/qwen-3.8-max] Erdos359.erdos_359.variants.isGoodFor_1_asymptotic r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:15:27 [free/gemini-4-hydrogen] Erdos425.erdos_425.parts.ii error RuntimeError: HTTP 429 b'{"error":{"message":"Rate limit exceeded. Max 15 requests per minute for this account. Retry in 33s. Upgrade to 30\xe2\x80\x93200 RPM: https://apinex.bond/subscriptions","type":"rate_limit_error","param":null,"code":null}}'
+15:15:27 free/deepseek-v4-pro-0813 on key1: 126s in 46596 out 98 ~counted 140,082 (rem before 12,101,666) fin=stop
+15:15:27 free/gemini-4-hydrogen on key1: 5s in 42099 out 53 ~counted 210,760 (rem before 7,907,478) fin=stop txt='Let me explore the directory structure more carefully.\n<execute>\nls -la\n</execute>\n<execute>\nls OMAReductions/ 2>/dev/nu'
+15:15:30 free/qwen-3.8-max HTTP 429, retry in 20s
+15:15:30 free/deepseek-v4-pro-0813 on key1: 9s in 52814 out 704 ~counted 160,554 (rem before 8,265,211) fin=stop
+15:15:31 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+15:15:34 free/deepseek-v4-pro-0813 on key1: 9s in 49180 out 658 ~counted 149,514 (rem before 7,907,478) fin=stop
+15:15:37 free/gemini-4-hydrogen HTTP 429, retry in 20s
+15:15:39 free/glm-5.3 HTTP 429, retry in 60s
+15:15:40 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+15:15:40 free/qwen-3.8-max HTTP 429, retry in 60s
+15:15:41 [free/deepseek-v4-pro-0813] took Erdos852.erdos_852.parts.ii.R1.H1 (step, diff None)
+15:15:43 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+15:15:51 free/qwen-3.8-max HTTP 429, retry in 40s
+15:15:51 free/deepseek-v4-pro-0813 HTTP 429, retry in 40s
+15:15:58 free/gemini-4-hydrogen HTTP 429, retry in 40s
+15:16:03 [free/gemini-4-hydrogen] took wpc-smale-6-central-configurations.R2.H1 (step, diff None)
+15:16:09 free/deepseek-v4-pro-0813 on key1: 31s in 53543 out 704 ~counted 162,741 (rem before 7,083,302) fin=stop
+15:16:10 free/qwen-3.8-max on key1: 65s in 46666 out 146 ~counted 234,060 (rem before 9,442,373) fin=stop
+15:16:10 [free/qwen-3.8-max] Erdos660.erdos_660.variants.Er75f r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:16:17 free/deepseek-v4-pro-0813 on key1: 7s in 54276 out 704 ~counted 164,940 (rem before 6,771,047) fin=stop
+15:16:19 free/glm-5.3 on key1: 127s in 49206 out 349 ~counted 198,220 (rem before 11,011,283) fin=stop
+15:16:19 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.strict_bound r3 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:16:21 [free/deepseek-v4-pro-0813] took wp-strong-papadimitriou-ratajczak-conjecture (open, diff 60)
+15:16:23 free/deepseek-v4-pro-0813 HTTP 429, retry in 20s
+15:16:25 free/qwen-3.8-max on key1: 8s in 46904 out 227 ~counted 235,655 (rem before 6,536,987) fin=stop
+15:16:25 [free/qwen-3.8-max] Erdos660.erdos_660.variants.Er75f r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:16:27 free/glm-5.3 on key1: 7s in 49649 out 349 ~counted 199,992 (rem before 6,173,827) fin=stop
+15:16:27 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.strict_bound r4 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:16:32 free/qwen-3.8-max HTTP 429, retry in 60s
+15:16:33 free/deepseek-v4-pro-0813 HTTP 429, retry in 60s
+15:16:35 free/qwen-3.8-max on key1: 9s in 47226 out 432 ~counted 238,290 (rem before 5,938,172) fin=stop
+15:16:35 [free/qwen-3.8-max] Erdos660.erdos_660.variants.Er75f r3 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:16:36 free/glm-5.3 on key1: 9s in 50089 out 349 ~counted 201,752 (rem before 5,738,180) fin=stop
+15:16:36 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.strict_bound r5 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:16:39 [free/gemini-4-hydrogen] Erdos457.erdos_457.variants.one_sub.R1.H2 error RuntimeError: HTTP 503 b'{"error":{"message":"Free models are under heavy load right now. Subscribers are served on a less loaded route. Get a subscription: https://apinex.bond/subscriptions","type":"api_error","param":null,"code":null}}'
+15:16:40 [free/glm-5.3] Erdos1072.erdos_1072.variants.littleo error RuntimeError: HTTP 429 b'{"error":{"message":"Rate limit exceeded. Max 15 requests per minute for this account. Retry in 23s. Upgrade to 30\xe2\x80\x93200 RPM: https://apinex.bond/subscriptions","type":"rate_limit_error","param":null,"code":null}}'
+15:16:40 [free/glm-5.3] took Green75.green_75.variants.exists_constant.R1.H2 (step, diff None)
+15:16:41 free/gemini-4-hydrogen on key1: 64s in 42180 out 57 ~counted 211,185 (rem before 7,243,856) fin=stop txt='Let me try running commands directly.\n<execute>\nls -la\n</execute>\n<execute>\nfind . -name "*OeisA109671*" 2>/dev/null | h'
+15:16:41 [free/qwen-3.8-max] Erdos789.erdos_789.variants.sq_isBigO error RuntimeError: HTTP 429 b'{"error":{"message":"Rate limit exceeded. Max 15 requests per minute for this account. Retry in 21s. Upgrade to 30\xe2\x80\x93200 RPM: https://apinex.bond/subscriptions","type":"rate_limit_error","param":null,"code":null}}'
+15:16:42 free/glm-5.3 HTTP 429, retry in 20s
+15:16:43 free/qwen-3.8-max on key1: 8s in 47753 out 432 ~counted 240,925 (rem before 5,499,890) fin=stop
+15:16:43 [free/qwen-3.8-max] Erdos660.erdos_660.variants.Er75f r4 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:16:44 free/qwen-3.8-max HTTP 429, retry in 20s
+15:16:44 free/deepseek-v4-pro-0813 HTTP 429, retry in 40s
+15:16:48 [free/gemini-4-hydrogen] took mo-430630 (open, diff 55)
+15:16:50 free/gemini-4-hydrogen HTTP 429, retry in 20s
+15:17:13 free/qwen-3.8-max on key1: 31s in 48278 out 432 ~counted 243,550 (rem before 4,846,028) fin=stop
+15:17:13 [free/qwen-3.8-max] Erdos660.erdos_660.variants.Er75f r5 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:17:18 beat says stop (410)
+15:17:18 free/deepseek-v4-pro-0813 HTTP 503, retry in 40s
+15:17:22 free/gemini-4-hydrogen HTTP 503, retry in 20s
+15:17:27 [free/glm-5.3] took mo-441440 (open, diff 55)
+15:17:30 [free/glm-5.3] Erdos940.erdos_940.variants.large_integers error RuntimeError: HTTP 503 b'{"error":{"message":"Free models are under heavy load right now. Subscribers are served on a less loaded route. Get a subscription: https://apinex.bond/subscriptions","type":"api_error","param":null,"code":null}}'
+15:17:32 [free/gemini-4-hydrogen] took opg-the-additive-basis-conjecture (open, diff 78)
+15:17:33 [free/qwen-3.8-max] took mo-271015 (open, diff 55)
+15:17:34 [free/deepseek-v4-pro-0813] Erdos1095.erdos_1095.variants.lower_conjecture error RuntimeError: HTTP 525 b'error code: 525\n'
+15:17:36 free/qwen-3.8-max HTTP 429, retry in 20s
+15:17:37 [free/qwen-3.8-max] took wp-bass-quillen-conjecture.R1.H1 (step, diff None)
+15:17:38 free/glm-5.3 on key1: 7s in 44519 out 206 ~counted 178,900 (rem before 4,602,478) fin=stop
+15:17:38 [free/glm-5.3] mo-441440 r0 rejected: pre-check: forbidden token '#check' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper
+15:17:39 free/qwen-3.8-max on key1: 130s in 62650 out 231 ~counted 314,405 (rem before 7,594,698) fin=stop
+15:17:39 [free/qwen-3.8-max] Erdos359.erdos_359.variants.isGoodFor_1_asymptotic r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:17:39 free/glm-5.3 HTTP 520, retry in 20s
+15:17:43 free/gemini-4-hydrogen HTTP 429, retry in 40s
+15:17:44 free/qwen-3.8-max on key1: 6s in 42552 out 179 ~counted 213,655 (rem before 4,423,578) fin=stop
+15:17:44 [free/qwen-3.8-max] wp-bass-quillen-conjecture.R1.H1 r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:17:46 free/qwen-3.8-max on key1: 7s in 62979 out 231 ~counted 316,050 (rem before 4,109,173) fin=stop
+15:17:46 [free/qwen-3.8-max] Erdos359.erdos_359.variants.isGoodFor_1_asymptotic r3 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:17:51 free/qwen-3.8-max on key1: 6s in 42824 out 172 ~counted 214,980 (rem before 3,895,518) fin=stop
+15:17:51 [free/qwen-3.8-max] wp-bass-quillen-conjecture.R1.H1 r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:17:56 free/qwen-3.8-max on key1: 9s in 63301 out 231 ~counted 317,660 (rem before 3,579,468) fin=stop
+15:17:56 [free/qwen-3.8-max] Erdos359.erdos_359.variants.isGoodFor_1_asymptotic r4 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:17:58 free/qwen-3.8-max HTTP 429, retry in 20s
+15:17:59 free/qwen-3.8-max on key1: 7s in 43094 out 172 ~counted 216,330 (rem before 3,364,488) fin=stop
+15:17:59 [free/qwen-3.8-max] wp-bass-quillen-conjecture.R1.H1 r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:18:00 free/deepseek-v4-pro-0813 HTTP 429, retry in 60s
+15:18:00 free/qwen-3.8-max HTTP 429, retry in 20s
+15:18:00 free/glm-5.3 HTTP 429, retry in 40s
+15:18:04 [free/glm-5.3] took oeis-a227864.R1.H2 (step, diff None)
+15:18:18 free/glm-5.3 HTTP 503, retry in 40s
+15:18:21 free/qwen-3.8-max HTTP 429, retry in 40s
+15:18:21 free/gemini-4-hydrogen on key1: 92s in 42841 out 358 ~counted 215,995 (rem before 4,846,028) fin=stop
+15:18:24 free/gemini-4-hydrogen HTTP 429, retry in 60s
+15:18:25 free/qwen-3.8-max on key1: 29s in 63626 out 231 ~counted 319,285 (rem before 3,046,828) fin=stop
+15:18:25 [free/qwen-3.8-max] Erdos359.erdos_359.variants.isGoodFor_1_asymptotic r5 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:18:32 free/deepseek-v4-pro-0813 on key1: 131s in 40976 out 489 ~counted 124,395 (rem before 6,173,827) fin=stop
+15:18:33 free/gemini-4-hydrogen on key1: 11s in 43345 out 367 ~counted 218,560 (rem before 2,614,503) fin=stop
+15:18:33 [free/gemini-4-hydrogen] mo-430630 r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:18:38 free/gemini-4-hydrogen on key1: 65s in 47423 out 195 ~counted 238,090 (rem before 4,602,478) fin=stop
+15:18:43 free/deepseek-v4-pro-0813 on key1: 10s in 41495 out 307 ~counted 125,406 (rem before 2,170,823) fin=stop
+15:18:46 free/gemini-4-hydrogen on key1: 7s in 47649 out 143 ~counted 238,960 (rem before 1,714,173) fin=stop
+15:18:46 free/gemini-4-hydrogen on key1: 13s in 43805 out 616 ~counted 222,105 (rem before 1,952,263) fin=stop
+15:18:46 [free/gemini-4-hydrogen] mo-430630 r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:18:48 free/deepseek-v4-pro-0813 on key1: 5s in 41850 out 85 ~counted 125,805 (rem before 1,588,767) fin=stop
+15:18:49 free/glm-5.3 on key1: 71s in 44918 out 569 ~counted 181,948 (rem before 4,423,578) fin=stop
+15:18:49 [free/glm-5.3] mo-441440 r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:18:51 free/gemini-4-hydrogen on key1: 4s in 47817 out 140 ~counted 239,785 (rem before 1,127,702) fin=stop
+15:18:55 free/deepseek-v4-pro-0813 on key1: 6s in 41986 out 85 ~counted 126,213 (rem before 1,001,897) fin=stop
+15:18:55 free/glm-5.3 on key1: 6s in 45580 out 205 ~counted 183,140 (rem before 819,949) fin=stop
+15:18:55 [free/glm-5.3] mo-441440 r2 rejected: pre-check: forbidden token '#check' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper
+15:18:56 [free/deepseek-v4-pro-0813] stop: budget floor reached (remaining (270811, 0))
+15:18:56 [free/glm-5.3] stop: budget floor reached (remaining (270811, 0))
+15:18:58 free/gemini-4-hydrogen on key1: 8s in 47985 out 140 ~counted 240,625 (rem before 580,164) fin=stop
+15:18:59 free/glm-5.3 HTTP 429, retry in 60s
+15:18:59 [free/gemini-4-hydrogen] stop: budget floor reached (remaining (30186, 0))
+15:19:00 [free/deepseek-v4-pro-0813] Erdos852.erdos_852.parts.ii.R1.H1 error RuntimeError: HTTP 429 b'{"error":{"message":"Rate limit exceeded. Max 15 requests per minute for this account. Retry in 10s. Upgrade to 30\xe2\x80\x93200 RPM: https://apinex.bond/subscriptions","type":"rate_limit_error","param":null,"code":null}}'
+15:19:02 free/qwen-3.8-max on key1: 87s in 49304 out 272 ~counted 247,880 (rem before 4,602,478) fin=stop
+15:19:02 [free/qwen-3.8-max] mo-271015 r0 rejected: pre-check: forbidden token '#check' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper
+15:19:02 free/qwen-3.8-max HTTP 429, retry in 60s
+15:19:02 [free/qwen-3.8-max] stop: budget floor reached (remaining (-217694, 0))
+15:19:20 [free/qwen-3.8-max] took Erdos1032.erdos_1032.R1.H2 (step, diff None)
+15:19:23 [free/deepseek-v4-pro-0813] took mo-433524 (open, diff 55)
+15:19:24 free/glm-5.3 HTTP 502, retry in 20s
+15:19:24 [free/qwen-3.8-max] stop: budget floor reached (remaining (-217694, 0))
+15:19:27 [free/deepseek-v4-pro-0813] stop: budget floor reached (remaining (-217694, 0))
+15:19:29 free/gemini-4-hydrogen on key1: 203s in 42910 out 141 ~counted 215,255 (rem before 6,933,788) fin=stop
+15:19:29 [free/gemini-4-hydrogen] wpc-smale-6-central-configurations.R2.H1 r0 rejected: pre-check: forbidden token '#check' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper
+15:19:30 [free/gemini-4-hydrogen] stop: budget floor reached (remaining (-432949, 0))
+15:19:44 [free/deepseek-v4-pro-0813] took Erdos713.erdos_713.parts.ii.R1.H2.R1.H2.R1.H2.R1.H2 (step, diff None)
+15:19:49 [free/deepseek-v4-pro-0813] stop: budget floor reached (remaining (-432949, 0))
+15:20:02 free/gemini-4-hydrogen HTTP 503, retry in 20s
+15:20:11 free/qwen-3.8-max on key1: 132s in 43358 out 172 ~counted 217,650 (rem before 2,830,498) fin=stop
+15:20:11 [free/qwen-3.8-max] wp-bass-quillen-conjecture.R1.H1 r3 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:20:12 [free/qwen-3.8-max] stop: budget floor reached (remaining (-650599, 0))
+15:21:00 free/gemini-4-hydrogen on key1: 134s in 44516 out 1471 ~counted 229,935 (rem before 1,127,702) fin=stop
+15:21:00 [free/gemini-4-hydrogen] mo-430630 r3 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:21:01 [free/gemini-4-hydrogen] stop: budget floor reached (remaining (-880534, 0))
+15:21:04 free/glm-5.3 HTTP 502, retry in 40s
+15:21:15 [free/glm-5.3] Green75.green_75.variants.exists_constant.R1.H2 error RuntimeError: HTTP 503 b'{"error":{"message":"Free models are under heavy load right now. Subscribers are served on a less loaded route. Get a subscription: https://apinex.bond/subscriptions","type":"api_error","param":null,"code":null}}'
+15:21:54 released stale lease -> 200
+15:22:28 offline pool 229 problems
+15:22:28 === start; lean_ready=False models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+15:22:36 [free/gemini-4-hydrogen] took mo-374935 (open, diff 55)
+15:22:39 [free/gemini-4-hydrogen] took Erdos542.erdos_542.variants.only_two.R1.H2 (step, diff None)
+15:22:46 free/gemini-4-hydrogen on key1: 9s in 42445 out 415 ~counted 214,300 (rem before 2,450,526) fin=stop
+15:22:54 free/gemini-4-hydrogen on key1: 7s in 42910 out 427 ~counted 216,685 (rem before 2,150,506) fin=stop
+15:22:54 [free/gemini-4-hydrogen] took Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H3.R2.H2 (step, diff None)
+15:22:57 [free/deepseek-v4-pro-0813] took oeis-a101045 (open, diff 45)
+15:23:00 [free/deepseek-v4-pro-0813] took Erdos1035.erdos_1035.R2.H2 (step, diff None)
+15:23:02 free/gemini-4-hydrogen on key1: 7s in 43388 out 427 ~counted 219,075 (rem before 1,847,147) fin=stop
+15:23:03 [free/deepseek-v4-pro-0813] Erdos1035.erdos_1035.R2.H2 error RuntimeError: HTTP 402 b'{"error":{"message":"[APINEX] Daily free token allowance reached. Resets at 00:00 UTC.\\nTo remove daily caps and increase rate limits, get a subscription: https://apinex.bond/subscriptions","type":"billing_error","param":null,"code":null}}'
+15:23:05 free/deepseek-v4-pro-0813 on key1: 6s in 44397 out 235 ~counted 133,896 (rem before 1,847,147) fin=stop
+15:23:06 [free/deepseek-v4-pro-0813] stop: budget floor reached (remaining (-783956, 0))
+15:23:06 [free/deepseek-v4-pro-0813] took oeis-a058265 (open, diff 45)
+15:23:08 [free/deepseek-v4-pro-0813] stop: budget floor reached (remaining (-783956, 0))
+15:23:09 free/gemini-4-hydrogen on key1: 7s in 43866 out 427 ~counted 221,465 (rem before 1,540,442) fin=stop
+15:23:09 [free/gemini-4-hydrogen] stop: budget floor reached (remaining (-1005421, 0))
+15:23:21 [free/glm-5.3] took oeis-a350523 (open, diff 45)
+15:23:37 [free/glm-5.3] took Erdos719.erdos_719 (open, diff 60)
+15:23:40 [free/glm-5.3] stop: budget floor reached (remaining (-1005421, 0))
+15:23:41 [free/glm-5.3] stop: budget floor reached (remaining (-1005421, 0))
+15:23:44 [free/glm-5.3] took Erdos950.erdos_950.variants.sum_primes.R2.H2 (step, diff None)
+15:23:46 [free/glm-5.3] stop: budget floor reached (remaining (-1005421, 0))
+15:23:47 [free/qwen-3.8-max] took arxiv-2507.03676 (open, diff 70)
+15:23:49 [free/qwen-3.8-max] stop: budget floor reached (remaining (-1005421, 0))
+15:23:49 [free/qwen-3.8-max] took mo-302507 (open, diff 55)
+15:23:51 [free/qwen-3.8-max] stop: budget floor reached (remaining (-1005421, 0))
+15:23:57 free/gemini-4-hydrogen HTTP 503, retry in 20s
+15:24:01 free/gemini-4-hydrogen on key1: 65s in 44638 out 55 ~counted 223,465 (rem before 1,847,147) fin=stop txt='```lean\ntheorem OMA.solution : OMA.R_Erdos101_erdos_101_R3_H2_R1_H2_R3_H2_R2_H3_R2.H2 := by\n  sorry\n```'
+15:24:01 [free/gemini-4-hydrogen] Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H3.R2.H2 r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:24:03 [free/gemini-4-hydrogen] stop: budget floor reached (remaining (-1228886, 0))
+15:24:04 [free/qwen-3.8-max] took mo-301039.R1.H1 (step, diff None)
+15:24:06 [free/qwen-3.8-max] stop: budget floor reached (remaining (-1228886, 0))
+15:24:22 [free/deepseek-v4-pro-0813] took VizingConjecture.vizing_conjecture.R1.H2 (step, diff None)
+15:24:24 [free/deepseek-v4-pro-0813] stop: budget floor reached (remaining (-1228886, 0))
+15:25:33 free/gemini-4-hydrogen HTTP 503, retry in 40s
+15:27:29 free/gemini-4-hydrogen HTTP 503, retry in 60s
+15:27:52 DRY RUN: key1 694380 key2 0 lean_ready True omr_busy False deadline 2026-12-01 15:55:00
+15:29:46 [free/gemini-4-hydrogen] Erdos542.erdos_542.variants.only_two.R1.H2 error RuntimeError: HTTP 503 b'{"error":{"message":"Free models are under heavy load right now. Subscribers are served on a less loaded route. Get a subscription: https://apinex.bond/subscriptions","type":"api_error","param":null,"code":null}}'
+15:30:26 [free/gemini-4-hydrogen] took oeis-a123365.R1.H1 (step, diff None)
+15:30:28 [free/gemini-4-hydrogen] stop: budget floor reached (remaining (-1228886, 0))
+15:30:32 LTS 2026-12-01: 14 problems, 0 Lean-passed, 0 drafts, 6 calls, ~1.2M counted. gemini-4-hydrogen 0/4, deepseek-v4-pro-0813 0/4, glm-5.3 0/3, qwen-3.8-max 0/3
+15:30:33 push skipped: gh not signed in
+15:30:33 === end
+15:48:06 check-drafts meters: key1 remaining=694380 key2 remaining=25000000 (floors 300,000 / 1,200,000)
+15:48:06 checking 13 saved drafts in C:\Users\PHILIP~1\flint-agent\lts\runs\2026-12-01\drafts; lean_ready=True
+15:48:06 draft Constant6a.c6a_eq_half.R1.H2__free_qwen-3.8-max.lean: FAIL pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper lemmas you can and still close the main 
+15:48:06 draft CramerConjecture.cramer_conjecture.variants.strict_bound__free_glm-5.3.lean: FAIL pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper lemmas you can and still close the main 
+15:48:06 draft Erdos359.erdos_359.variants.isGoodFor_1_asymptotic__free_qwen-3.8-max.lean: FAIL pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper lemmas you can and still close the main 
+15:48:28 draft Erdos398.erdos_398__free_deepseek-v4-pro-0813.lean: FAIL does not compile LEAN ASSERTION VIOLATION File: D:a:/lean4/lean4/src/runtime/process.cpp Line: 143 DuplicateHandle(GetCurrentProcess(), *theirs, GetCurrentProcess(), theirs, 0, TRUE, DUPLICATE_SAME_ACCESS) libc++abi: terminating due to unca
+15:48:29 draft Erdos458.erdos_458__free_glm-5.3.lean: FAIL lint: first line must be: import FormalConjectures.ErdosProblems.«458»; must contain exactly one `theorem OMA.solution : type_of% @Erdos458.erdos_458 := ...` or `theorem OMA.disproof : ¬ (type_of% @Erdos458.erdos_458) := ...`, and no other 
+15:48:29 draft Erdos660.erdos_660.variants.Er75f__free_qwen-3.8-max.lean: FAIL pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper lemmas you can and still close the main 
+15:48:29 draft Erdos810.erdos_810.R1.H2__free_gemini-4-hydrogen.lean: FAIL pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper lemmas you can and still close the main 
+15:48:29 draft RingelConjecture.ringel_conjecture.R2.H2__free_gemini-4-hydrogen.lean: FAIL pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper lemmas you can and still close the main 
+15:49:28 draft WrittenOnTheWallII.GraphConjecture133.conjecture133.R1.H1.R2.H1__free_deepseek-v4-pro-0813.lean: FAIL does not compile LEAN ASSERTION VIOLATION File: D:a:/lean4/lean4/src/runtime/process.cpp Line: 143 DuplicateHandle(GetCurrentProcess(), *theirs, GetCurrentProcess(), theirs, 0, TRUE, DUPLICATE_SAME_ACCESS) libc++abi: terminating due to unca
+15:49:28 draft arxiv-1905.08210__free_gemini-4-hydrogen.lean: FAIL pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper lemmas you can and still close the main 
+15:49:28 draft arxiv-2609.33420__free_deepseek-v4-pro-0813.lean: FAIL pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper lemmas you can and still close the main 
+15:49:51 draft oeis-a079104__free_qwen-3.8-max.lean: FAIL does not compile LEAN ASSERTION VIOLATION File: D:a:/lean4/lean4/src/runtime/process.cpp Line: 143 DuplicateHandle(GetCurrentProcess(), *theirs, GetCurrentProcess(), theirs, 0, TRUE, DUPLICATE_SAME_ACCESS) libc++abi: terminating due to unca
+15:50:30 draft wpc-smale-6-central-configurations.R1.H2__free_qwen-3.8-max.lean: FAIL does not compile LEAN ASSERTION VIOLATION File: D:a:/lean4/lean4/src/runtime/process.cpp Line: 143 DuplicateHandle(GetCurrentProcess(), *theirs, GetCurrentProcess(), theirs, 0, TRUE, DUPLICATE_SAME_ACCESS) libc++abi: terminating due to unca
+15:50:32 start meters: key1 remaining=694380 key2 remaining=25000000 (floors 300,000 / 1,200,000)
