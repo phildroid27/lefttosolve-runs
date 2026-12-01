@@ -1,1 +1,2 @@
 LTS 2026-12-01: 14 problems, 0 Lean-passed, 0 drafts, 6 calls, ~1.2M counted. gemini-4-hydrogen 0/4, deepseek-v4-pro-0813 0/4, glm-5.3 0/3, qwen-3.8-max 0/3
+LTS 2026-12-01: 12 problems, 0 Lean-passed, 1 drafts, 3 calls, ~0.7M counted. gemini-4-hydrogen 0/3, deepseek-v4-pro-0813 0/3, glm-5.3 0/3, qwen-3.8-max 0/3

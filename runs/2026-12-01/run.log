@@ -849,3 +849,91 @@
 15:49:51 draft oeis-a079104__free_qwen-3.8-max.lean: FAIL does not compile LEAN ASSERTION VIOLATION File: D:a:/lean4/lean4/src/runtime/process.cpp Line: 143 DuplicateHandle(GetCurrentProcess(), *theirs, GetCurrentProcess(), theirs, 0, TRUE, DUPLICATE_SAME_ACCESS) libc++abi: terminating due to unca
 15:50:30 draft wpc-smale-6-central-configurations.R1.H2__free_qwen-3.8-max.lean: FAIL does not compile LEAN ASSERTION VIOLATION File: D:a:/lean4/lean4/src/runtime/process.cpp Line: 143 DuplicateHandle(GetCurrentProcess(), *theirs, GetCurrentProcess(), theirs, 0, TRUE, DUPLICATE_SAME_ACCESS) libc++abi: terminating due to unca
 15:50:32 start meters: key1 remaining=694380 key2 remaining=25000000 (floors 300,000 / 1,200,000)
+15:50:35 push rc=0 
+15:51:04 offline pool 229 problems
+15:51:04 === start; lean_ready=True models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+15:51:09 [free/gemini-4-hydrogen] took oeis-a307792.R1.H2.R1.H4 (step, diff None)
+15:51:24 [free/gemini-4-hydrogen] took mse-3271457.R1.H2 (step, diff None)
+15:51:26 [free/gemini-4-hydrogen] mse-3271457.R1.H2 error RuntimeError: HTTP 402 b'{"error":{"message":"[APINEX] Daily free token allowance reached. Resets at 00:00 UTC.\\nTo remove daily caps and increase rate limits, get a subscription: https://apinex.bond/subscriptions","type":"billing_error","param":null,"code":null}}'
+15:51:28 [free/gemini-4-hydrogen] took Erdos18.erdos_18b.R1.H2.R1.H2 (step, diff None)
+15:51:29 key1 meter snapshot 694,380
+15:51:30 [free/gemini-4-hydrogen] Erdos18.erdos_18b.R1.H2.R1.H2 error RuntimeError: HTTP 402 b'{"error":{"message":"[APINEX] Daily free token allowance reached. Resets at 00:00 UTC.\\nTo remove daily caps and increase rate limits, get a subscription: https://apinex.bond/subscriptions","type":"billing_error","param":null,"code":null}}'
+15:51:30 [free/deepseek-v4-pro-0813] took Erdos470.erdos_470.parts.i.R1.H2 (step, diff None)
+15:51:31 key1 meter snapshot 694,380
+15:51:36 [free/deepseek-v4-pro-0813] took RamanujanTau.ramanujan_petersson.R2.H2 (step, diff None)
+15:51:38 [free/deepseek-v4-pro-0813] RamanujanTau.ramanujan_petersson.R2.H2 error RuntimeError: HTTP 402 b'{"error":{"message":"[APINEX] Daily free token allowance reached. Resets at 00:00 UTC.\\nTo remove daily caps and increase rate limits, get a subscription: https://apinex.bond/subscriptions","type":"billing_error","param":null,"code":null}}'
+15:51:41 key1 meter snapshot 694,380
+15:51:46 [free/deepseek-v4-pro-0813] took OeisA262824.conjecture_5.R1.H2 (step, diff None)
+15:51:50 [free/deepseek-v4-pro-0813] OeisA262824.conjecture_5.R1.H2 error RuntimeError: HTTP 402 b'{"error":{"message":"[APINEX] Daily free token allowance reached. Resets at 00:00 UTC.\\nTo remove daily caps and increase rate limits, get a subscription: https://apinex.bond/subscriptions","type":"billing_error","param":null,"code":null}}'
+15:51:52 [free/glm-5.3] took oeis-a236413 (open, diff 45)
+15:51:53 key1 meter snapshot 694,380
+15:51:55 [free/glm-5.3] oeis-a236413 error RuntimeError: HTTP 402 b'{"error":{"message":"[APINEX] Daily free token allowance reached. Resets at 00:00 UTC.\\nTo remove daily caps and increase rate limits, get a subscription: https://apinex.bond/subscriptions","type":"billing_error","param":null,"code":null}}'
+15:51:59 [free/glm-5.3] took Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H1.R2.H2.R1.H1.R2.H1 (step, diff None)
+15:52:00 key1 meter snapshot 694,380
+15:52:01 [free/glm-5.3] Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H1.R2.H2.R1.H1.R2.H1 error RuntimeError: HTTP 402 b'{"error":{"message":"[APINEX] Daily free token allowance reached. Resets at 00:00 UTC.\\nTo remove daily caps and increase rate limits, get a subscription: https://apinex.bond/subscriptions","type":"billing_error","param":null,"code":null}}'
+15:52:01 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:52:06 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:52:06 [free/glm-5.3] took wp-hadwiger-conjecture (open, diff 60)
+15:52:07 key1 meter snapshot 694,380
+15:52:10 released stale lease -> 200
+15:52:13 released stale lease -> 200
+15:52:16 released stale lease -> 200
+15:52:19 released stale lease -> 200
+15:52:22 released stale lease -> 200
+15:52:25 released stale lease -> 200
+15:52:29 released stale lease -> 200
+15:52:31 released stale lease -> 200
+15:52:32 start meters: key1 remaining=694380 key2 remaining=25000000 (floors 300,000 / 1,200,000)
+15:53:04 offline pool 229 problems
+15:53:04 === start; lean_ready=True models=['free/gemini-4-hydrogen', 'free/deepseek-v4-pro-0813', 'free/glm-5.3', 'free/qwen-3.8-max']
+15:53:18 [free/gemini-4-hydrogen] took mo-348005 (open, diff 55)
+15:53:19 [free/gemini-4-hydrogen] took OeisA229969.conjecture_3b.R1.H2.R1.H2 (step, diff None)
+15:53:22 key1 HTTP 402 daily allowance reached; marking exhausted
+15:53:22 key1 meter snapshot 694,380
+15:53:22 [free/gemini-4-hydrogen] stop: budget floor reached after 402 (key1)
+15:53:29 [free/gemini-4-hydrogen] took Erdos104.erdos_104 (open, diff 71)
+15:53:31 key1 HTTP 402 daily allowance reached; marking exhausted
+15:53:31 key1 meter snapshot 694,380
+15:53:31 [free/gemini-4-hydrogen] stop: budget floor reached after 402 (key1)
+15:53:38 [free/deepseek-v4-pro-0813] took WilsonPrime.infinitely_many_wilson_primes.R1.H2 (step, diff None)
+15:53:40 key1 HTTP 402 daily allowance reached; marking exhausted
+15:53:40 key1 meter snapshot 694,380
+15:53:40 [free/deepseek-v4-pro-0813] stop: budget floor reached after 402 (key1)
+15:53:49 [free/deepseek-v4-pro-0813] took WeierstrassCurve.Affine.Rat.weakBSD.R1.H2.R2.H1.R1.H2 (step, diff None)
+15:53:51 key1 HTTP 402 daily allowance reached; marking exhausted
+15:53:51 key1 meter snapshot 694,380
+15:53:51 [free/deepseek-v4-pro-0813] stop: budget floor reached after 402 (key1)
+15:53:52 [free/deepseek-v4-pro-0813] took oeis-a072340.R1.H1.R1.H1 (step, diff None)
+15:53:54 key1 HTTP 402 daily allowance reached; marking exhausted
+15:53:54 key1 meter snapshot 694,380
+15:53:54 [free/deepseek-v4-pro-0813] stop: budget floor reached after 402 (key1)
+15:54:05 [free/glm-5.3] took opg-a-nowhere-zero-point-in-a-linear-mapping.R1.H1 (step, diff None)
+15:54:08 key1 HTTP 402 daily allowance reached; marking exhausted
+15:54:08 key1 meter snapshot 694,380
+15:54:08 [free/glm-5.3] stop: budget floor reached after 402 (key1)
+15:54:11 [free/glm-5.3] took oeis-a327943.R1.H2 (step, diff None)
+15:54:13 key1 HTTP 402 daily allowance reached; marking exhausted
+15:54:13 key1 meter snapshot 694,380
+15:54:13 [free/glm-5.3] stop: budget floor reached after 402 (key1)
+15:54:16 desk next step -> 409 {"error":"too_many_leases","limit":10,"boardOn":false}
+15:54:22 [free/glm-5.3] took wp-ryser-s-conjecture.R2.H2 (step, diff None)
+15:54:24 key1 HTTP 402 daily allowance reached; marking exhausted
+15:54:25 key1 meter snapshot 694,380
+15:54:25 [free/glm-5.3] stop: budget floor reached after 402 (key1)
+15:54:25 [free/qwen-3.8-max] took mo-513787.R1.H1 (step, diff None)
+15:54:27 key1 HTTP 402 daily allowance reached; marking exhausted
+15:54:28 key1 meter snapshot 694,380
+15:54:28 [free/qwen-3.8-max] stop: budget floor reached after 402 (key1)
+15:54:29 [free/qwen-3.8-max] took Green36.green_36 (open, diff 60)
+15:54:31 key1 HTTP 402 daily allowance reached; marking exhausted
+15:54:31 key1 meter snapshot 694,380
+15:54:31 [free/qwen-3.8-max] stop: budget floor reached after 402 (key1)
+15:54:38 free/gemini-4-hydrogen HTTP 502, retry in 20s
+15:54:47 [free/qwen-3.8-max] took Erdos1180.erdos_1180.variants.optimal (open, diff 47)
+15:54:57 free/qwen-3.8-max on key1: 9s in 47478 out 255 ~counted 238,665 (rem before 694,380) fin=stop
+15:54:57 [free/qwen-3.8-max] Erdos1180.erdos_1180.variants.optimal r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:55:05 free/qwen-3.8-max on key2: 8s in 47831 out 256 ~counted 240,435 (rem before 25,000,000) fin=stop
+15:55:05 [free/qwen-3.8-max] Erdos1180.erdos_1180.variants.optimal r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:56:14 free/gemini-4-hydrogen HTTP 503, retry in 40s
+15:57:59 free/gemini-4-hydrogen on key1: 280s in 51083 out 234 ~counted 256,585 (rem before 694,380) fin=stop
+15:58:07 LTS 2026-12-01: 12 problems, 0 Lean-passed, 1 drafts, 3 calls, ~0.7M counted. gemini-4-hydrogen 0/3, deepseek-v4-pro-0813 0/3, glm-5.3 0/3, qwen-3.8-max 0/3

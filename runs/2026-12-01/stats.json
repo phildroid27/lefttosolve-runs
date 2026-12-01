@@ -1,23 +1,23 @@
 {
- "calls": 6,
- "counted_est": 1228886,
- "problems": 14,
+ "calls": 3,
+ "counted_est": 735685,
+ "problems": 12,
  "passed": 0,
- "drafts": 0,
+ "drafts": 1,
  "prs": 0,
  "by_model": {
   "free/gemini-4-hydrogen": {
-   "calls": 5,
-   "counted_est": 1094990,
+   "calls": 1,
+   "counted_est": 256585,
    "passed": 0,
-   "problems": 4,
-   "fails": 1
+   "problems": 3,
+   "fails": 0
   },
   "free/deepseek-v4-pro-0813": {
-   "calls": 1,
-   "counted_est": 133896,
+   "calls": 0,
+   "counted_est": 0,
    "passed": 0,
-   "problems": 4,
+   "problems": 3,
    "fails": 0
   },
   "free/glm-5.3": {
@@ -28,12 +28,12 @@
    "fails": 0
   },
   "free/qwen-3.8-max": {
-   "calls": 0,
-   "counted_est": 0,
+   "calls": 2,
+   "counted_est": 479100,
    "passed": 0,
    "problems": 3,
-   "fails": 0
+   "fails": 2
   }
  },
- "errors": 2
+ "errors": 0
 }
