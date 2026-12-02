@@ -1,0 +1,300 @@
+{
+ "calls": 117,
+ "counted_est": 25680206,
+ "problems": 29,
+ "passed": 0,
+ "drafts": 12,
+ "prs": 0,
+ "by_model": {
+  "free/gemini-4-hydrogen": {
+   "calls": 26,
+   "counted_est": 6261190,
+   "passed": 0,
+   "problems": 5,
+   "fails": 16
+  },
+  "free/deepseek-v4-pro-0813": {
+   "calls": 17,
+   "counted_est": 2347932,
+   "passed": 0,
+   "problems": 3,
+   "fails": 14
+  },
+  "free/glm-5.3": {
+   "calls": 32,
+   "counted_est": 6087224,
+   "passed": 0,
+   "problems": 10,
+   "fails": 26
+  },
+  "free/qwen-3.8-max": {
+   "calls": 42,
+   "counted_est": 10983860,
+   "passed": 0,
+   "problems": 11,
+   "fails": 23
+  }
+ },
+ "errors": 6,
+ "problem_log": {
+  "Erdos1013.erdos_1013.parts.ii.R1.H1": {
+   "id": "Erdos1013.erdos_1013.parts.ii.R1.H1",
+   "url": "https://lefttosolve.com/p/Erdos1013.erdos_1013.parts.ii.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Erd\u0151s Problem 1013 \u2014 ii",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen",
+   "draft": true
+  },
+  "Erdos552.erdos_552.parts.ii.R2.H2": {
+   "id": "Erdos552.erdos_552.parts.ii.R2.H2",
+   "url": "https://lefttosolve.com/p/Erdos552.erdos_552.parts.ii.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 552 \u2014 ii",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "oeis-a072340.R1.H1.R1.H1": {
+   "id": "oeis-a072340.R1.H1.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a072340.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a072340.R1.H1",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "oeis-a343974.R1.H2": {
+   "id": "oeis-a343974.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a343974.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A343974: Even numbers k such that the two sets of primes in the Goldbach representation of k and k+2 as the sum of two odd primes do not in",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "oeis-a303393.R1.H2": {
+   "id": "oeis-a303393.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a303393.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A303393: Numbers of the form x*(x+1)/2 + 5^y with x and y nonnegative integers.",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "oeis-a083754": {
+   "id": "oeis-a083754",
+   "url": "https://lefttosolve.com/p/oeis-a083754",
+   "result": "draft",
+   "title": "A083754: a(1) = 1 and then smallest odd number not occurring earlier such that the concatenation a(1)a(2)a(3)... is a prime.",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 45,
+   "draft": true
+  },
+  "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H3.R2.H1.R1.H3": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H3.R2.H1.R1.H3",
+   "url": "https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H3.R2.H1.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H3.R2.H1",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos30.erdos_30.R1.H1.R1.H2": {
+   "id": "Erdos30.erdos_30.R1.H1.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos30.erdos_30.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos30.erdos_30.R1.H1",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a347756.R1.H1": {
+   "id": "oeis-a347756.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a347756.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A347756: Local minima in A347113.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a369375.R1.H1": {
+   "id": "oeis-a369375.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a369375.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A369375: Numbers m such that the Mersenne number 2^m - 1 is a de Polignac number (A006285).",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "Erdos628.erdos_628": {
+   "id": "Erdos628.erdos_628",
+   "url": "https://lefttosolve.com/p/Erdos628.erdos_628",
+   "result": "none",
+   "title": "Erdos628.erdos_628",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 50
+  },
+  "Erdos695.erdos_695.variants.upperBound": {
+   "id": "Erdos695.erdos_695.variants.upperBound",
+   "url": "https://lefttosolve.com/p/Erdos695.erdos_695.variants.upperBound",
+   "result": "draft",
+   "title": "Erdos695.erdos_695.variants.upperBound",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 48,
+   "draft": true
+  },
+  "Erdos1055.erdos_1055.variants.selfridge_limit": {
+   "id": "Erdos1055.erdos_1055.variants.selfridge_limit",
+   "url": "https://lefttosolve.com/p/Erdos1055.erdos_1055.variants.selfridge_limit",
+   "result": "none",
+   "title": "Erdos1055.erdos_1055.variants.selfridge_limit",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 46
+  },
+  "Erdos936.erdos_936.variants.factorial_sub_one": {
+   "id": "Erdos936.erdos_936.variants.factorial_sub_one",
+   "url": "https://lefttosolve.com/p/Erdos936.erdos_936.variants.factorial_sub_one",
+   "result": "draft",
+   "title": "Erdos936.erdos_936.variants.factorial_sub_one",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 47,
+   "draft": true
+  },
+  "Erdos418.erdos_418.variants.odd_noncototient": {
+   "id": "Erdos418.erdos_418.variants.odd_noncototient",
+   "url": "https://lefttosolve.com/p/Erdos418.erdos_418.variants.odd_noncototient",
+   "result": "none",
+   "title": "Erdos418.erdos_418.variants.odd_noncototient",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one": {
+   "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "url": "https://lefttosolve.com/p/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "result": "none",
+   "title": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 48
+  },
+  "Erdos1003.erdos_1003.variants.Icc": {
+   "id": "Erdos1003.erdos_1003.variants.Icc",
+   "url": "https://lefttosolve.com/p/Erdos1003.erdos_1003.variants.Icc",
+   "result": "none",
+   "title": "Erdos1003.erdos_1003.variants.Icc",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 47
+  },
+  "Erdos291.erdos_291.variants.shiu_heuristic_density_zero": {
+   "id": "Erdos291.erdos_291.variants.shiu_heuristic_density_zero",
+   "url": "https://lefttosolve.com/p/Erdos291.erdos_291.variants.shiu_heuristic_density_zero",
+   "result": "draft",
+   "title": "Erdos291.erdos_291.variants.shiu_heuristic_density_zero",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 48,
+   "draft": true
+  },
+  "Erdos967.erdos_967.variants.finite": {
+   "id": "Erdos967.erdos_967.variants.finite",
+   "url": "https://lefttosolve.com/p/Erdos967.erdos_967.variants.finite",
+   "result": "none",
+   "title": "Erdos967.erdos_967.variants.finite",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "Erdos617.erdos_617": {
+   "id": "Erdos617.erdos_617",
+   "url": "https://lefttosolve.com/p/Erdos617.erdos_617",
+   "result": "draft",
+   "title": "Erdos617.erdos_617",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 50,
+   "draft": true
+  },
+  "Erdos400.erdos_400.parts.i.R1.H2": {
+   "id": "Erdos400.erdos_400.parts.i.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos400.erdos_400.parts.i.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Erd\u0151s Problem 400 \u2014 i",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen",
+   "draft": true
+  },
+  "OeisA218585.conjecture_1": {
+   "id": "OeisA218585.conjecture_1",
+   "url": "https://lefttosolve.com/p/OeisA218585.conjecture_1",
+   "result": "draft",
+   "title": "Partitions $n = x + y$ with $x^2 + xy + y^2$ prime \u2014 conjecture 1",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 52,
+   "draft": true
+  },
+  "mo-336522": {
+   "id": "mo-336522",
+   "url": "https://lefttosolve.com/p/mo-336522",
+   "result": "draft",
+   "title": "Iterated polyhedron face twisting",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55,
+   "draft": true
+  },
+  "Oppermann.oppermann_conjecture.parts.i.R1.H2": {
+   "id": "Oppermann.oppermann_conjecture.parts.i.R1.H2",
+   "url": "https://lefttosolve.com/p/Oppermann.oppermann_conjecture.parts.i.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Oppermann's Conjecture \u2014 i",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "oeis-a252503": {
+   "id": "oeis-a252503",
+   "url": "https://lefttosolve.com/p/oeis-a252503",
+   "result": "draft",
+   "title": "A252503: Smallest prime p such that Phi_n(p) is also prime, where Phi is the cyclotomic polynomial, or 0 if no such p exists.",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 45,
+   "draft": true
+  },
+  "oeis-a108069": {
+   "id": "oeis-a108069",
+   "url": "https://lefttosolve.com/p/oeis-a108069",
+   "result": "draft",
+   "title": "A108069: Number of ordered pairs (i,j) with i>=1, j>=1 and i!*j! = n.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 37,
+   "draft": true
+  },
+  "oeis-a085807.R1.H2.R1.H2": {
+   "id": "oeis-a085807.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a085807.R1.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of oeis-a085807.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a033286.R1.H2": {
+   "id": "oeis-a033286.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a033286.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A033286: a(n) = n * prime(n).",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Hilbert5.hilbert_fifth_problem.R1.H2": {
+   "id": "Hilbert5.hilbert_fifth_problem.R1.H2",
+   "url": "https://lefttosolve.com/p/Hilbert5.hilbert_fifth_problem.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Hilbert's fifth problem",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  }
+ }
+}
