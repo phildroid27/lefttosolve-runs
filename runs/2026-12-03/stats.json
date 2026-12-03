@@ -1,0 +1,645 @@
+{
+ "calls": 212,
+ "counted_est": 16032920,
+ "problems": 69,
+ "passed": 0,
+ "drafts": 14,
+ "prs": 0,
+ "by_model": {
+  "free/gemini-4-hydrogen": {
+   "calls": 42,
+   "counted_est": 3372455,
+   "passed": 0,
+   "problems": 15,
+   "fails": 17
+  },
+  "free/deepseek-v4-pro-0813": {
+   "calls": 51,
+   "counted_est": 3472386,
+   "passed": 0,
+   "problems": 17,
+   "fails": 18
+  },
+  "free/glm-5.3": {
+   "calls": 62,
+   "counted_est": 5533104,
+   "passed": 0,
+   "problems": 18,
+   "fails": 17
+  },
+  "free/qwen-3.8-max": {
+   "calls": 57,
+   "counted_est": 3654975,
+   "passed": 0,
+   "problems": 19,
+   "fails": 17
+  }
+ },
+ "errors": 31,
+ "problem_log": {
+  "Kurepa.kurepa_conjecture.R1.H2.R1.H2": {
+   "id": "Kurepa.kurepa_conjecture.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/Kurepa.kurepa_conjecture.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Kurepa.kurepa_conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "Erdos604.erdos_604.variants.average.R1.H2.R1.H1": {
+   "id": "Erdos604.erdos_604.variants.average.R1.H2.R1.H1",
+   "url": "https://lefttosolve.com/p/Erdos604.erdos_604.variants.average.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos604.erdos_604.variants.average.R1.H2",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "opg-black-and-white-cycle-conjecture": {
+   "id": "opg-black-and-white-cycle-conjecture",
+   "url": "https://lefttosolve.com/p/opg-black-and-white-cycle-conjecture",
+   "result": "draft",
+   "title": "Black and White Cycle Conjecture",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 78,
+   "draft": true
+  },
+  "mo-471139": {
+   "id": "mo-471139",
+   "url": "https://lefttosolve.com/p/mo-471139",
+   "result": "none",
+   "title": "Searching for a proof of the pattern and identification of integer coefficients for the A329369",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 55
+  },
+  "Erdos1052.erdos_1052.R2.H2.R3.H2.R2.H1.R4.H2": {
+   "id": "Erdos1052.erdos_1052.R2.H2.R3.H2.R2.H1.R4.H2",
+   "url": "https://lefttosolve.com/p/Erdos1052.erdos_1052.R2.H2.R3.H2.R2.H1.R4.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1052.erdos_1052.R2.H2.R3.H2.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R2.H1": {
+   "id": "Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R2.H1",
+   "url": "https://lefttosolve.com/p/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos713.erdos_713.parts.i.R1.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "mo-511838": {
+   "id": "mo-511838",
+   "url": "https://lefttosolve.com/p/mo-511838",
+   "result": "none",
+   "title": "Asymptotics of harmonic knapsack problem",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 56
+  },
+  "mo-352463": {
+   "id": "mo-352463",
+   "url": "https://lefttosolve.com/p/mo-352463",
+   "result": "none",
+   "title": "The Octahedral Axiom in group theory",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "arxiv-2008.00561": {
+   "id": "arxiv-2008.00561",
+   "url": "https://lefttosolve.com/p/arxiv-2008.00561",
+   "result": "none",
+   "title": "Tree pivot-minors and linear rank-width",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 70
+  },
+  "mo-328165.R1.H1": {
+   "id": "mo-328165.R1.H1",
+   "url": "https://lefttosolve.com/p/mo-328165.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Do two integral matrices generate a free group?",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "Erdos626.erdos_626.variants.h_odd_conjecture": {
+   "id": "Erdos626.erdos_626.variants.h_odd_conjecture",
+   "url": "https://lefttosolve.com/p/Erdos626.erdos_626.variants.h_odd_conjecture",
+   "result": "none",
+   "title": "Erdos626.erdos_626.variants.h_odd_conjecture",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 47
+  },
+  "Erdos375.erdos_375": {
+   "id": "Erdos375.erdos_375",
+   "url": "https://lefttosolve.com/p/Erdos375.erdos_375",
+   "result": "none",
+   "title": "Erdos375.erdos_375",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 49
+  },
+  "Erdos1055.erdos_1055.variants.selfridge_limit": {
+   "id": "Erdos1055.erdos_1055.variants.selfridge_limit",
+   "url": "https://lefttosolve.com/p/Erdos1055.erdos_1055.variants.selfridge_limit",
+   "result": "none",
+   "title": "Erdos1055.erdos_1055.variants.selfridge_limit",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 46
+  },
+  "Erdos535.erdos_535.variants.sunflower_strong": {
+   "id": "Erdos535.erdos_535.variants.sunflower_strong",
+   "url": "https://lefttosolve.com/p/Erdos535.erdos_535.variants.sunflower_strong",
+   "result": "draft",
+   "title": "Erdos535.erdos_535.variants.sunflower_strong",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 49,
+   "draft": true
+  },
+  "Erdos366.erdos_366": {
+   "id": "Erdos366.erdos_366",
+   "url": "https://lefttosolve.com/p/Erdos366.erdos_366",
+   "result": "none",
+   "title": "Erdos366.erdos_366",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 49
+  },
+  "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus": {
+   "id": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "url": "https://lefttosolve.com/p/ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "result": "none",
+   "title": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 48
+  },
+  "mo-83084": {
+   "id": "mo-83084",
+   "url": "https://lefttosolve.com/p/mo-83084",
+   "result": "none",
+   "title": "Intrinsic measure on symmetric semi positive definite matrices?",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 55
+  },
+  "arxiv-2010.01390.R1.H1": {
+   "id": "arxiv-2010.01390.R1.H1",
+   "url": "https://lefttosolve.com/p/arxiv-2010.01390.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Broadcasting on Two-Dimensional Regular Grids",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "OeisA256544.conjecture.R1.H2": {
+   "id": "OeisA256544.conjecture.R1.H2",
+   "url": "https://lefttosolve.com/p/OeisA256544.conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Ways to write $n$ as the sum of three elements of $\\{\\lfloor T(x)/3 \\rfloor : x \\ge 1\\}$",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "oeis-a097977.R1.H2": {
+   "id": "oeis-a097977.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a097977.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A097977: Smallest prime p such that p+n is the product of exactly n distinct primes.",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "oeis-a339883.R1.H1": {
+   "id": "oeis-a339883.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a339883.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A339883: Values of Euler's totient phi for A050498.",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "oeis-a182987": {
+   "id": "oeis-a182987",
+   "url": "https://lefttosolve.com/p/oeis-a182987",
+   "result": "draft",
+   "title": "A182987: Least a + b such that a*b = A002110(n), the product of the first n primes, where a, b are positive integers.",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 45,
+   "draft": true
+  },
+  "Lemoine.lemoine_conjecture_extension.R1.H2": {
+   "id": "Lemoine.lemoine_conjecture_extension.R1.H2",
+   "url": "https://lefttosolve.com/p/Lemoine.lemoine_conjecture_extension.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Lemoine's conjectures \u2014 lemoine conjecture extension",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "RiemannZetaValues.irrational_nine.R1.H2": {
+   "id": "RiemannZetaValues.irrational_nine.R1.H2",
+   "url": "https://lefttosolve.com/p/RiemannZetaValues.irrational_nine.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Particular values of the Riemann zeta function \u2014 irrational nine",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "Erdos1072.erdos_1072.variants.littleo.R1.H1": {
+   "id": "Erdos1072.erdos_1072.variants.littleo.R1.H1",
+   "url": "https://lefttosolve.com/p/Erdos1072.erdos_1072.variants.littleo.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 1072 \u2014 littleo",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "mo-392047": {
+   "id": "mo-392047",
+   "url": "https://lefttosolve.com/p/mo-392047",
+   "result": "none",
+   "title": "Is this \"semi-tensor product\" something recently invented? Are there other usages of it?",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 55
+  },
+  "Erdos687.erdos_687.parts.iii.R2.H2": {
+   "id": "Erdos687.erdos_687.parts.iii.R2.H2",
+   "url": "https://lefttosolve.com/p/Erdos687.erdos_687.parts.iii.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 687 \u2014 iii",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "oeis-a088250.R1.H2": {
+   "id": "oeis-a088250.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a088250.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A088250: a(n) is the smallest number k such that r*k + 1 is prime for all r = 1 to n.",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "mo-145144.R1.H2": {
+   "id": "mo-145144.R1.H2",
+   "url": "https://lefttosolve.com/p/mo-145144.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Determine whether if $n$ is a primitive pseudoperfect (semiperfect) number, then $\\sigma(n)<2^{\\sigma_0(n)}$",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "oeis-a234429.R1.H1": {
+   "id": "oeis-a234429.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a234429.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A234429: Numbers which are the digital sum of the square of some prime.",
+   "kind": "step",
+   "model": "free/qwen-3.8-max",
+   "draft": true
+  },
+  "oeis-a108317": {
+   "id": "oeis-a108317",
+   "url": "https://lefttosolve.com/p/oeis-a108317",
+   "result": "draft",
+   "title": "A108317: Smallest a(n) such that a(n) n's plus a(n) is prime, or 0 if no such a(n) exists.",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 45,
+   "draft": true
+  },
+  "mo-87990": {
+   "id": "mo-87990",
+   "url": "https://lefttosolve.com/p/mo-87990",
+   "result": "draft",
+   "title": "Estimating Wiener process parameters",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 55,
+   "draft": true
+  },
+  "oeis-a397621.R1.H1": {
+   "id": "oeis-a397621.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a397621.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A397621: a(n) is the linear complexity over GF(2) of the binary expansion of n (as computed by the Berlekamp-Massey algorithm).",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "mo-44410": {
+   "id": "mo-44410",
+   "url": "https://lefttosolve.com/p/mo-44410",
+   "result": "none",
+   "title": "Reverse mathematics strength of  identically zero polynomials are the zero polynomial",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "Erdos418.erdos_418.variants.odd_noncototient": {
+   "id": "Erdos418.erdos_418.variants.odd_noncototient",
+   "url": "https://lefttosolve.com/p/Erdos418.erdos_418.variants.odd_noncototient",
+   "result": "none",
+   "title": "Erdos418.erdos_418.variants.odd_noncototient",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "HajosConjecture.hajos_conjecture.variants.five_six": {
+   "id": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "url": "https://lefttosolve.com/p/HajosConjecture.hajos_conjecture.variants.five_six",
+   "result": "none",
+   "title": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 47
+  },
+  "FibonacciPrimes.fib_primes_infinite.variant": {
+   "id": "FibonacciPrimes.fib_primes_infinite.variant",
+   "url": "https://lefttosolve.com/p/FibonacciPrimes.fib_primes_infinite.variant",
+   "result": "none",
+   "title": "FibonacciPrimes.fib_primes_infinite.variant",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 46
+  },
+  "Erdos945.erdos_945.variants.constant": {
+   "id": "Erdos945.erdos_945.variants.constant",
+   "url": "https://lefttosolve.com/p/Erdos945.erdos_945.variants.constant",
+   "result": "draft",
+   "title": "Erdos945.erdos_945.variants.constant",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 47,
+   "draft": true
+  },
+  "ABC.abc.variants.quality": {
+   "id": "ABC.abc.variants.quality",
+   "url": "https://lefttosolve.com/p/ABC.abc.variants.quality",
+   "result": "none",
+   "title": "ABC.abc.variants.quality",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 47
+  },
+  "Erdos850.erdos_850": {
+   "id": "Erdos850.erdos_850",
+   "url": "https://lefttosolve.com/p/Erdos850.erdos_850",
+   "result": "none",
+   "title": "Erdos850.erdos_850",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 50
+  },
+  "Erdos931.erdos_931.variants.additional_condition": {
+   "id": "Erdos931.erdos_931.variants.additional_condition",
+   "url": "https://lefttosolve.com/p/Erdos931.erdos_931.variants.additional_condition",
+   "result": "none",
+   "title": "Erdos931.erdos_931.variants.additional_condition",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 49
+  },
+  "Erdos5.erdos_5.variants.limit_point_set": {
+   "id": "Erdos5.erdos_5.variants.limit_point_set",
+   "url": "https://lefttosolve.com/p/Erdos5.erdos_5.variants.limit_point_set",
+   "result": "none",
+   "title": "Erdos5.erdos_5.variants.limit_point_set",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "Erdos766.erdos_766.variants.minExtremalNumber_estimate": {
+   "id": "Erdos766.erdos_766.variants.minExtremalNumber_estimate",
+   "url": "https://lefttosolve.com/p/Erdos766.erdos_766.variants.minExtremalNumber_estimate",
+   "result": "draft",
+   "title": "Erdos766.erdos_766.variants.minExtremalNumber_estimate",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 47,
+   "draft": true
+  },
+  "Mandelbrot.volume_frontier_mandelbrotSet_eq_zero": {
+   "id": "Mandelbrot.volume_frontier_mandelbrotSet_eq_zero",
+   "url": "https://lefttosolve.com/p/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero",
+   "result": "none",
+   "title": "Conjectures about the Mandelbrot and Multibrot sets \u2014 volume frontier mandelbrotSet eq zero",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 58
+  },
+  "oeis-a108068.R3.H1": {
+   "id": "oeis-a108068.R3.H1",
+   "url": "https://lefttosolve.com/p/oeis-a108068.R3.H1",
+   "result": "none",
+   "title": "Step H1 of A108068: Number of ordered pairs (i,j) with i>=0, j>=0 and i!*j! = n.",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "oeis-a078611.R3.H1": {
+   "id": "oeis-a078611.R3.H1",
+   "url": "https://lefttosolve.com/p/oeis-a078611.R3.H1",
+   "result": "none",
+   "title": "Step H1 of A078611: Radius of the shortest interval (of positive length) centered at prime(n) that has prime endpoints.",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "mo-179168": {
+   "id": "mo-179168",
+   "url": "https://lefttosolve.com/p/mo-179168",
+   "result": "none",
+   "title": "Is there a hyperplane avoiding two independent sets?",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 55
+  },
+  "Erdos1052.erdos_1052.R2.H1.R1.H2.R3.H2.R1.H3": {
+   "id": "Erdos1052.erdos_1052.R2.H1.R1.H2.R3.H2.R1.H3",
+   "url": "https://lefttosolve.com/p/Erdos1052.erdos_1052.R2.H1.R1.H2.R3.H2.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Erdos1052.erdos_1052.R2.H1.R1.H2.R3.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "oeis-a390380": {
+   "id": "oeis-a390380",
+   "url": "https://lefttosolve.com/p/oeis-a390380",
+   "result": "none",
+   "title": "A390380: Integers k which cannot be written in the form x^2 + y^2 - z^2, where x, y, z are integers and x^2, y^2, z^2 <= k.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "Green43.green_43.variants.alon_peres.R1.H2": {
+   "id": "Green43.green_43.variants.alon_peres.R1.H2",
+   "url": "https://lefttosolve.com/p/Green43.green_43.variants.alon_peres.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Ben Green's Open Problem 43 \u2014 alon peres",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "opg-coloring-and-immersion.R1.H1": {
+   "id": "opg-coloring-and-immersion.R1.H1",
+   "url": "https://lefttosolve.com/p/opg-coloring-and-immersion.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Coloring and immersion",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "oeis-a360053.R1.H2": {
+   "id": "oeis-a360053.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a360053.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A360053: Primes p such that each prime < p in the prime factorization of 2^(p-1) - 1 has exponent 1.",
+   "kind": "step",
+   "model": "free/qwen-3.8-max",
+   "draft": true
+  },
+  "Erdos430.erdos_430.R1.H1": {
+   "id": "Erdos430.erdos_430.R1.H1",
+   "url": "https://lefttosolve.com/p/Erdos430.erdos_430.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 430",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "CernyConjecture.cerny_conjecture.R2.H2": {
+   "id": "CernyConjecture.cerny_conjecture.R2.H2",
+   "url": "https://lefttosolve.com/p/CernyConjecture.cerny_conjecture.R2.H2",
+   "result": "none",
+   "title": "Step H2 of \u010cern\u00fd Conjecture",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2": {
+   "id": "Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2",
+   "url": "https://lefttosolve.com/p/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Arxiv.2107.12475.CollatzLike.R1.H2",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen",
+   "draft": true
+  },
+  "OeisA69191.conjecture_2.R1.H1.R1.H1": {
+   "id": "OeisA69191.conjecture_2.R1.H1.R1.H1",
+   "url": "https://lefttosolve.com/p/OeisA69191.conjecture_2.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of OeisA69191.conjecture_2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "arxiv-2504.14457": {
+   "id": "arxiv-2504.14457",
+   "url": "https://lefttosolve.com/p/arxiv-2504.14457",
+   "result": "draft",
+   "title": "Intermittency for the stochastic heat and wave equations with generalized fractional noise",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 70,
+   "draft": true
+  },
+  "Erdos1085.erdos_1085.variants.upper_d3": {
+   "id": "Erdos1085.erdos_1085.variants.upper_d3",
+   "url": "https://lefttosolve.com/p/Erdos1085.erdos_1085.variants.upper_d3",
+   "result": "none",
+   "title": "Erdos1085.erdos_1085.variants.upper_d3",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 47
+  },
+  "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three": {
+   "id": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "url": "https://lefttosolve.com/p/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "result": "none",
+   "title": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "Erdos977.erdos_977.variants.factorial": {
+   "id": "Erdos977.erdos_977.variants.factorial",
+   "url": "https://lefttosolve.com/p/Erdos977.erdos_977.variants.factorial",
+   "result": "none",
+   "title": "Erdos977.erdos_977.variants.factorial",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 47
+  },
+  "Erdos1167.erdos_1167.variants.r_eq_two": {
+   "id": "Erdos1167.erdos_1167.variants.r_eq_two",
+   "url": "https://lefttosolve.com/p/Erdos1167.erdos_1167.variants.r_eq_two",
+   "result": "none",
+   "title": "Erdos1167.erdos_1167.variants.r_eq_two",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 48
+  },
+  "Erdos739.erdos_739.variants.gch": {
+   "id": "Erdos739.erdos_739.variants.gch",
+   "url": "https://lefttosolve.com/p/Erdos739.erdos_739.variants.gch",
+   "result": "none",
+   "title": "Erdos739.erdos_739.variants.gch",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 48
+  },
+  "Erdos1210.erdos_1210.variants.er80_correction": {
+   "id": "Erdos1210.erdos_1210.variants.er80_correction",
+   "url": "https://lefttosolve.com/p/Erdos1210.erdos_1210.variants.er80_correction",
+   "result": "none",
+   "title": "Erdos1210.erdos_1210.variants.er80_correction",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 48
+  },
+  "oeis-a073341.R1.H2": {
+   "id": "oeis-a073341.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a073341.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A073341: Number of steps to reach an integer starting with (2n+1)/4 and iterating the map x -> x*ceiling(x).",
+   "kind": "step",
+   "model": "free/qwen-3.8-max",
+   "draft": true
+  },
+  "Erdos425.erdos_425.parts.i.R2.H1": {
+   "id": "Erdos425.erdos_425.parts.i.R2.H1",
+   "url": "https://lefttosolve.com/p/Erdos425.erdos_425.parts.i.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 425 \u2014 i",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "Erdos770.erdos_770.parts.iii.R2.H1": {
+   "id": "Erdos770.erdos_770.parts.iii.R2.H1",
+   "url": "https://lefttosolve.com/p/Erdos770.erdos_770.parts.iii.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 770 \u2014 iii",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a288537": {
+   "id": "oeis-a288537",
+   "url": "https://lefttosolve.com/p/oeis-a288537",
+   "result": "draft",
+   "title": "A288537: Array A(b,n) by upward antidiagonals (b>1, n>0): the eventual period of the RATS sequence in base b starting from n; 0 is for infi",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45,
+   "draft": true
+  },
+  "oeis-a365368.R1.H4": {
+   "id": "oeis-a365368.R1.H4",
+   "url": "https://lefttosolve.com/p/oeis-a365368.R1.H4",
+   "result": "none",
+   "title": "Step H4 of A365368: First integer > n reached under iteration of map x -> (5/3)*round(x) when started at n, or -1 if no such integer is ever reached.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-351734": {
+   "id": "mo-351734",
+   "url": "https://lefttosolve.com/p/mo-351734",
+   "result": "none",
+   "title": "Bounds on degrees of minimal polynomials of infinite degree algebraic extension",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 55
+  }
+ }
+}
