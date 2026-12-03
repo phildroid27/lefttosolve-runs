@@ -315,3 +315,6 @@ The operation was canceled by the user.
 
 
 16:53:58 NAS unreachable; buffered at C:\Users\PHILIP~1\flint-agent\lts\nas_buffer\lts_log.md
+16:54:13 push rc=0 
+16:55:14 net use failed TimeoutExpired
+16:55:14 NAS unreachable; buffered at C:\Users\PHILIP~1\flint-agent\lts\nas_buffer\lts_log.md
