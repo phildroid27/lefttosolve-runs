@@ -1,0 +1,324 @@
+{
+ "calls": 90,
+ "counted_est": 4161069,
+ "problems": 33,
+ "passed": 0,
+ "drafts": 5,
+ "prs": 0,
+ "by_model": {
+  "free/gemini-4-hydrogen": {
+   "calls": 23,
+   "counted_est": 537455,
+   "passed": 0,
+   "problems": 10,
+   "fails": 4
+  },
+  "free/deepseek-v4-pro-0813": {
+   "calls": 39,
+   "counted_est": 2815872,
+   "passed": 0,
+   "problems": 9,
+   "fails": 12
+  },
+  "free/glm-5.3": {
+   "calls": 12,
+   "counted_est": 553112,
+   "passed": 0,
+   "problems": 8,
+   "fails": 2
+  },
+  "free/qwen-3.8-max": {
+   "calls": 16,
+   "counted_est": 254630,
+   "passed": 0,
+   "problems": 6,
+   "fails": 2
+  }
+ },
+ "errors": 14,
+ "problem_log": {
+  "mse-2161989.R1.H2.R1.H2": {
+   "id": "mse-2161989.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/mse-2161989.R1.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of mse-2161989.R1.H2",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen",
+   "draft": true
+  },
+  "Erdos1052.erdos_1052.R2.H2.R3.H2.R3.H2.R1.H1.R2.H2.R1.H2": {
+   "id": "Erdos1052.erdos_1052.R2.H2.R3.H2.R3.H2.R1.H1.R2.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos1052.erdos_1052.R2.H2.R3.H2.R3.H2.R1.H1.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1052.erdos_1052.R2.H2.R3.H2.R3.H2.R1.H1.R2.H2",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "oeis-a088260": {
+   "id": "oeis-a088260",
+   "url": "https://lefttosolve.com/p/oeis-a088260",
+   "result": "none",
+   "title": "A088260: Primorials which yield palindromes if the trailing zeros are deleted.",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 45
+  },
+  "oeis-a257862.R1.H2": {
+   "id": "oeis-a257862.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a257862.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A257862: a(n) = n if n <= 3, otherwise a(n) is the smallest number not already used and relatively prime to a(n-1) such that the set of pri",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen",
+   "draft": true
+  },
+  "oeis-a123483": {
+   "id": "oeis-a123483",
+   "url": "https://lefttosolve.com/p/oeis-a123483",
+   "result": "none",
+   "title": "A123483: Second order Recam\u00e1n's sequence: a(0) = 0; for n > 0, a(n) = a(n-1) - A005132(n) if that number is positive and not already in the",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 45
+  },
+  "opg-behzads-conjecture.R2.H2": {
+   "id": "opg-behzads-conjecture.R2.H2",
+   "url": "https://lefttosolve.com/p/opg-behzads-conjecture.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Total Colouring Conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R2.H3.R2.H2": {
+   "id": "WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R2.H3.R2.H2",
+   "url": "https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R2.H3.R2.H2",
+   "result": "none",
+   "title": "Step H2 of WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R2.H3",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio.R2.H2": {
+   "id": "wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio.R2.H2",
+   "url": "https://lefttosolve.com/p/wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio.R2.H2",
+   "result": "none",
+   "title": "Step H2 of McMullen problem on projectively transforming sets of points into convex position",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-514243": {
+   "id": "mo-514243",
+   "url": "https://lefttosolve.com/p/mo-514243",
+   "result": "none",
+   "title": "Can this be done? Split Pascal's triangle (without the 1's) with a straight line into two regions of equal sums",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "mo-418964": {
+   "id": "mo-418964",
+   "url": "https://lefttosolve.com/p/mo-418964",
+   "result": "none",
+   "title": "Compute reduced word for element in particular free group",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 55
+  },
+  "Erdos358.erdos_358.variants.prime_set_density_representation": {
+   "id": "Erdos358.erdos_358.variants.prime_set_density_representation",
+   "url": "https://lefttosolve.com/p/Erdos358.erdos_358.variants.prime_set_density_representation",
+   "result": "none",
+   "title": "Erdos358.erdos_358.variants.prime_set_density_representation",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 50
+  },
+  "Erdos850.erdos_850": {
+   "id": "Erdos850.erdos_850",
+   "url": "https://lefttosolve.com/p/Erdos850.erdos_850",
+   "result": "none",
+   "title": "Erdos850.erdos_850",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 50
+  },
+  "Erdos1003.erdos_1003.variants.Icc": {
+   "id": "Erdos1003.erdos_1003.variants.Icc",
+   "url": "https://lefttosolve.com/p/Erdos1003.erdos_1003.variants.Icc",
+   "result": "draft",
+   "title": "Erdos1003.erdos_1003.variants.Icc",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 47,
+   "draft": true
+  },
+  "Erdos936.erdos_936.variants.factorial_add_one": {
+   "id": "Erdos936.erdos_936.variants.factorial_add_one",
+   "url": "https://lefttosolve.com/p/Erdos936.erdos_936.variants.factorial_add_one",
+   "result": "none",
+   "title": "Erdos936.erdos_936.variants.factorial_add_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "Erdos506.erdos_506.variants.small_n": {
+   "id": "Erdos506.erdos_506.variants.small_n",
+   "url": "https://lefttosolve.com/p/Erdos506.erdos_506.variants.small_n",
+   "result": "none",
+   "title": "Erdos506.erdos_506.variants.small_n",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 38
+  },
+  "Erdos542.erdos_542.variants.one_add_little_o": {
+   "id": "Erdos542.erdos_542.variants.one_add_little_o",
+   "url": "https://lefttosolve.com/p/Erdos542.erdos_542.variants.one_add_little_o",
+   "result": "none",
+   "title": "Erdos542.erdos_542.variants.one_add_little_o",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 47
+  },
+  "oeis-a159351.R1.H2.R1.H2": {
+   "id": "oeis-a159351.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a159351.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a159351.R1.H2",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "OeisA189409.conjecture_2.R2.H1": {
+   "id": "OeisA189409.conjecture_2.R2.H1",
+   "url": "https://lefttosolve.com/p/OeisA189409.conjecture_2.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Primorial squared plus one \u2014 conjecture 2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2": {
+   "id": "PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2",
+   "url": "https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2",
+   "result": "none",
+   "title": "Step H2 of PoincareConjecture \u2014 smooth dimension four",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "ABC.abc.variants.lt_constant_mul": {
+   "id": "ABC.abc.variants.lt_constant_mul",
+   "url": "https://lefttosolve.com/p/ABC.abc.variants.lt_constant_mul",
+   "result": "none",
+   "title": "*abc* conjecture \u2014 lt constant mul",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 47
+  },
+  "OeisA223086.conjecture.R1.H2.R1.H2": {
+   "id": "OeisA223086.conjecture.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/OeisA223086.conjecture.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of OeisA223086.conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "mo-509760": {
+   "id": "mo-509760",
+   "url": "https://lefttosolve.com/p/mo-509760",
+   "result": "none",
+   "title": "Do f.g. perfect-by-nilpotent groups \"almost\" split?",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 55
+  },
+  "oeis-a220431.R1.H2": {
+   "id": "oeis-a220431.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a220431.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A220431: Number of ways to write n=x+y (x>0, y>0) with 3x-1, 3x+1 and xy-1 all prime.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a157200": {
+   "id": "oeis-a157200",
+   "url": "https://lefttosolve.com/p/oeis-a157200",
+   "result": "draft",
+   "title": "A157200: Numbers k such that k*(2k)^k - 1 is a prime.",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 55,
+   "draft": true
+  },
+  "mo-360902": {
+   "id": "mo-360902",
+   "url": "https://lefttosolve.com/p/mo-360902",
+   "result": "draft",
+   "title": "An integral Jacobson-Morozov theorem?",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 55,
+   "draft": true
+  },
+  "Erdos617.erdos_617.R1.H3": {
+   "id": "Erdos617.erdos_617.R1.H3",
+   "url": "https://lefttosolve.com/p/Erdos617.erdos_617.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Erd\u0151s Problem 617",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "Green50.green_50.R1.H2": {
+   "id": "Green50.green_50.R1.H2",
+   "url": "https://lefttosolve.com/p/Green50.green_50.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Ben Green's Open Problem 50",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "OeisA233864.conjecture_1.R2.H2": {
+   "id": "OeisA233864.conjecture_1.R2.H2",
+   "url": "https://lefttosolve.com/p/OeisA233864.conjecture_1.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Values $m = \\sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime \u2014 conjecture 1",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "mse-5133875.R2.H1": {
+   "id": "mse-5133875.R2.H1",
+   "url": "https://lefttosolve.com/p/mse-5133875.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Signs of polynomials in $e$ and $\\pi$",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2": {
+   "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "Green14.W_3_19.R1.H3": {
+   "id": "Green14.W_3_19.R1.H3",
+   "url": "https://lefttosolve.com/p/Green14.W_3_19.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Ben Green's Open Problem 14 \u2014 W 3 19",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "Erdos595.erdos_595.R2.H1": {
+   "id": "Erdos595.erdos_595.R2.H1",
+   "url": "https://lefttosolve.com/p/Erdos595.erdos_595.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 595 (\\$250)",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "CarmichaelTotient.charmichaelTotient.R1.H4": {
+   "id": "CarmichaelTotient.charmichaelTotient.R1.H4",
+   "url": "https://lefttosolve.com/p/CarmichaelTotient.charmichaelTotient.R1.H4",
+   "result": "none",
+   "title": "Step H4 of Carmichael's totient function conjecture \u2014 charmichaelTotient",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  }
+ }
+}
