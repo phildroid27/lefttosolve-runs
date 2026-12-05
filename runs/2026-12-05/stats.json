@@ -1,0 +1,364 @@
+{
+ "calls": 133,
+ "counted_est": 13802786,
+ "problems": 38,
+ "passed": 0,
+ "drafts": 8,
+ "prs": 0,
+ "by_model": {
+  "free/gemini-4-hydrogen": {
+   "calls": 40,
+   "counted_est": 5968630,
+   "passed": 0,
+   "problems": 10,
+   "fails": 12
+  },
+  "free/deepseek-v4-pro-0813": {
+   "calls": 37,
+   "counted_est": 2956494,
+   "passed": 0,
+   "problems": 12,
+   "fails": 7
+  },
+  "free/glm-5.3": {
+   "calls": 25,
+   "counted_est": 1883012,
+   "passed": 0,
+   "problems": 8,
+   "fails": 6
+  },
+  "free/qwen-3.8-max": {
+   "calls": 31,
+   "counted_est": 2994650,
+   "passed": 0,
+   "problems": 8,
+   "fails": 3
+  }
+ },
+ "errors": 8,
+ "problem_log": {
+  "mo-131310": {
+   "id": "mo-131310",
+   "url": "https://lefttosolve.com/p/mo-131310",
+   "result": "none",
+   "title": "Removing edges from Erd\u0151s\u2013R\u00e9nyi graph to make two nodes disconnected",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 55
+  },
+  "mo-339662": {
+   "id": "mo-339662",
+   "url": "https://lefttosolve.com/p/mo-339662",
+   "result": "none",
+   "title": "Strategy of Responder in R\u00e9nyi Ulam Liar Games",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 55
+  },
+  "Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2": {
+   "id": "Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2",
+   "url": "https://lefttosolve.com/p/Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1052.erdos_1052.R3.H2.R1.H2",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "BealConjecture.beal_conjecture.R2.H3.R1.H2.R1.H1": {
+   "id": "BealConjecture.beal_conjecture.R2.H3.R1.H2.R1.H1",
+   "url": "https://lefttosolve.com/p/BealConjecture.beal_conjecture.R2.H3.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of BealConjecture.beal_conjecture.R2.H3.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R1.H1.R2.H2": {
+   "id": "Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R1.H1.R2.H2",
+   "url": "https://lefttosolve.com/p/Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R1.H1.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "mo-99770": {
+   "id": "mo-99770",
+   "url": "https://lefttosolve.com/p/mo-99770",
+   "result": "draft",
+   "title": "Largest graphs of girth at least 6",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 56,
+   "draft": true
+  },
+  "oeis-a090698.R1.H2": {
+   "id": "oeis-a090698.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a090698.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A090698: Primes of the form 2*n^2+1.",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "Erdos30.erdos_30.variants.O_one.R1.H2": {
+   "id": "Erdos30.erdos_30.variants.O_one.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos30.erdos_30.variants.O_one.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Erd\u0151s Problem 30 \u2014 O one",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "PoincareConjecture.poincare_conjecture.variants.smooth_known_cases.R3.H2": {
+   "id": "PoincareConjecture.poincare_conjecture.variants.smooth_known_cases.R3.H2",
+   "url": "https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_known_cases.R3.H2",
+   "result": "none",
+   "title": "Step H2 of PoincareConjecture \u2014 smooth known cases",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos1206.erdos_1206.parts.ii": {
+   "id": "Erdos1206.erdos_1206.parts.ii",
+   "url": "https://lefttosolve.com/p/Erdos1206.erdos_1206.parts.ii",
+   "result": "none",
+   "title": "Erd\u0151s Problem 1206 \u2014 ii",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 59
+  },
+  "DirichletCharacter.simple_prop_one_hundred.R1.H2.R1.H2": {
+   "id": "DirichletCharacter.simple_prop_one_hundred.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/DirichletCharacter.simple_prop_one_hundred.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of DirichletCharacter.simple_prop_one_hundred.R1.H2",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "oeis-a264865": {
+   "id": "oeis-a264865",
+   "url": "https://lefttosolve.com/p/oeis-a264865",
+   "result": "none",
+   "title": "A264865: Primes of the form 2^x + y (x >= 0 and 0 <= y < 2^x) such that all the numbers 2^(x-a) + (y+a) (0 < a <= x) are composite.",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 45
+  },
+  "OeisA11545.conjecture2.R1.H1": {
+   "id": "OeisA11545.conjecture2.R1.H1",
+   "url": "https://lefttosolve.com/p/OeisA11545.conjecture2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of $a(n)$ is the integer whose decimal digits are the first $n+1$ decimal digits of $\\pi$ \u2014 conjecture2",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "opg-friendly-partitions.R1.H2.R1.H1": {
+   "id": "opg-friendly-partitions.R1.H2.R1.H1",
+   "url": "https://lefttosolve.com/p/opg-friendly-partitions.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of opg-friendly-partitions.R1.H2",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  },
+  "oeis-a072217.R1.H3": {
+   "id": "oeis-a072217.R1.H3",
+   "url": "https://lefttosolve.com/p/oeis-a072217.R1.H3",
+   "result": "none",
+   "title": "Step H3 of A072217: Consider the Reverse and Add! problem (cf. A001127); of all the n-digit numbers N which eventually reach a palindrome, pick that n",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "itp-shannon-capacity-c7.R1.H2": {
+   "id": "itp-shannon-capacity-c7.R1.H2",
+   "url": "https://lefttosolve.com/p/itp-shannon-capacity-c7.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Shannon capacity of the 7-cycle",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen",
+   "draft": true
+  },
+  "opg-double-critical-graph-conjecture.R1.H3": {
+   "id": "opg-double-critical-graph-conjecture.R1.H3",
+   "url": "https://lefttosolve.com/p/opg-double-critical-graph-conjecture.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Double-critical graph conjecture",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos1060.erdos_1060.parts.i.R2.H2": {
+   "id": "Erdos1060.erdos_1060.parts.i.R2.H2",
+   "url": "https://lefttosolve.com/p/Erdos1060.erdos_1060.parts.i.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 1060 \u2014 i",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "arxiv-2610.04634": {
+   "id": "arxiv-2610.04634",
+   "url": "https://lefttosolve.com/p/arxiv-2610.04634",
+   "result": "none",
+   "title": "Exotic S^2 x S^2 candidates that are just fake",
+   "kind": "open",
+   "model": "free/deepseek-v4-pro-0813",
+   "difficulty": 70
+  },
+  "mo-481323": {
+   "id": "mo-481323",
+   "url": "https://lefttosolve.com/p/mo-481323",
+   "result": "none",
+   "title": "A non-self-intersecting unit side length polygon in a unit square has odd number of sides unless it is the square itself",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 56
+  },
+  "wp-sarnak-conjecture.R1.H2": {
+   "id": "wp-sarnak-conjecture.R1.H2",
+   "url": "https://lefttosolve.com/p/wp-sarnak-conjecture.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Sarnak conjecture",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen",
+   "draft": true
+  },
+  "Erdos1087.erdos_1087.R1.H2.R1.H2": {
+   "id": "Erdos1087.erdos_1087.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos1087.erdos_1087.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1087.erdos_1087.R1.H2",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "Erdos325.erdos_325.R1.H2.R1.H2": {
+   "id": "Erdos325.erdos_325.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos325.erdos_325.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos325.erdos_325.R1.H2",
+   "kind": "step",
+   "model": "free/qwen-3.8-max"
+  },
+  "Mersenne.infinitely_many_mersenne_primes": {
+   "id": "Mersenne.infinitely_many_mersenne_primes",
+   "url": "https://lefttosolve.com/p/Mersenne.infinitely_many_mersenne_primes",
+   "result": "draft",
+   "title": "Conjectures about Mersenne primes \u2014 infinitely many mersenne primes",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 58,
+   "draft": true
+  },
+  "wp-selberg-s-1-4-conjecture.R1.H2": {
+   "id": "wp-selberg-s-1-4-conjecture.R1.H2",
+   "url": "https://lefttosolve.com/p/wp-selberg-s-1-4-conjecture.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Selberg's 1/4 conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813",
+   "draft": true
+  },
+  "EllipticDivisibilitySequence.silverman_eds_primitive_prime_divisors.R3.H1": {
+   "id": "EllipticDivisibilitySequence.silverman_eds_primitive_prime_divisors.R3.H1",
+   "url": "https://lefttosolve.com/p/EllipticDivisibilitySequence.silverman_eds_primitive_prime_divisors.R3.H1",
+   "result": "draft",
+   "title": "Step H1 of Prime values and primitive divisors in elliptic divisibility sequences \u2014 silverman eds primitive prime divisors",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813",
+   "draft": true
+  },
+  "OeisA249609.conjecture.R2.H1": {
+   "id": "OeisA249609.conjecture.R2.H1",
+   "url": "https://lefttosolve.com/p/OeisA249609.conjecture.R2.H1",
+   "result": "draft",
+   "title": "Step H1 of Smallest $m \\in [1, n]$ such that $\\binom{n}{m}$ is evil",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen",
+   "draft": true
+  },
+  "oeis-a306238.R1.H2.R1.H1": {
+   "id": "oeis-a306238.R1.H2.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a306238.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a306238.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "itp-broadcast-channel.R1.H2": {
+   "id": "itp-broadcast-channel.R1.H2",
+   "url": "https://lefttosolve.com/p/itp-broadcast-channel.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Capacity region of the two-receiver broadcast channel",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "wp-are-infinite-sequences-of-flips-possible-in-dimensions-greater-than-3.R1.H2": {
+   "id": "wp-are-infinite-sequences-of-flips-possible-in-dimensions-greater-than-3.R1.H2",
+   "url": "https://lefttosolve.com/p/wp-are-infinite-sequences-of-flips-possible-in-dimensions-greater-than-3.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Are infinite sequences of flips possible in dimensions greater than 3?",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-423784": {
+   "id": "mo-423784",
+   "url": "https://lefttosolve.com/p/mo-423784",
+   "result": "none",
+   "title": "Is every first-countable symmetrizable space perfect?",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 55
+  },
+  "mo-419675": {
+   "id": "mo-419675",
+   "url": "https://lefttosolve.com/p/mo-419675",
+   "result": "none",
+   "title": "Is there Sperner-type lemma where the colors are on the edges?",
+   "kind": "open",
+   "model": "free/qwen-3.8-max",
+   "difficulty": 55
+  },
+  "mo-347216": {
+   "id": "mo-347216",
+   "url": "https://lefttosolve.com/p/mo-347216",
+   "result": "none",
+   "title": "Solving the inverse of a matrix under a uniform distribution",
+   "kind": "open",
+   "model": "free/gemini-4-hydrogen",
+   "difficulty": 55
+  },
+  "ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture.R1.H2.R1.H2": {
+   "id": "ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "oeis-a345079.R1.H3": {
+   "id": "oeis-a345079.R1.H3",
+   "url": "https://lefttosolve.com/p/oeis-a345079.R1.H3",
+   "result": "none",
+   "title": "Step H3 of A345079: Consider the coefficients in the expansion of the n-th cyclotomic polynomial. a(n) is the difference between the extremes.",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "oeis-a087705.R1.H2": {
+   "id": "oeis-a087705.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a087705.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A087705: First integer > n reached under iteration of map x -> (5/3)*floor(x) when started at n, or -1 if no such integer is ever reached.",
+   "kind": "step",
+   "model": "free/deepseek-v4-pro-0813"
+  },
+  "Erdos12.erdos_12.parts.iii.R1.H2": {
+   "id": "Erdos12.erdos_12.parts.iii.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos12.erdos_12.parts.iii.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 12 \u2014 iii",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "opg-antidirected-trees-in-digraphs.R1.H2.R1.H2": {
+   "id": "opg-antidirected-trees-in-digraphs.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/opg-antidirected-trees-in-digraphs.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of opg-antidirected-trees-in-digraphs.R1.H2",
+   "kind": "step",
+   "model": "free/gemini-4-hydrogen"
+  }
+ }
+}
