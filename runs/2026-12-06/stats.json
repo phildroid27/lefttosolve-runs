@@ -1,0 +1,306 @@
+{
+ "calls": 94,
+ "counted_est": 5440812,
+ "problems": 33,
+ "passed": 0,
+ "drafts": 6,
+ "prs": 0,
+ "by_model": {
+  "free/glm-5.3": {
+   "calls": 94,
+   "counted_est": 5440812,
+   "passed": 0,
+   "problems": 33,
+   "fails": 28
+  }
+ },
+ "errors": 12,
+ "problem_log": {
+  "ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture_for_finite_graphs": {
+   "id": "ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture_for_finite_graphs",
+   "url": "https://lefttosolve.com/p/ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture_for_finite_graphs",
+   "result": "none",
+   "title": "Reed's omega, delta, and chi conjecture \u2014 reed omega delta chi conjecture for finite graphs",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 59
+  },
+  "oeis-a202940.R3.H2": {
+   "id": "oeis-a202940.R3.H2",
+   "url": "https://lefttosolve.com/p/oeis-a202940.R3.H2",
+   "result": "none",
+   "title": "Step H2 of A202940: Positive numbers n such that n is not a multiple of 10 and n^3 has at most three different digits.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-350204": {
+   "id": "mo-350204",
+   "url": "https://lefttosolve.com/p/mo-350204",
+   "result": "none",
+   "title": "Writing rational number as $\\frac{a^k+b^k}{c^k+d^k}$",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "opg-high-connectivity-no-k-n.R1.H2": {
+   "id": "opg-high-connectivity-no-k-n.R1.H2",
+   "url": "https://lefttosolve.com/p/opg-high-connectivity-no-k-n.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Highly connected graphs with no K_n minor",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-299216": {
+   "id": "mo-299216",
+   "url": "https://lefttosolve.com/p/mo-299216",
+   "result": "none",
+   "title": "Fast Algorithms for sum of independent random variables",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "Erdos142.erdos_142.variants.isTheta": {
+   "id": "Erdos142.erdos_142.variants.isTheta",
+   "url": "https://lefttosolve.com/p/Erdos142.erdos_142.variants.isTheta",
+   "result": "none",
+   "title": "Erd\u0151s Problem 142 \u2014 isTheta",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 71
+  },
+  "opg-pentagon-problem.R1.H2": {
+   "id": "opg-pentagon-problem.R1.H2",
+   "url": "https://lefttosolve.com/p/opg-pentagon-problem.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Pentagon problem",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "mo-290960": {
+   "id": "mo-290960",
+   "url": "https://lefttosolve.com/p/mo-290960",
+   "result": "none",
+   "title": "Analytic Space with No Regular Points",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "Transcendental.transcendental_catalanConstant.R1.H1": {
+   "id": "Transcendental.transcendental_catalanConstant.R1.H1",
+   "url": "https://lefttosolve.com/p/Transcendental.transcendental_catalanConstant.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Open questions on transcendence of numbers \u2014 transcendental catalanConstant",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "OeisA261876.conjecture_1.R1.H2": {
+   "id": "OeisA261876.conjecture_1.R1.H2",
+   "url": "https://lefttosolve.com/p/OeisA261876.conjecture_1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Refining Lagrange's four-square theorem with $(5x^2 + 7y^2 + 9z^2)yz$ a square \u2014 conjecture 1",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge": {
+   "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "result": "draft",
+   "title": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48,
+   "draft": true
+  },
+  "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree": {
+   "id": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree",
+   "url": "https://lefttosolve.com/p/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree",
+   "result": "none",
+   "title": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "FibonacciPrimes.fib_primes_infinite.variant": {
+   "id": "FibonacciPrimes.fib_primes_infinite.variant",
+   "url": "https://lefttosolve.com/p/FibonacciPrimes.fib_primes_infinite.variant",
+   "result": "none",
+   "title": "FibonacciPrimes.fib_primes_infinite.variant",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 46
+  },
+  "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval": {
+   "id": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "url": "https://lefttosolve.com/p/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "result": "draft",
+   "title": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48,
+   "draft": true
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three": {
+   "id": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "url": "https://lefttosolve.com/p/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "result": "draft",
+   "title": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "Erdos151.erdos_151.R1.H1": {
+   "id": "Erdos151.erdos_151.R1.H1",
+   "url": "https://lefttosolve.com/p/Erdos151.erdos_151.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 151",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a013588.R1.H2": {
+   "id": "oeis-a013588.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a013588.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A013588: Smallest positive integer not the determinant of an n X n {0,1}-matrix.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-497156": {
+   "id": "mo-497156",
+   "url": "https://lefttosolve.com/p/mo-497156",
+   "result": "draft",
+   "title": "$B(\\mathcal{O})$-orbits in the affine Grassmannian",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55,
+   "draft": true
+  },
+  "OeisA230507.conjecture_2.R1.H2": {
+   "id": "OeisA230507.conjecture_2.R1.H2",
+   "url": "https://lefttosolve.com/p/OeisA230507.conjecture_2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Triples summing to $n$ with $2m+1$ and $2m^3+1$ prime \u2014 conjecture 2",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a098058.R1.H2": {
+   "id": "oeis-a098058.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a098058.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A098058: Prime(n) such that 4 does not divide the difference between prime(n) and prime(n+1).",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos80.erdos_80.parts.ii.R1.H2": {
+   "id": "Erdos80.erdos_80.parts.ii.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos80.erdos_80.parts.ii.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 80 \u2014 ii",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-445673.R1.H2": {
+   "id": "mo-445673.R1.H2",
+   "url": "https://lefttosolve.com/p/mo-445673.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Irreducibility of polynomials associated to binomial coefficients",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "arxiv-2307.09736.R2.H2": {
+   "id": "arxiv-2307.09736.R2.H2",
+   "url": "https://lefttosolve.com/p/arxiv-2307.09736.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Multipartite Ramsey numbers of complete bipartite graphs arising from algebraic combinatorial structures",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-455475": {
+   "id": "mo-455475",
+   "url": "https://lefttosolve.com/p/mo-455475",
+   "result": "none",
+   "title": "For which primes $p$ in $\\mathbb Z$ is $p\\omega$ the sum of two cubes in $\\mathbb Q(\\omega)$?",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "OeisA41.noPowerPartitionNumber.R1.H2": {
+   "id": "OeisA41.noPowerPartitionNumber.R1.H2",
+   "url": "https://lefttosolve.com/p/OeisA41.noPowerPartitionNumber.R1.H2",
+   "result": "none",
+   "title": "Step H2 of No powers as partition numbers",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a359930.R1.H2": {
+   "id": "oeis-a359930.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a359930.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A359930: The number of practical numbers strictly between A005153(n) and A005153(n)^(1+1/n).",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos954.erdos_954.variants.upper.R1.H2": {
+   "id": "Erdos954.erdos_954.variants.upper.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos954.erdos_954.variants.upper.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 954 \u2014 upper",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R3.H2.R3.H2.R2.H2": {
+   "id": "Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R3.H2.R3.H2.R2.H2",
+   "url": "https://lefttosolve.com/p/Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R3.H2.R3.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R3.H2.R3.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a294652.R1.H2": {
+   "id": "oeis-a294652.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a294652.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A294652: Positive integers k such that the sum of decimal digits of (4^k - 1) equals 3*k.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "HajosConjecture.hajos_conjecture.variants.five_six": {
+   "id": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "url": "https://lefttosolve.com/p/HajosConjecture.hajos_conjecture.variants.five_six",
+   "result": "none",
+   "title": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "AgrawalConjecture.agrawal_conjecture.variants.popovych": {
+   "id": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "url": "https://lefttosolve.com/p/AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "result": "none",
+   "title": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus": {
+   "id": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "url": "https://lefttosolve.com/p/ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "result": "none",
+   "title": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  }
+ }
+}
