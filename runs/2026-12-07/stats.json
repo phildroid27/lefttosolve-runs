@@ -1,0 +1,316 @@
+{
+ "calls": 96,
+ "counted_est": 8428576,
+ "problems": 34,
+ "passed": 0,
+ "drafts": 9,
+ "prs": 0,
+ "by_model": {
+  "free/glm-5.3": {
+   "calls": 96,
+   "counted_est": 8428576,
+   "passed": 0,
+   "problems": 34,
+   "fails": 45
+  }
+ },
+ "errors": 11,
+ "problem_log": {
+  "oeis-a231561": {
+   "id": "oeis-a231561",
+   "url": "https://lefttosolve.com/p/oeis-a231561",
+   "result": "draft",
+   "title": "A231561: Number of ways to write n = x + y with 0 < x <= y such that 2^x * y + 1 is prime.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45,
+   "draft": true
+  },
+  "OeisA63880.mod_216_of_a.R1.H2.R2.H2": {
+   "id": "OeisA63880.mod_216_of_a.R1.H2.R2.H2",
+   "url": "https://lefttosolve.com/p/OeisA63880.mod_216_of_a.R1.H2.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of OeisA63880.mod_216_of_a.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a343087.R1.H1": {
+   "id": "oeis-a343087.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a343087.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A343087: a(n) is the smallest prime p such that tau(p-1) = 2^n.",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "Erdos64.erdos_64.R2.H1.R1.H1": {
+   "id": "Erdos64.erdos_64.R2.H1.R1.H1",
+   "url": "https://lefttosolve.com/p/Erdos64.erdos_64.R2.H1.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Erdos64.erdos_64.R2.H1",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a262731.R1.H1": {
+   "id": "oeis-a262731.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a262731.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A262731: Primes p in the form pi(q^2)+pi(r^2) with q and r both prime, where pi(x) denotes the number of primes not exceeding x.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "CernyConjecture.cerny_conjecture.R3.H2.R1.H2": {
+   "id": "CernyConjecture.cerny_conjecture.R3.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/CernyConjecture.cerny_conjecture.R3.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of CernyConjecture.cerny_conjecture.R3.H2",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "mo-243497": {
+   "id": "mo-243497",
+   "url": "https://lefttosolve.com/p/mo-243497",
+   "result": "none",
+   "title": "Analogues of Goursat's Lemma for Infinite Products of Topological Groups",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "oeis-a402173.R1.H2": {
+   "id": "oeis-a402173.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a402173.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A402173: Number of primes p < 10^n such that p+2, 2p+1, 2p+3 are also primes.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a263429.R1.H2.R1.H2": {
+   "id": "oeis-a263429.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a263429.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a263429.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "aist-apn-x3-trace-ccz-permutation.R1.H3": {
+   "id": "aist-apn-x3-trace-ccz-permutation.R1.H3",
+   "url": "https://lefttosolve.com/p/aist-apn-x3-trace-ccz-permutation.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Is x\u00b3 + a\u207b\u00b9Tr(a\u00b3x\u2079) never CCZ-equivalent to a permutation in even dimension?",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "RamseyNumbers.ramsey_number_six_six": {
+   "id": "RamseyNumbers.ramsey_number_six_six",
+   "url": "https://lefttosolve.com/p/RamseyNumbers.ramsey_number_six_six",
+   "result": "none",
+   "title": "Ramsey numbers \u2014 ramsey number six six",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 58
+  },
+  "WrittenOnTheWallII.GraphConjecture189.conjecture189.R2.H2.R2.H1": {
+   "id": "WrittenOnTheWallII.GraphConjecture189.conjecture189.R2.H2.R2.H1",
+   "url": "https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture189.conjecture189.R2.H2.R2.H1",
+   "result": "none",
+   "title": "Step H1 of WrittenOnTheWallII.GraphConjecture189.conjecture189.R2.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-227080": {
+   "id": "mo-227080",
+   "url": "https://lefttosolve.com/p/mo-227080",
+   "result": "none",
+   "title": "On contractive properties of a nonlinear matrix algorithm",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "mo-203962.R2.H2": {
+   "id": "mo-203962.R2.H2",
+   "url": "https://lefttosolve.com/p/mo-203962.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Coloring a Ferrers diagram",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a401194.R1.H1": {
+   "id": "oeis-a401194.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a401194.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A401194: Nonnegative integers that do not occur as the largest incircle tangent length of a Heronian triangle.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "OeisA228591.conjecture": {
+   "id": "OeisA228591.conjecture",
+   "url": "https://lefttosolve.com/p/OeisA228591.conjecture",
+   "result": "none",
+   "title": "Determinant of odd composite sum indicator matrix",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 52
+  },
+  "oeis-a105402.R1.H2.R1.H2": {
+   "id": "oeis-a105402.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a105402.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a105402.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos734.erdos_734.R1.H2.R1.H1": {
+   "id": "Erdos734.erdos_734.R1.H2.R1.H1",
+   "url": "https://lefttosolve.com/p/Erdos734.erdos_734.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos734.erdos_734.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a187142": {
+   "id": "oeis-a187142",
+   "url": "https://lefttosolve.com/p/oeis-a187142",
+   "result": "draft",
+   "title": "A187142: Smallest number k such that the continued fraction expansion of sqrt(k) contains n distinct numbers.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45,
+   "draft": true
+  },
+  "oeis-a401477.R1.H2": {
+   "id": "oeis-a401477.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a401477.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A401477: Numbers that are not the sum of at most six 5-full numbers.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "arxiv-1809.08324.R1.H2": {
+   "id": "arxiv-1809.08324.R1.H2",
+   "url": "https://lefttosolve.com/p/arxiv-1809.08324.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Short directed cycles in bipartite digraphs",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-152689": {
+   "id": "mo-152689",
+   "url": "https://lefttosolve.com/p/mo-152689",
+   "result": "draft",
+   "title": "Consecutive averages of sequence (or difference quotients of partial sums) always square",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55,
+   "draft": true
+  },
+  "Erdos976.erdos_976.parts.i": {
+   "id": "Erdos976.erdos_976.parts.i",
+   "url": "https://lefttosolve.com/p/Erdos976.erdos_976.parts.i",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 976 \u2014 i",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 59,
+   "draft": true
+  },
+  "Erdos388.erdos_388": {
+   "id": "Erdos388.erdos_388",
+   "url": "https://lefttosolve.com/p/Erdos388.erdos_388",
+   "result": "none",
+   "title": "Erd\u0151s Problem 388",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 61
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "CramerConjecture.cramer_conjecture.variants.strict_bound": {
+   "id": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "result": "none",
+   "title": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "AlspachConjecture.alspach_conjecture.variants.oberwolfach": {
+   "id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach",
+   "url": "https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture.variants.oberwolfach",
+   "result": "none",
+   "title": "AlspachConjecture.alspach_conjecture.variants.oberwolfach",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "AgrawalConjecture.agrawal_conjecture.variants.popovych": {
+   "id": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "url": "https://lefttosolve.com/p/AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "result": "none",
+   "title": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one": {
+   "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "url": "https://lefttosolve.com/p/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "result": "none",
+   "title": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "CramerConjecture.cramer_conjecture.variants.granville": {
+   "id": "CramerConjecture.cramer_conjecture.variants.granville",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.granville",
+   "result": "none",
+   "title": "CramerConjecture.cramer_conjecture.variants.granville",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "Irrational.irrational_e_times_pi.R1.H1": {
+   "id": "Irrational.irrational_e_times_pi.R1.H1",
+   "url": "https://lefttosolve.com/p/Irrational.irrational_e_times_pi.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Open questions on irrationality of numbers \u2014 irrational e times pi",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a138004.R1.H2": {
+   "id": "oeis-a138004.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a138004.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A138004: Odd numbers k for which all nontrivial cycles of the Ducci map on k-tuples modulo 2 have the same length.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "LinearArboricityConjecture.linear_arboricity_conjecture.R2.H1": {
+   "id": "LinearArboricityConjecture.linear_arboricity_conjecture.R2.H1",
+   "url": "https://lefttosolve.com/p/LinearArboricityConjecture.linear_arboricity_conjecture.R2.H1",
+   "result": "none",
+   "title": "Step H1 of The linear arboricity conjecture",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a360589.R1.H1": {
+   "id": "oeis-a360589.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a360589.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A360589: Numbers k that set records in A355432.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  }
+ }
+}
