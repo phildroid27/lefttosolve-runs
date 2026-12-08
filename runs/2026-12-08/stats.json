@@ -1,0 +1,272 @@
+{
+ "calls": 84,
+ "counted_est": 11910216,
+ "problems": 28,
+ "passed": 0,
+ "drafts": 5,
+ "prs": 0,
+ "by_model": {
+  "free/glm-5.3": {
+   "calls": 84,
+   "counted_est": 11910216,
+   "passed": 0,
+   "problems": 28,
+   "fails": 45
+  }
+ },
+ "errors": 8,
+ "problem_log": {
+  "oeis-a083382": {
+   "id": "oeis-a083382",
+   "url": "https://lefttosolve.com/p/oeis-a083382",
+   "result": "draft",
+   "title": "A083382: Write the numbers from 1 to n^2 consecutively in n rows of length n; a(n) = minimal number of primes in a row.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45,
+   "draft": true
+  },
+  "mo-290501": {
+   "id": "mo-290501",
+   "url": "https://lefttosolve.com/p/mo-290501",
+   "result": "none",
+   "title": "Analytically continuing Euler's partition function",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "arxiv-2611.22414.R1.H1": {
+   "id": "arxiv-2611.22414.R1.H1",
+   "url": "https://lefttosolve.com/p/arxiv-2611.22414.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Small-ball asymptotics of Gaussian matrix products: Open Fermi shells and the Grassmannian",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a014688.R2.H1": {
+   "id": "oeis-a014688.R2.H1",
+   "url": "https://lefttosolve.com/p/oeis-a014688.R2.H1",
+   "result": "none",
+   "title": "Step H1 of A014688: a(n) = n-th prime + n.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a007850.R1.H3": {
+   "id": "oeis-a007850.R1.H3",
+   "url": "https://lefttosolve.com/p/oeis-a007850.R1.H3",
+   "result": "none",
+   "title": "Step H3 of A007850: Giuga numbers: composite numbers n such that p divides n/p - 1 for every prime divisor p of n.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "LatinSquare.oddOrderLatinSquareTransversal": {
+   "id": "LatinSquare.oddOrderLatinSquareTransversal",
+   "url": "https://lefttosolve.com/p/LatinSquare.oddOrderLatinSquareTransversal",
+   "result": "none",
+   "title": "Conjectures about Latin Squares \u2014 oddOrderLatinSquareTransversal",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 59
+  },
+  "mo-350656": {
+   "id": "mo-350656",
+   "url": "https://lefttosolve.com/p/mo-350656",
+   "result": "none",
+   "title": "Recognizing reflection subgroups of Coxeter groups",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "mo-291268": {
+   "id": "mo-291268",
+   "url": "https://lefttosolve.com/p/mo-291268",
+   "result": "none",
+   "title": "Infinite extensions such that every elliptic curve has finite rank",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "arxiv-2609.16392.R1.H2": {
+   "id": "arxiv-2609.16392.R1.H2",
+   "url": "https://lefttosolve.com/p/arxiv-2609.16392.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Twisted Rational Zeros and Local-Global Principles for Linear Recurrence Sequences",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a259484": {
+   "id": "oeis-a259484",
+   "url": "https://lefttosolve.com/p/oeis-a259484",
+   "result": "none",
+   "title": "A259484: Smallest nonprime number having least positive primitive root n, or 0 if no such root exists.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "ABC.abc.variants.lt_constant_mul": {
+   "id": "ABC.abc.variants.lt_constant_mul",
+   "url": "https://lefttosolve.com/p/ABC.abc.variants.lt_constant_mul",
+   "result": "none",
+   "title": "ABC.abc.variants.lt_constant_mul",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "AgrawalConjecture.agrawal_conjecture.variants.popovych": {
+   "id": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "url": "https://lefttosolve.com/p/AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "result": "none",
+   "title": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud": {
+   "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "result": "none",
+   "title": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one": {
+   "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "url": "https://lefttosolve.com/p/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "result": "none",
+   "title": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one": {
+   "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "url": "https://lefttosolve.com/p/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "result": "none",
+   "title": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular": {
+   "id": "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "url": "https://lefttosolve.com/p/LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "result": "none",
+   "title": "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three": {
+   "id": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "url": "https://lefttosolve.com/p/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "result": "none",
+   "title": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "Fuglede.FugledeConjecture.variants.dim_1": {
+   "id": "Fuglede.FugledeConjecture.variants.dim_1",
+   "url": "https://lefttosolve.com/p/Fuglede.FugledeConjecture.variants.dim_1",
+   "result": "none",
+   "title": "Fuglede.FugledeConjecture.variants.dim_1",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 46
+  },
+  "InvariantSubspaceProblem.Invariant_subspace_problem": {
+   "id": "InvariantSubspaceProblem.Invariant_subspace_problem",
+   "url": "https://lefttosolve.com/p/InvariantSubspaceProblem.Invariant_subspace_problem",
+   "result": "draft",
+   "title": "InvariantSubspaceProblem.Invariant_subspace_problem",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge": {
+   "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "result": "none",
+   "title": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus": {
+   "id": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "url": "https://lefttosolve.com/p/ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "result": "draft",
+   "title": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48,
+   "draft": true
+  },
+  "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence": {
+   "id": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "url": "https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "result": "draft",
+   "title": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "OeisA103662.conjecture.variants.a_40": {
+   "id": "OeisA103662.conjecture.variants.a_40",
+   "url": "https://lefttosolve.com/p/OeisA103662.conjecture.variants.a_40",
+   "result": "none",
+   "title": "OeisA103662.conjecture.variants.a_40",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 40
+  },
+  "HajosConjecture.hajos_conjecture.variants.five_six": {
+   "id": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "url": "https://lefttosolve.com/p/HajosConjecture.hajos_conjecture.variants.five_six",
+   "result": "none",
+   "title": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices": {
+   "id": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "url": "https://lefttosolve.com/p/MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "result": "none",
+   "title": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "SkewesNumber.skewes_number.variants.no_crossover_below_known_region": {
+   "id": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "url": "https://lefttosolve.com/p/SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "result": "none",
+   "title": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "Erdos951.erdos_951.R2.H2": {
+   "id": "Erdos951.erdos_951.R2.H2",
+   "url": "https://lefttosolve.com/p/Erdos951.erdos_951.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 951",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  }
+ }
+}
