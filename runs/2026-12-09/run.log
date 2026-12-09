@@ -1,0 +1,17 @@
+15:00:01 waiting: ApinexOneShot is running
+15:01:02 start meters: key1 remaining=0 key2 remaining=0 (floors 300,000 / 1,200,000)
+15:01:27 offline pool 31 problems
+15:01:27 === start; lean_ready=True models=['free/glm-5.3']
+15:01:28 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:01:31 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:01:36 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:01:40 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:01:43 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:01:47 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:01:51 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:01:55 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:02:00 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:02:04 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:02:08 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:02:12 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:02:15 LTS 2026-12-09: 0 problems, 0 Lean-passed, 0 drafts, 0 calls, ~0.0M counted. 

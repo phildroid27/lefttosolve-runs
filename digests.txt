@@ -7,3 +7,4 @@ LTS 2026-12-05: 38 problems, 0 Lean-passed, 8 drafts, 133 calls, ~13.8M counted.
 LTS 2026-12-06: 33 problems, 0 Lean-passed, 6 drafts, 94 calls, ~5.4M counted. glm-5.3 0/33
 LTS 2026-12-07: 34 problems, 0 Lean-passed, 9 drafts, 96 calls, ~8.4M counted. glm-5.3 0/34
 LTS 2026-12-08: 28 problems, 0 Lean-passed, 5 drafts, 84 calls, ~11.9M counted. glm-5.3 0/28
+LTS 2026-12-09: 0 problems, 0 Lean-passed, 0 drafts, 0 calls, ~0.0M counted. 
