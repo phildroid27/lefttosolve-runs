@@ -1,0 +1,140 @@
+15:00:01 waiting: ApinexOneShot is running
+15:01:02 start meters: key1 remaining=17259625 key2 remaining=0 (floors 300,000 / 1,200,000)
+15:01:28 offline pool 31 problems
+15:01:28 === start; lean_ready=True models=['free/glm-5.3']
+15:01:45 desk next step -> 503 error code: 1102
+
+15:01:53 [free/glm-5.3] took DeGiorgi.DeGiorgi_six.R1.H3 (step, diff None)
+15:01:53 [free/glm-5.3] took oeis-a271510.R1.H1 (step, diff None)
+15:01:57 [free/glm-5.3] took CramerConjecture.cramer_conjecture.variants.limsup_eq_one (open, diff 47)
+15:02:01 [free/glm-5.3] took HajosConjecture.hajos_conjecture.variants.five_six (open, diff 47)
+15:02:02 free/glm-5.3 on key1: 8s in 41890 out 120 ~counted 168,040 (rem before 17,259,625) fin=stop
+15:02:03 [free/glm-5.3] took Erdos1169.erdos_1169.variants.finite_blue_target (open, diff 47)
+15:02:06 free/glm-5.3 on key1: 8s in 49078 out 128 ~counted 196,824 (rem before 17,259,625) fin=stop
+15:02:06 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.limsup_eq_one r0 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:02:09 free/glm-5.3 on key1: 7s in 53769 out 216 ~counted 215,940 (rem before 17,259,625) fin=stop
+15:02:12 [free/glm-5.3] took LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best (open, diff 47)
+15:02:13 free/glm-5.3 on key1: 10s in 40120 out 341 ~counted 161,844 (rem before 17,007,565) fin=stop
+15:02:13 [free/glm-5.3] took FibonacciPrimes.fib_primes_infinite.variant (open, diff 46)
+15:02:13 free/glm-5.3 on key1: 7s in 49299 out 128 ~counted 197,708 (rem before 16,712,329) fin=stop
+15:02:13 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.limsup_eq_one r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:02:13 [free/glm-5.3] took MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval (open, diff 48)
+15:02:14 [free/glm-5.3] took oeis-a232802.R1.H1 (step, diff None)
+15:02:17 free/glm-5.3 on key1: 23s in 38711 out 3215 ~counted 167,704 (rem before 17,259,625) fin=stop
+15:02:18 [free/glm-5.3] took EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree (open, diff 48)
+15:02:18 [free/glm-5.3] took CramerConjecture.cramer_conjecture.variants.strict_bound (open, diff 47)
+15:02:18 free/glm-5.3 HTTP 429, retry in 20s
+15:02:20 free/glm-5.3 HTTP 429, retry in 20s
+15:02:24 free/glm-5.3 on key1: 8s in 57278 out 144 ~counted 229,688 (rem before 15,849,091) fin=stop
+15:02:24 [free/glm-5.3] took MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence (open, diff 47)
+15:02:40 free/glm-5.3 HTTP 429, retry in 40s
+15:02:43 free/glm-5.3 on key1: 28s in 56310 out 113 ~counted 225,692 (rem before 15,849,091) fin=stop
+15:02:45 free/glm-5.3 on key1: 32s in 39097 out 893 ~counted 159,960 (rem before 15,849,091) fin=stop
+15:03:01 free/glm-5.3 HTTP 429, retry in 20s
+15:03:03 free/glm-5.3 on key1: 50s in 49521 out 128 ~counted 198,596 (rem before 15,849,091) fin=stop
+15:03:03 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.limsup_eq_one r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:03:04 free/glm-5.3 on key1: 9s in 54314 out 521 ~counted 219,340 (rem before 15,597,535) fin=stop
+15:03:09 free/glm-5.3 on key1: 5s in 57453 out 144 ~counted 230,388 (rem before 15,253,003) fin=stop
+15:03:15 free/glm-5.3 on key1: 20s in 42725 out 857 ~counted 174,328 (rem before 15,253,003) fin=stop
+15:03:16 free/glm-5.3 on key1: 7s in 51433 out 157 ~counted 206,360 (rem before 13,702,039) fin=stop
+15:03:21 free/glm-5.3 HTTP 429, retry in 60s
+15:03:22 free/glm-5.3 HTTP 429, retry in 40s
+15:03:30 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 17,007,565) fin=stop txt='GLM here. Zhipu AI built me.\n\nThis target is the open Erdős–Hajnal problem: no ZFC proof is known (only under CH), so I '
+15:03:35 free/glm-5.3 on key1: 18s in 51635 out 1651 ~counted 213,144 (rem before 13,131,007) fin=stop
+15:03:39 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 15,849,091) fin=stop txt="I am working on Lehmer's Mahler measure problem variant: proving that the Mahler measure of Lehmer's polynomial is ≤ the"
+15:03:41 free/glm-5.3 on key1: 6s in 51917 out 299 ~counted 208,864 (rem before 12,629,065) fin=stop
+15:03:42 free/glm-5.3 on key1: 87s in None out None ~counted 0 (rem before 15,849,091) fin=stop txt="I'll analyze this problem carefully. The statement is:\n\nFor all `n k : ℕ`, if `65 ≤ n` and `k` is odd, then `n.factorial"
+15:03:46 free/glm-5.3 on key1: 15s in 44259 out 557 ~counted 179,264 (rem before 12,948,781) fin=stop
+15:03:46 free/glm-5.3 HTTP 429, retry in 20s
+15:03:47 free/glm-5.3 on key1: 6s in 58459 out 188 ~counted 234,588 (rem before 12,092,323) fin=stop
+15:03:51 free/glm-5.3 on key1: 36s in 43433 out 1649 ~counted 180,328 (rem before 13,440,547) fin=stop
+15:03:51 [free/glm-5.3] MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:03:52 [free/glm-5.3] took PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer (open, diff 47)
+15:03:53 free/glm-5.3 on key1: 50s in 49744 out 128 ~counted 199,488 (rem before 14,376,631) fin=stop
+15:03:53 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.limsup_eq_one r3 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:03:59 free/glm-5.3 on key1: 20s in 48138 out 2693 ~counted 203,324 (rem before 12,405,619) fin=stop
+15:04:22 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.strict_bound error RuntimeError: HTTP 429 b'{"error":{"message":"Too many concurrent requests for this account. Wait for in-flight requests to finish.","type":"rate_limit_error","code":"concurrency_limit"}}'
+15:04:23 free/glm-5.3 on key1: 37s in 44723 out 587 ~counted 181,240 (rem before 11,635,057) fin=stop
+15:04:30 free/glm-5.3 on key1: 6s in 50031 out 503 ~counted 202,136 (rem before 10,136,605) fin=stop
+15:04:38 free/glm-5.3 on key1: 8s in 50562 out 498 ~counted 204,240 (rem before 9,833,401) fin=stop
+15:04:47 free/glm-5.3 on key1: 51s in 48891 out 443 ~counted 197,336 (rem before 11,012,683) fin=stop
+15:04:49 free/glm-5.3 on key1: 110s in 56451 out 223 ~counted 226,696 (rem before 14,914,465) fin=stop
+15:04:49 [free/glm-5.3] FibonacciPrimes.fib_primes_infinite.variant r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:04:50 free/glm-5.3 on key1: 51s in 49964 out 128 ~counted 200,368 (rem before 10,713,451) fin=stop
+15:04:50 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.limsup_eq_one r4 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:04:53 free/glm-5.3 on key1: 57s in 43141 out 1026 ~counted 176,668 (rem before 10,713,451) fin=stop
+15:04:53 free/glm-5.3 on key1: 6s in 49361 out 443 ~counted 199,216 (rem before 9,231,037) fin=stop
+15:04:55 [free/glm-5.3] took PrimorialPrime.infinitely_many_primorial_primes.variants.composite (open, diff 47)
+15:04:56 free/glm-5.3 on key1: 17s in 51089 out 498 ~counted 206,348 (rem before 9,527,041) fin=stop
+15:04:57 free/glm-5.3 on key1: 7s in 56769 out 239 ~counted 228,032 (rem before 8,890,993) fin=stop
+15:04:57 [free/glm-5.3] FibonacciPrimes.fib_primes_infinite.variant r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:04:59 free/glm-5.3 on key1: 5s in 49833 out 443 ~counted 201,104 (rem before 8,026,615) fin=stop
+15:05:01 [free/glm-5.3] took SkewesNumber.skewes_number.variants.no_crossover_below_known_region (open, diff 47)
+15:05:05 free/glm-5.3 on key1: 6s in 50304 out 443 ~counted 202,988 (rem before 7,073,389) fin=stop
+15:05:08 [free/glm-5.3] took UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight (open, diff 48)
+15:05:09 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 11,903,953) fin=stop txt='Let me work through this problem carefully.\n\nThe statement to prove is:\n∀ n k : ℕ, 65 ≤ n → Odd k → let a := 2^(n!.facto'
+15:05:35 free/glm-5.3 on key1: 37s in 53778 out 3596 ~counted 229,496 (rem before 7,375,045) fin=stop
+15:05:38 free/glm-5.3 on key1: 47s in 50188 out 128 ~counted 201,264 (rem before 8,590,441) fin=stop
+15:05:38 [free/glm-5.3] CramerConjecture.cramer_conjecture.variants.limsup_eq_one r5 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:05:40 [free/glm-5.3] took AgrawalConjecture.agrawal_conjecture.variants.popovych (open, diff 48)
+15:06:23 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 7,717,093) fin=stop txt='The target statement is an open problem: it asks whether infinitely many numbers of the form `p_n# + 1` or `p_n# - 1` ar'
+15:06:30 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 7,073,389) fin=stop txt="I'll analyze this problem carefully.\n\nThe statement asks to prove that π(n) ≤ li(n) for all integers n ≥ 2 below e^727.9"
+15:06:35 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 6,577,615) fin=stop txt='I need to analyze this problem carefully. Let me first understand what H1 is asking:\n\nFor all n ≥ 65 and odd k, let a = '
+15:06:36 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 6,577,615) fin=stop txt="I'm GLM, made by Zhipu AI. I'll work on this Lean 4 problem.\n\nLet me first understand the target statement and check if "
+15:06:49 free/glm-5.3 on key1: 13s in 50314 out 1407 ~counted 206,884 (rem before 5,114,473) fin=stop
+15:06:49 [free/glm-5.3] UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight r1 rejected: pre-check: forbidden token '#A' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper lem
+15:07:09 free/glm-5.3 on key1: 87s in None out None ~counted 0 (rem before 5,931,475) fin=stop txt="This is an open problem (Popovych's strengthening of Agrawal's conjecture). I will test small cases computationally to d"
+15:07:46 free/glm-5.3 on key1: 56s in 51812 out 1396 ~counted 212,832 (rem before 4,804,147) fin=stop
+15:07:49 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 5,713,561) fin=stop txt='I need to write a Lean 4 proof for this problem. Let me analyze the situation carefully.\n\nThe problem asks to prove that'
+15:07:49 [free/glm-5.3] PrimorialPrime.infinitely_many_primorial_primes.variants.composite r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:08:01 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 5,311,741) fin=stop txt='The user wants me to send the complete Lean file in a ```lean block. Let me work on proving this statement.\n\nThe stateme'
+15:09:16 free/glm-5.3 on key1: 87s in None out None ~counted 0 (rem before 4,075,309) fin=stop txt='The user is asking me to prove an open mathematical problem (infinitely many composite primorial numbers ±1), which is c'
+15:09:16 [free/glm-5.3] PrimorialPrime.infinitely_many_primorial_primes.variants.composite r2 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:09:28 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 3,870,403) fin=stop txt='I need to carefully analyze this problem and write a complete Lean 4 proof. Let me think through the mathematics first.\n'
+15:10:44 free/glm-5.3 on key1: 87s in None out None ~counted 0 (rem before 3,657,673) fin=stop txt='The user wants me to submit a complete Lean 4 file without `sorry`. The problem is an open mathematical problem (infinit'
+15:10:44 [free/glm-5.3] PrimorialPrime.infinitely_many_primorial_primes.variants.composite r3 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:10:54 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 3,444,481) fin=stop txt='I need to actually write the Lean file now. Let me think about what approach to use.\n\nGiven the difficulty of proving th'
+15:11:08 [free/glm-5.3] HajosConjecture.hajos_conjecture.variants.five_six r0 rejected: does not compile OMASubmission_1423.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.  Note: This linter can be disabled with `set_op
+15:11:10 [free/glm-5.3] oeis-a271510.R1.H1 r2 rejected: lint: a step needs its reduction merged first: wait for reductions/oeis-a271510.R1.lean on main before filing proofs/oeis-a271510.R1.H1.lean 
+15:11:17 [free/glm-5.3] took oeis-a004642.R1.H1.R1.H3 (step, diff None)
+15:11:19 free/glm-5.3 on key1: 9s in 42546 out 386 ~counted 171,728 (rem before 2,974,483) fin=stop
+15:11:19 [free/glm-5.3] oeis-a271510.R1.H1 r3 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:11:33 free/glm-5.3 on key1: 14s in 39059 out 386 ~counted 157,780 (rem before 2,716,891) fin=stop
+15:11:38 free/glm-5.3 on key1: 5s in 41291 out 235 ~counted 166,104 (rem before 2,480,221) fin=stop
+15:11:42 [free/glm-5.3] DeGiorgi.DeGiorgi_six.R1.H3 r0 rejected: does not compile OMASubmission_1533.lean:12:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.  Note: This linter can be disabled with `set_o
+15:11:48 [free/glm-5.3] EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree r0 rejected: does not compile OMASubmission_1757.lean:11:6: error(lean.unknownIdentifier): Unknown identifier `atTop.Tendsto` OMASubmission_1757.lean:23:6: error: simp_all made no progress OMA_AUDIT_4ab85e9bac1811
+15:11:49 [free/glm-5.3] PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer r0 rejected: lint: must contain exactly one `theorem OMA.solution : type_of% @PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer := ...` or `theorem OMA.disproof : ¬ (type_of% @PrimorialPrim
+15:11:52 key1 HTTP 402 daily allowance reached; marking exhausted
+15:11:52 key1 meter recovered 2,231,065; cleared exhaustion
+15:11:52 [free/glm-5.3] stop: budget floor reached after 402 (key1)
+15:11:59 free/glm-5.3 on key1: 11s in 55115 out 472 ~counted 222,348 (rem before 2,231,065) fin=stop
+15:12:05 free/glm-5.3 on key1: 57s in 54266 out 1078 ~counted 221,376 (rem before 2,974,483) fin=stop
+15:12:11 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 3,175,675) fin=stop txt='I need to write a complete Lean 4 proof without any `sorry`. Let me think about this problem carefully.\n\nThe target is t'
+15:12:11 [free/glm-5.3] PrimorialPrime.infinitely_many_primorial_primes.variants.composite r4 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:12:24 free/glm-5.3 on key1: 13s in 60867 out 1769 ~counted 250,544 (rem before 1,315,459) fin=stop
+15:12:39 [free/glm-5.3] LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best r1 rejected: does not compile OMASubmission_1958.lean:17:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.  Note: This linter can be disabled with `set_o
+15:12:40 key1 HTTP 402 daily allowance reached; marking exhausted
+15:12:41 [free/glm-5.3] stop: budget floor reached after 402 (key1)
+15:12:44 free/glm-5.3 on key1: 86s in None out None ~counted 0 (rem before 2,974,483) fin=stop txt='This is GLM, a Zhipu AI model. The exact version is not visible from here.\n\nThe target states that for every `n > 15`, i'
+15:12:45 [free/glm-5.3] FibonacciPrimes.fib_primes_infinite.variant r3 rejected: does not compile OMASubmission_2145.lean:7:2: error: Expected type must not contain free variables   n + 1 ∈ {n | Nat.Prime (Nat.fib n)}  Hint: Use the `+revert` option to automatically clean up and r
+15:12:46 [free/glm-5.3] stop: budget floor reached (remaining (0, 0))
+15:12:47 [free/glm-5.3] AgrawalConjecture.agrawal_conjecture.variants.popovych r0 rejected: lint: first line must be: import FormalConjectures.Wikipedia.Agrawal; must contain exactly one `theorem OMA.solution : type_of% @AgrawalConjecture.agrawal_conjecture.variants.popovych := ...` or `theo
+15:12:48 [free/glm-5.3] stop: budget floor reached (remaining (0, 0))
+15:12:51 free/glm-5.3 on key1: 68s in 40631 out 3832 ~counted 177,852 (rem before 2,231,065) fin=stop
+15:12:51 [free/glm-5.3] DeGiorgi.DeGiorgi_six.R1.H3 r1 rejected: pre-check: forbidden token 'sorry' found. The file must contain NO sorry/admit/axiom/native_decide/#command/double-quote/attribute. Give a complete proof, or a disproof, or prove the strongest helper 
+15:12:52 [free/glm-5.3] stop: budget floor reached (remaining (0, 0))
+15:13:35 [free/glm-5.3] SkewesNumber.skewes_number.variants.no_crossover_below_known_region r0 rejected: does not compile OMASubmission_2346.lean:7:5: error: unexpected token 'example'; expected term OMASubmission_2346.lean:5:13: error: Invalid pattern OMA_AUDIT_380ae65d5863c3e1446f2af114f625c4 'OMA.solu
+15:13:36 [free/glm-5.3] stop: budget floor reached (remaining (0, 0))
+15:13:37 [free/glm-5.3] oeis-a271510.R1.H1 r5 rejected: lint: a step needs its reduction merged first: wait for reductions/oeis-a271510.R1.lean on main before filing proofs/oeis-a271510.R1.H1.lean 
+15:13:38 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:13:45 [free/glm-5.3] UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight r2 rejected: does not compile OMASubmission_2533.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.  Note: This linter can be disabled with `set_op
+15:13:46 [free/glm-5.3] stop: budget floor reached (remaining (0, 0))
+15:14:15 [free/glm-5.3] EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree r1 rejected: does not compile OMASubmission_2788.lean:8:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.  Note: This linter can be disabled with `set_op
+15:14:16 [free/glm-5.3] stop: budget floor reached (remaining (0, 0))
+15:14:23 [free/glm-5.3] HajosConjecture.hajos_conjecture.variants.five_six r1 rejected: does not compile OMASubmission_2921.lean:9:16: error(lean.unknownIdentifier): Unknown identifier `empty` OMASubmission_2921.lean:10:24: error(lean.unknownIdentifier): Unknown identifier `empty` OMASub
+15:14:23 [free/glm-5.3] stop: budget floor reached (remaining (0, 0))
+15:14:53 [free/glm-5.3] PrimorialPrime.infinitely_many_primorial_primes.variants.composite r5 rejected: does not compile OMASubmission_3122.lean:9:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.  Note: This linter can be disabled with `set_op
+15:14:54 [free/glm-5.3] budget floor reached before taking work ((0, 0))
+15:16:44 [free/glm-5.3] oeis-a004642.R1.H1.R1.H3 r0 rejected: does not compile OMASubmission_3255.lean:8:6: error: Tactic `tauto` failed  n : ℕ hn : 15 < n hres h₁ : n % 1458 ∈ [730, 734, 766, 838, 874, 886, 890, 962, 994, 1012, 1022, 1036, 1048, 1054, 1076, 112
+15:16:44 [free/glm-5.3] stop: budget floor reached (remaining (0, 0))
+15:16:46 LTS 2026-12-10: 18 problems, 0 Lean-passed, 4 drafts, 61 calls, ~8.8M counted. glm-5.3 0/18

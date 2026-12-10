@@ -1,0 +1,182 @@
+{
+ "calls": 61,
+ "counted_est": 8815992,
+ "problems": 18,
+ "passed": 0,
+ "drafts": 4,
+ "prs": 0,
+ "by_model": {
+  "free/glm-5.3": {
+   "calls": 61,
+   "counted_est": 8815992,
+   "passed": 0,
+   "problems": 18,
+   "fails": 31
+  }
+ },
+ "errors": 1,
+ "problem_log": {
+  "DeGiorgi.DeGiorgi_six.R1.H3": {
+   "id": "DeGiorgi.DeGiorgi_six.R1.H3",
+   "url": "https://lefttosolve.com/p/DeGiorgi.DeGiorgi_six.R1.H3",
+   "result": "none",
+   "title": "Step H3 of De Giorgi's conjecture \u2014 DeGiorgi six",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a271510.R1.H1": {
+   "id": "oeis-a271510.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a271510.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A271510: Number of ordered ways to write n as x^2 + y^2 + z^2 + w^2 with x >= y >= 0, z >= 0 and w >= 0 such that x^2 + 8*y^2 + 16*z^2 is a",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "CramerConjecture.cramer_conjecture.variants.limsup_eq_one": {
+   "id": "CramerConjecture.cramer_conjecture.variants.limsup_eq_one",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.limsup_eq_one",
+   "result": "draft",
+   "title": "CramerConjecture.cramer_conjecture.variants.limsup_eq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "HajosConjecture.hajos_conjecture.variants.five_six": {
+   "id": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "url": "https://lefttosolve.com/p/HajosConjecture.hajos_conjecture.variants.five_six",
+   "result": "none",
+   "title": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "Erdos1169.erdos_1169.variants.finite_blue_target": {
+   "id": "Erdos1169.erdos_1169.variants.finite_blue_target",
+   "url": "https://lefttosolve.com/p/Erdos1169.erdos_1169.variants.finite_blue_target",
+   "result": "none",
+   "title": "Erd\u0151s Problem 1169 \u2014 finite blue target",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best": {
+   "id": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best",
+   "url": "https://lefttosolve.com/p/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best",
+   "result": "none",
+   "title": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "FibonacciPrimes.fib_primes_infinite.variant": {
+   "id": "FibonacciPrimes.fib_primes_infinite.variant",
+   "url": "https://lefttosolve.com/p/FibonacciPrimes.fib_primes_infinite.variant",
+   "result": "none",
+   "title": "FibonacciPrimes.fib_primes_infinite.variant",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 46
+  },
+  "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval": {
+   "id": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "url": "https://lefttosolve.com/p/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "result": "none",
+   "title": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "oeis-a232802.R1.H1": {
+   "id": "oeis-a232802.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a232802.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A232802: Number of solution pairs (x,y) for x <= 11 such that x! + n = y^2 (Brocard-Ramanujan Diophantine equation) is soluble over the int",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree": {
+   "id": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree",
+   "url": "https://lefttosolve.com/p/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree",
+   "result": "none",
+   "title": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "CramerConjecture.cramer_conjecture.variants.strict_bound": {
+   "id": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "result": "none",
+   "title": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence": {
+   "id": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "url": "https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "result": "draft",
+   "title": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "result": "draft",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "SkewesNumber.skewes_number.variants.no_crossover_below_known_region": {
+   "id": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "url": "https://lefttosolve.com/p/SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "result": "none",
+   "title": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight": {
+   "id": "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "url": "https://lefttosolve.com/p/UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "result": "none",
+   "title": "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "AgrawalConjecture.agrawal_conjecture.variants.popovych": {
+   "id": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "url": "https://lefttosolve.com/p/AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "result": "none",
+   "title": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "oeis-a004642.R1.H1.R1.H3": {
+   "id": "oeis-a004642.R1.H1.R1.H3",
+   "url": "https://lefttosolve.com/p/oeis-a004642.R1.H1.R1.H3",
+   "result": "none",
+   "title": "Step H3 of oeis-a004642.R1.H1",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  }
+ }
+}
