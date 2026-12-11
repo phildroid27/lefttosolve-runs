@@ -1,0 +1,251 @@
+{
+ "calls": 97,
+ "counted_est": 12969144,
+ "problems": 25,
+ "passed": 0,
+ "drafts": 14,
+ "prs": 0,
+ "by_model": {
+  "free/glm-5.3": {
+   "calls": 97,
+   "counted_est": 12969144,
+   "passed": 0,
+   "problems": 25,
+   "fails": 55
+  }
+ },
+ "errors": 0,
+ "problem_log": {
+  "arxiv-2303.16512.R1.H2": {
+   "id": "arxiv-2303.16512.R1.H2",
+   "url": "https://lefttosolve.com/p/arxiv-2303.16512.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Hook length biases and general linear partition inequalities",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a038667.R1.H2": {
+   "id": "oeis-a038667.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a038667.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A038667: Minimal value of |product(A) - product(B)| where A and B are a partition of {1,2,3,...,n}.",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "OeisA232194.conjecture_6.R1.H2.R1.H1": {
+   "id": "OeisA232194.conjecture_6.R1.H2.R1.H1",
+   "url": "https://lefttosolve.com/p/OeisA232194.conjecture_6.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of OeisA232194.conjecture_6.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a104148.R1.H1": {
+   "id": "oeis-a104148.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a104148.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A104148: Difference between n^3 and largest m less than n^3, where m > 0 is either a prime or a square.",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a258024.R1.H2": {
+   "id": "oeis-a258024.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a258024.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A258024: Natural numbers n such that the iteration of the function floor(tan(k)) applied to n eventually reaches [the fixed point] 1 (or an",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "Erdos564.erdos_564.R2.H2.R1.H2": {
+   "id": "Erdos564.erdos_564.R2.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos564.erdos_564.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos564.erdos_564.R2.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos854.erdos_854.parts.ii": {
+   "id": "Erdos854.erdos_854.parts.ii",
+   "url": "https://lefttosolve.com/p/Erdos854.erdos_854.parts.ii",
+   "result": "none",
+   "title": "Erd\u0151s Problem 854 \u2014 ii",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 60
+  },
+  "oeis-a384132.R2.H1": {
+   "id": "oeis-a384132.R2.H1",
+   "url": "https://lefttosolve.com/p/oeis-a384132.R2.H1",
+   "result": "none",
+   "title": "Step H1 of A384132: Integers k such that the Diophantine equation x^3 + y^3 + z^3 + w^3 = k^3, where 0 < x < y < z < w has no integer solutions.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "opg-bases-of-many-weights": {
+   "id": "opg-bases-of-many-weights",
+   "url": "https://lefttosolve.com/p/opg-bases-of-many-weights",
+   "result": "none",
+   "title": "Bases of many weights",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 78
+  },
+  "Erdos1083.erdos_1083.R1.H1": {
+   "id": "Erdos1083.erdos_1083.R1.H1",
+   "url": "https://lefttosolve.com/p/Erdos1083.erdos_1083.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 1083",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one": {
+   "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "url": "https://lefttosolve.com/p/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "result": "none",
+   "title": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval": {
+   "id": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "url": "https://lefttosolve.com/p/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "result": "none",
+   "title": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "CramerConjecture.cramer_conjecture.variants.strict_bound": {
+   "id": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "result": "draft",
+   "title": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence": {
+   "id": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "url": "https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "result": "draft",
+   "title": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "Mersenne.new_mersenne_conjecture.variants.prime": {
+   "id": "Mersenne.new_mersenne_conjecture.variants.prime",
+   "url": "https://lefttosolve.com/p/Mersenne.new_mersenne_conjecture.variants.prime",
+   "result": "draft",
+   "title": "Mersenne.new_mersenne_conjecture.variants.prime",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "oeis-a276656": {
+   "id": "oeis-a276656",
+   "url": "https://lefttosolve.com/p/oeis-a276656",
+   "result": "draft",
+   "title": "A276656: Nearest integer to the inverse function of the factorial where the exponential of n is the argument.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45,
+   "draft": true
+  },
+  "mo-11212": {
+   "id": "mo-11212",
+   "url": "https://lefttosolve.com/p/mo-11212",
+   "result": "draft",
+   "title": "Lower bounds for linear forms of logarithms (a la Baker)?",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55,
+   "draft": true
+  },
+  "PrimeTuplesConjecture.prime_tuples_conjecture": {
+   "id": "PrimeTuplesConjecture.prime_tuples_conjecture",
+   "url": "https://lefttosolve.com/p/PrimeTuplesConjecture.prime_tuples_conjecture",
+   "result": "draft",
+   "title": "Prime Tuples Conjecture",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 59,
+   "draft": true
+  },
+  "OeisA233549.conjecture_2": {
+   "id": "OeisA233549.conjecture_2",
+   "url": "https://lefttosolve.com/p/OeisA233549.conjecture_2",
+   "result": "draft",
+   "title": "Number of ways to write $n = p + q$ ($q > 0$) with $p$ and $(\\phi(p)\\phi(q))^4 + 1$ prime \u2014 conjecture 2",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 53,
+   "draft": true
+  },
+  "oeis-a327421": {
+   "id": "oeis-a327421",
+   "url": "https://lefttosolve.com/p/oeis-a327421",
+   "result": "draft",
+   "title": "A327421: In a Kolakoski n-chain, point at which term of penultimate sequence seq(n-1) differs from term of final sequence seq(n) in chain, ",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45,
+   "draft": true
+  },
+  "oeis-a359505": {
+   "id": "oeis-a359505",
+   "url": "https://lefttosolve.com/p/oeis-a359505",
+   "result": "draft",
+   "title": "A359505: a(1)=2, a(2)=3, and for n >= 3, a(n) is calculated by considering in ascending order all products P of (distinct) terms from {a(1.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45,
+   "draft": true
+  },
+  "oeis-a067523": {
+   "id": "oeis-a067523",
+   "url": "https://lefttosolve.com/p/oeis-a067523",
+   "result": "none",
+   "title": "A067523: The smallest prime with a possible given digit sum.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 37
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "result": "draft",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "AgrawalConjecture.agrawal_conjecture.variants.popovych": {
+   "id": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "url": "https://lefttosolve.com/p/AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "result": "none",
+   "title": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular": {
+   "id": "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "url": "https://lefttosolve.com/p/LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "result": "none",
+   "title": "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  }
+ }
+}
