@@ -1,0 +1,33 @@
+15:00:01 waiting: ApinexOneShot is running
+15:01:02 start meters: key1 remaining=413705 key2 remaining=521825 (floors 300,000 / 1,200,000)
+15:01:27 offline pool 31 problems
+15:01:27 === start; lean_ready=True models=['free/glm-5.3']
+15:01:37 desk next step -> 503 error code: 1102
+
+15:01:39 [free/glm-5.3] took mo-275037 (open, diff 55)
+15:01:41 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:01:45 [free/glm-5.3] took OeisA105751.conjecture.variants.moll_p_mod_4_eq_1 (open, diff 41)
+15:01:45 desk next step -> 503 error code: 1102
+
+15:01:46 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:01:47 [free/glm-5.3] took BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge (open, diff 48)
+15:01:48 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:01:53 [free/glm-5.3] took PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid (open, diff 47)
+15:01:54 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:01:57 [free/glm-5.3] took MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices (open, diff 47)
+15:01:58 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:01:59 [free/glm-5.3] took OeisA103662.conjecture.variants.a_40 (open, diff 40)
+15:02:00 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:02:02 [free/glm-5.3] took CramerConjecture.cramer_conjecture.variants.granville (open, diff 47)
+15:02:04 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:02:08 [free/glm-5.3] took ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one (open, diff 48)
+15:02:09 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:02:11 [free/glm-5.3] took UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight (open, diff 48)
+15:02:13 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:02:14 [free/glm-5.3] took AgrawalConjecture.agrawal_conjecture.variants.popovych (open, diff 48)
+15:02:15 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:02:17 [free/glm-5.3] took AlspachConjecture.alspach_conjecture.variants.oberwolfach (open, diff 48)
+15:02:19 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:02:21 [free/glm-5.3] took Mersenne.new_mersenne_conjecture.variants.prime (open, diff 47)
+15:02:22 [free/glm-5.3] stop: budget floor reached (remaining (413705, 521825))
+15:02:30 LTS 2026-12-12: 12 problems, 0 Lean-passed, 0 drafts, 0 calls, ~0.0M counted. glm-5.3 0/12
