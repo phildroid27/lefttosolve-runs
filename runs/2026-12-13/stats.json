@@ -1,0 +1,385 @@
+{
+ "calls": 173,
+ "counted_est": 25204508,
+ "problems": 40,
+ "passed": 0,
+ "drafts": 21,
+ "prs": 0,
+ "by_model": {
+  "free/glm-5.3": {
+   "calls": 173,
+   "counted_est": 25204508,
+   "passed": 0,
+   "problems": 40,
+   "fails": 69
+  }
+ },
+ "errors": 8,
+ "problem_log": {
+  "mo-487119.R1.H2.R1.H2.R1.H1": {
+   "id": "mo-487119.R1.H2.R1.H2.R1.H1",
+   "url": "https://lefttosolve.com/p/mo-487119.R1.H2.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of mo-487119.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a047363": {
+   "id": "oeis-a047363",
+   "url": "https://lefttosolve.com/p/oeis-a047363",
+   "result": "draft",
+   "title": "A047363: Numbers that are congruent to {0, 2, 3, 4, 5} mod 7.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45,
+   "draft": true
+  },
+  "mo-226014.R1.H2": {
+   "id": "mo-226014.R1.H2",
+   "url": "https://lefttosolve.com/p/mo-226014.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Proving convergence is impossible for a sum of hyperbolic cosines",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "mo-236296": {
+   "id": "mo-236296",
+   "url": "https://lefttosolve.com/p/mo-236296",
+   "result": "none",
+   "title": "Self-adjusting random walk",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "opg-bouchets-6-flow-conjecture.R1.H2.R1.H2": {
+   "id": "opg-bouchets-6-flow-conjecture.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/opg-bouchets-6-flow-conjecture.R1.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of opg-bouchets-6-flow-conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a301776": {
+   "id": "oeis-a301776",
+   "url": "https://lefttosolve.com/p/oeis-a301776",
+   "result": "none",
+   "title": "A301776: Prime numbers p with the property that all even numbers n (2 < n <= 2p) are the sum of two primes <= p.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H1": {
+   "id": "Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H1",
+   "url": "https://lefttosolve.com/p/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Erdos687.erdos_687.variants.maier_pomerance.R1.H1",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a230121.R1.H2": {
+   "id": "oeis-a230121.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a230121.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A230121: Number of ways to write n = x + y + z (0 < x <= y <= z) such that x*(x+1)/2 + y*(y+1)/2 + z*(z+1)/2 is a triangular number.",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "mo-238034": {
+   "id": "mo-238034",
+   "url": "https://lefttosolve.com/p/mo-238034",
+   "result": "draft",
+   "title": "Number of critical points of a smooth function",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55,
+   "draft": true
+  },
+  "oeis-a352629.R1.H2": {
+   "id": "oeis-a352629.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a352629.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A352629: Number of ways to write n as a^2 + 2*b^2 + c^4 + 9*c^4 + 3*c^2*d^2, where a,b,c,d are nonnegative integers.",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge": {
+   "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "result": "none",
+   "title": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "AgohGiuga.agoh_giuga.variants.giuga": {
+   "id": "AgohGiuga.agoh_giuga.variants.giuga",
+   "url": "https://lefttosolve.com/p/AgohGiuga.agoh_giuga.variants.giuga",
+   "result": "draft",
+   "title": "AgohGiuga.agoh_giuga.variants.giuga",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 46,
+   "draft": true
+  },
+  "CramerConjecture.cramer_conjecture.variants.granville": {
+   "id": "CramerConjecture.cramer_conjecture.variants.granville",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.granville",
+   "result": "none",
+   "title": "CramerConjecture.cramer_conjecture.variants.granville",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices": {
+   "id": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "url": "https://lefttosolve.com/p/MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "result": "none",
+   "title": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "CramerConjecture.cramer_conjecture.variants.strict_bound": {
+   "id": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "result": "none",
+   "title": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "LocalUniformization.local_uniformization": {
+   "id": "LocalUniformization.local_uniformization",
+   "url": "https://lefttosolve.com/p/LocalUniformization.local_uniformization",
+   "result": "draft",
+   "title": "Local uniformization in positive characteristic.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 59,
+   "draft": true
+  },
+  "Grimm.grimm_conjecture_weak.R1.H1.R2.H1": {
+   "id": "Grimm.grimm_conjecture_weak.R1.H1.R2.H1",
+   "url": "https://lefttosolve.com/p/Grimm.grimm_conjecture_weak.R1.H1.R2.H1",
+   "result": "draft",
+   "title": "Step H1 of Grimm.grimm_conjecture_weak.R1.H1",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a347755.R3.H2": {
+   "id": "oeis-a347755.R3.H2",
+   "url": "https://lefttosolve.com/p/oeis-a347755.R3.H2",
+   "result": "draft",
+   "title": "Step H2 of A347755: Least k that does not appear in A347113(m), 1 <= m <= n.",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a231557.R1.H2": {
+   "id": "oeis-a231557.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a231557.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A231557: Least positive integer k <= n such that 2^k + (n - k) is prime, or 0 if such an integer k does not exist.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.H2": {
+   "id": "wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.H2",
+   "url": "https://lefttosolve.com/p/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Vitushkin's conjecture on compact subsets of $\\mathbb{C}$ with analytic capacity $0$",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "result": "draft",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "Erdos1029.erdos_1029.R3.H1": {
+   "id": "Erdos1029.erdos_1029.R3.H1",
+   "url": "https://lefttosolve.com/p/Erdos1029.erdos_1029.R3.H1",
+   "result": "draft",
+   "title": "Step H1 of Erd\u0151s Problem 1029",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud": {
+   "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "result": "none",
+   "title": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "Fuglede.FugledeConjecture.variants.dim_1": {
+   "id": "Fuglede.FugledeConjecture.variants.dim_1",
+   "url": "https://lefttosolve.com/p/Fuglede.FugledeConjecture.variants.dim_1",
+   "result": "draft",
+   "title": "Fuglede.FugledeConjecture.variants.dim_1",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 46,
+   "draft": true
+  },
+  "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight": {
+   "id": "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "url": "https://lefttosolve.com/p/UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "result": "draft",
+   "title": "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48,
+   "draft": true
+  },
+  "hippchen-longest-paths-conjecture.R1.H2": {
+   "id": "hippchen-longest-paths-conjecture.R1.H2",
+   "url": "https://lefttosolve.com/p/hippchen-longest-paths-conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Hippchen's conjecture: two longest paths in a k-connected graph share k vertices",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a230494": {
+   "id": "oeis-a230494",
+   "url": "https://lefttosolve.com/p/oeis-a230494",
+   "result": "none",
+   "title": "A230494: Number of ways to write n = x^2 + y (x, y >= 0) with 2*y^2 - 1 prime.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9.R1.H2": {
+   "id": "SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9.R1.H2",
+   "url": "https://lefttosolve.com/p/SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Sum of three cubes",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos936.erdos_936.variants.two_pow_sub_one.R2.H2": {
+   "id": "Erdos936.erdos_936.variants.two_pow_sub_one.R2.H2",
+   "url": "https://lefttosolve.com/p/Erdos936.erdos_936.variants.two_pow_sub_one.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 936 \u2014 two pow sub one",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "CramerConjecture.cramer_conjecture.variants.limsup_eq_one": {
+   "id": "CramerConjecture.cramer_conjecture.variants.limsup_eq_one",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.limsup_eq_one",
+   "result": "draft",
+   "title": "CramerConjecture.cramer_conjecture.variants.limsup_eq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "AlspachConjecture.alspach_conjecture.variants.oberwolfach": {
+   "id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach",
+   "url": "https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture.variants.oberwolfach",
+   "result": "none",
+   "title": "AlspachConjecture.alspach_conjecture.variants.oberwolfach",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three": {
+   "id": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "url": "https://lefttosolve.com/p/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "result": "draft",
+   "title": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "result": "draft",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "HajosConjecture.hajos_conjecture.variants.five_six": {
+   "id": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "url": "https://lefttosolve.com/p/HajosConjecture.hajos_conjecture.variants.five_six",
+   "result": "draft",
+   "title": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval": {
+   "id": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "url": "https://lefttosolve.com/p/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "result": "none",
+   "title": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R2.H1.R1.H2": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R2.H1.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R2.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R2.H1",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos773.erdos_773.R1.H2.R1.H2": {
+   "id": "Erdos773.erdos_773.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos773.erdos_773.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos773.erdos_773.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a087564": {
+   "id": "oeis-a087564",
+   "url": "https://lefttosolve.com/p/oeis-a087564",
+   "result": "draft",
+   "title": "A087564: a(n) = smallest prime of the form n*(n+1)*(n+2)*...*(n+k) + 1, or 0 if no such prime exists.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45,
+   "draft": true
+  }
+ }
+}
