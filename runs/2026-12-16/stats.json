@@ -1,0 +1,617 @@
+{
+ "calls": 137,
+ "counted_est": 11802088,
+ "problems": 68,
+ "passed": 0,
+ "drafts": 15,
+ "prs": 0,
+ "by_model": {
+  "free/glm-5.3": {
+   "calls": 137,
+   "counted_est": 11802088,
+   "passed": 0,
+   "problems": 68,
+   "fails": 92
+  }
+ },
+ "errors": 50,
+ "problem_log": {
+  "arxiv-2604.17847.R1.H1.R2.H2": {
+   "id": "arxiv-2604.17847.R1.H1.R2.H2",
+   "url": "https://lefttosolve.com/p/arxiv-2604.17847.R1.H1.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of arxiv-2604.17847.R1.H1",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R3.H2.R1.H2": {
+   "id": "Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R3.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R3.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R3.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a131617": {
+   "id": "oeis-a131617",
+   "url": "https://lefttosolve.com/p/oeis-a131617",
+   "result": "none",
+   "title": "A131617: Numbers k such that the decimal expansion of 3^k contains no 5.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "oeis-a002620.R1.H1": {
+   "id": "oeis-a002620.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a002620.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A002620: Quarter-squares: a(n) = floor(n/2)*ceiling(n/2). Equivalently, a(n) = floor(n^2/4).",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-282159.R1.H2": {
+   "id": "mo-282159.R1.H2",
+   "url": "https://lefttosolve.com/p/mo-282159.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Is there any positive integer sequence $c_{n+1}=\\frac{c_n(c_n+n+d)}n$?",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "arxiv-2604.14639.R1.H3": {
+   "id": "arxiv-2604.14639.R1.H3",
+   "url": "https://lefttosolve.com/p/arxiv-2604.14639.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Unimodality and log-concavity of generalized Glasby-Paseman sequences",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a281977": {
+   "id": "oeis-a281977",
+   "url": "https://lefttosolve.com/p/oeis-a281977",
+   "result": "none",
+   "title": "A281977: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x,y,z,w nonnegative integers such that both x and -7*x - 8*y + 8*z + 16*w ",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "oeis-a229769": {
+   "id": "oeis-a229769",
+   "url": "https://lefttosolve.com/p/oeis-a229769",
+   "result": "none",
+   "title": "A229769: Not of the form x^2 + P*y^2 for integers x > 0, y > 1, P a prime.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "arxiv-1807.02955.R1.H2": {
+   "id": "arxiv-1807.02955.R1.H2",
+   "url": "https://lefttosolve.com/p/arxiv-1807.02955.R1.H2",
+   "result": "none",
+   "title": "Step H2 of The irrationality measure of $\u03c0$ as seen through the eyes of $\\cos(n)$",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R2.H2.R1.H2.R1.H2": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R2.H2.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R2.H2.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R2.H2.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "result": "draft",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge": {
+   "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "result": "draft",
+   "title": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48,
+   "draft": true
+  },
+  "CramerConjecture.cramer_conjecture.variants.strict_bound": {
+   "id": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "result": "none",
+   "title": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one": {
+   "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "url": "https://lefttosolve.com/p/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "result": "draft",
+   "title": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48,
+   "draft": true
+  },
+  "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight": {
+   "id": "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "url": "https://lefttosolve.com/p/UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "result": "none",
+   "title": "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "OeisA105751.conjecture.variants.moll_p_mod_4_eq_1": {
+   "id": "OeisA105751.conjecture.variants.moll_p_mod_4_eq_1",
+   "url": "https://lefttosolve.com/p/OeisA105751.conjecture.variants.moll_p_mod_4_eq_1",
+   "result": "none",
+   "title": "OeisA105751.conjecture.variants.moll_p_mod_4_eq_1",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 41
+  },
+  "SkewesNumber.skewes_number.variants.no_crossover_below_known_region": {
+   "id": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "url": "https://lefttosolve.com/p/SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "result": "none",
+   "title": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "result": "draft",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "oeis-a387043.R1.H2": {
+   "id": "oeis-a387043.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a387043.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A387043: Number of ways to write n as (1 + (n mod 2))*p + prime(k) + prime(k+1) + prime(k+2), where p is a prime and k is a positive intege",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H4.R2.H3.R2.H3.R1.H3.R2.H1": {
+   "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H4.R2.H3.R2.H3.R1.H3.R2.H1",
+   "url": "https://lefttosolve.com/p/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H4.R2.H3.R2.H3.R1.H3.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H4.R2.H3.R2.H3.R1.H3",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos910.erdos_910.parts.i.R2.H2": {
+   "id": "Erdos910.erdos_910.parts.i.R2.H2",
+   "url": "https://lefttosolve.com/p/Erdos910.erdos_910.parts.i.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 910 \u2014 i",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos1029.erdos_1029.R1.H1.R1.H2.R3.H2.R1.H2": {
+   "id": "Erdos1029.erdos_1029.R1.H1.R1.H2.R3.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos1029.erdos_1029.R1.H1.R1.H2.R3.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1029.erdos_1029.R1.H1.R1.H2.R3.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a385812.R2.H2": {
+   "id": "oeis-a385812.R2.H2",
+   "url": "https://lefttosolve.com/p/oeis-a385812.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of A385812: Numbers k such that A063655(k) > A063655(k+1).",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "opg-hoand-reed-conjecture.R2.H2": {
+   "id": "opg-hoand-reed-conjecture.R2.H2",
+   "url": "https://lefttosolve.com/p/opg-hoand-reed-conjecture.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Ho\u00e0ng-Reed Conjecture",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "CramerConjecture.cramer_conjecture.R1.H1": {
+   "id": "CramerConjecture.cramer_conjecture.R1.H1",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Cram\u00e9r's Conjecture",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "PebblingNumberConjecture.pebbling_number_conjecture.R1.H2": {
+   "id": "PebblingNumberConjecture.pebbling_number_conjecture.R1.H2",
+   "url": "https://lefttosolve.com/p/PebblingNumberConjecture.pebbling_number_conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Pebbling number conjecture",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos504.erdos_504.variants.sendov.R1.H1.R1.H2.R3.H1.R1.H1": {
+   "id": "Erdos504.erdos_504.variants.sendov.R1.H1.R1.H2.R3.H1.R1.H1",
+   "url": "https://lefttosolve.com/p/Erdos504.erdos_504.variants.sendov.R1.H1.R1.H2.R3.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos504.erdos_504.variants.sendov.R1.H1.R1.H2.R3.H1",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a250844": {
+   "id": "oeis-a250844",
+   "url": "https://lefttosolve.com/p/oeis-a250844",
+   "result": "none",
+   "title": "A250844: Primes of the form 7^x + y^7 with x, y > 0.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "JugglerConjecture.juggler_conjecture.R2.H1.R2.H1": {
+   "id": "JugglerConjecture.juggler_conjecture.R2.H1.R2.H1",
+   "url": "https://lefttosolve.com/p/JugglerConjecture.juggler_conjecture.R2.H1.R2.H1",
+   "result": "none",
+   "title": "Step H1 of JugglerConjecture.juggler_conjecture.R2.H1",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-507117": {
+   "id": "mo-507117",
+   "url": "https://lefttosolve.com/p/mo-507117",
+   "result": "none",
+   "title": "Uniform bound on the number of integral points on family of Legendre elliptic curves",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "OeisA7468.conjecture.R1.H2": {
+   "id": "OeisA7468.conjecture.R1.H2",
+   "url": "https://lefttosolve.com/p/OeisA7468.conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Sum of next $n$ primes",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a138004.R2.H1": {
+   "id": "oeis-a138004.R2.H1",
+   "url": "https://lefttosolve.com/p/oeis-a138004.R2.H1",
+   "result": "none",
+   "title": "Step H1 of A138004: Odd numbers k for which all nontrivial cycles of the Ducci map on k-tuples modulo 2 have the same length.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a294647": {
+   "id": "oeis-a294647",
+   "url": "https://lefttosolve.com/p/oeis-a294647",
+   "result": "none",
+   "title": "A294647: Differential variant of the Kolakoski sequence, with initial terms 1, 1.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "Erdos87.erdos_87.parts.i.R1.H2.R1.H2": {
+   "id": "Erdos87.erdos_87.parts.i.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/Erdos87.erdos_87.parts.i.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos87.erdos_87.parts.i.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a303233.R1.H2": {
+   "id": "oeis-a303233.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a303233.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A303233: Number of ways to write n as a*(a+1)/2 + b*(b+1)/2 + 2^c + 2^d, where a,b,c,d are nonnegative integers with a <= b and c <= d.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a275297": {
+   "id": "oeis-a275297",
+   "url": "https://lefttosolve.com/p/oeis-a275297",
+   "result": "none",
+   "title": "A275297: Number of ordered ways to write n as x^2 + y^2 + z^2 + w^3 with x + 2*y a square, where x,y,z,w are nonnegative integers with z >=",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "mo-450685.R1.H2": {
+   "id": "mo-450685.R1.H2",
+   "url": "https://lefttosolve.com/p/mo-450685.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A generalization of the Diophantine $m$-tuple problem",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R3.H2": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R3.H2",
+   "url": "https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-479341": {
+   "id": "mo-479341",
+   "url": "https://lefttosolve.com/p/mo-479341",
+   "result": "none",
+   "title": "Some questions related to meanders",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "Mersenne.new_mersenne_conjecture.variants.prime": {
+   "id": "Mersenne.new_mersenne_conjecture.variants.prime",
+   "url": "https://lefttosolve.com/p/Mersenne.new_mersenne_conjecture.variants.prime",
+   "result": "none",
+   "title": "Mersenne.new_mersenne_conjecture.variants.prime",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "mo-162460.R1.H2": {
+   "id": "mo-162460.R1.H2",
+   "url": "https://lefttosolve.com/p/mo-162460.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Is there a tensor norm that preserves Rosenthal Banach spaces?",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best": {
+   "id": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best",
+   "url": "https://lefttosolve.com/p/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best",
+   "result": "none",
+   "title": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices": {
+   "id": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "url": "https://lefttosolve.com/p/MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "result": "none",
+   "title": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three": {
+   "id": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "url": "https://lefttosolve.com/p/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "result": "none",
+   "title": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence": {
+   "id": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "url": "https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "result": "none",
+   "title": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "Fuglede.FugledeConjecture.variants.dim_1": {
+   "id": "Fuglede.FugledeConjecture.variants.dim_1",
+   "url": "https://lefttosolve.com/p/Fuglede.FugledeConjecture.variants.dim_1",
+   "result": "none",
+   "title": "Fuglede.FugledeConjecture.variants.dim_1",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 46
+  },
+  "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval": {
+   "id": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "url": "https://lefttosolve.com/p/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "result": "none",
+   "title": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "AgrawalConjecture.agrawal_conjecture.variants.popovych": {
+   "id": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "url": "https://lefttosolve.com/p/AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "result": "none",
+   "title": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "CramerConjecture.cramer_conjecture.variants.granville": {
+   "id": "CramerConjecture.cramer_conjecture.variants.granville",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.granville",
+   "result": "none",
+   "title": "CramerConjecture.cramer_conjecture.variants.granville",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "mo-437230": {
+   "id": "mo-437230",
+   "url": "https://lefttosolve.com/p/mo-437230",
+   "result": "none",
+   "title": "An uncountable Baire \u03b3-space without an isolated point exists?",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "wp-bochner-riesz-conjecture.R1.H2": {
+   "id": "wp-bochner-riesz-conjecture.R1.H2",
+   "url": "https://lefttosolve.com/p/wp-bochner-riesz-conjecture.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Bochner\u2013Riesz conjecture",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "wp-sphere-packing.R1.H3": {
+   "id": "wp-sphere-packing.R1.H3",
+   "url": "https://lefttosolve.com/p/wp-sphere-packing.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-286831": {
+   "id": "mo-286831",
+   "url": "https://lefttosolve.com/p/mo-286831",
+   "result": "none",
+   "title": "Is it decidable if a tree-presented semigroup contains an idempotent?",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "arxiv-2108.02185": {
+   "id": "arxiv-2108.02185",
+   "url": "https://lefttosolve.com/p/arxiv-2108.02185",
+   "result": "none",
+   "title": "Maximum likelihood thresholds via graph rigidity",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 70
+  },
+  "Erdos126.erdos_126.variants.isLittleO.R1.H2.R2.H1": {
+   "id": "Erdos126.erdos_126.variants.isLittleO.R1.H2.R2.H1",
+   "url": "https://lefttosolve.com/p/Erdos126.erdos_126.variants.isLittleO.R1.H2.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos126.erdos_126.variants.isLittleO.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "wp-dade-s-conjecture.R1.H2": {
+   "id": "wp-dade-s-conjecture.R1.H2",
+   "url": "https://lefttosolve.com/p/wp-dade-s-conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Dade's conjecture",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "wp-sphere-packing": {
+   "id": "wp-sphere-packing",
+   "url": "https://lefttosolve.com/p/wp-sphere-packing",
+   "result": "none",
+   "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 60
+  },
+  "mo-251558.R1.H2.R1.H1": {
+   "id": "mo-251558.R1.H2.R1.H1",
+   "url": "https://lefttosolve.com/p/mo-251558.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of mo-251558.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-82810.R1.H3": {
+   "id": "mo-82810.R1.H3",
+   "url": "https://lefttosolve.com/p/mo-82810.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Idempotent non-associative algebras",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-350221": {
+   "id": "mo-350221",
+   "url": "https://lefttosolve.com/p/mo-350221",
+   "result": "draft",
+   "title": "Roughness of a differentiable function",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55,
+   "draft": true
+  },
+  "FibonacciPrimes.fib_primes_infinite.variant": {
+   "id": "FibonacciPrimes.fib_primes_infinite.variant",
+   "url": "https://lefttosolve.com/p/FibonacciPrimes.fib_primes_infinite.variant",
+   "result": "draft",
+   "title": "FibonacciPrimes.fib_primes_infinite.variant",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 46,
+   "draft": true
+  },
+  "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud": {
+   "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "result": "none",
+   "title": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one": {
+   "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "url": "https://lefttosolve.com/p/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "result": "draft",
+   "title": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48,
+   "draft": true
+  },
+  "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular": {
+   "id": "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "url": "https://lefttosolve.com/p/LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "result": "draft",
+   "title": "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus": {
+   "id": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "url": "https://lefttosolve.com/p/ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "result": "draft",
+   "title": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48,
+   "draft": true
+  },
+  "HajosConjecture.hajos_conjecture.variants.five_six": {
+   "id": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "url": "https://lefttosolve.com/p/HajosConjecture.hajos_conjecture.variants.five_six",
+   "result": "none",
+   "title": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  }
+ }
+}
