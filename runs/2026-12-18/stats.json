@@ -1,0 +1,545 @@
+{
+ "calls": 197,
+ "counted_est": 19650092,
+ "problems": 59,
+ "passed": 0,
+ "drafts": 21,
+ "prs": 0,
+ "by_model": {
+  "free/glm-5.3": {
+   "calls": 197,
+   "counted_est": 19650092,
+   "passed": 0,
+   "problems": 59,
+   "fails": 122
+  }
+ },
+ "errors": 27,
+ "problem_log": {
+  "OeisA83753.conjecture.R1.H3": {
+   "id": "OeisA83753.conjecture.R1.H3",
+   "url": "https://lefttosolve.com/p/OeisA83753.conjecture.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Smallest palindrome with exactly $n$ divisors",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1.H2.R4.H2": {
+   "id": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1.H2.R4.H2",
+   "url": "https://lefttosolve.com/p/Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1.H2.R4.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "ReconstructionConjecture.edge_reconstruction_conjecture": {
+   "id": "ReconstructionConjecture.edge_reconstruction_conjecture",
+   "url": "https://lefttosolve.com/p/ReconstructionConjecture.edge_reconstruction_conjecture",
+   "result": "draft",
+   "title": "The edge reconstruction conjecture",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 59,
+   "draft": true
+  },
+  "OeisA219055.conjecture_2.R2.H1": {
+   "id": "OeisA219055.conjecture_2.R2.H1",
+   "url": "https://lefttosolve.com/p/OeisA219055.conjecture_2.R2.H1",
+   "result": "draft",
+   "title": "Step H1 of Representations of $n$ using prime pairs with prime gaps of $6$ \u2014 conjecture 2",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "mo-262802.R1.H2": {
+   "id": "mo-262802.R1.H2",
+   "url": "https://lefttosolve.com/p/mo-262802.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Exponential diophantine equation system",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "Erdos693.erdos_693.R1.H1": {
+   "id": "Erdos693.erdos_693.R1.H1",
+   "url": "https://lefttosolve.com/p/Erdos693.erdos_693.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 693",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-168131": {
+   "id": "mo-168131",
+   "url": "https://lefttosolve.com/p/mo-168131",
+   "result": "none",
+   "title": "Is this functional maximized by SU(2) coherent states?",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4.R1.H1.R3.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4": {
+   "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4.R1.H1.R3.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4",
+   "url": "https://lefttosolve.com/p/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4.R1.H1.R3.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4",
+   "result": "none",
+   "title": "Step H4 of Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4.R1.H1.R3.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-449522": {
+   "id": "mo-449522",
+   "url": "https://lefttosolve.com/p/mo-449522",
+   "result": "none",
+   "title": "Proving light escapes mirrors via ergodic theory of billiards",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "oeis-a243889": {
+   "id": "oeis-a243889",
+   "url": "https://lefttosolve.com/p/oeis-a243889",
+   "result": "none",
+   "title": "A243889: Primes of the form 2*n^2+30*n+13.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 37
+  },
+  "Mersenne.new_mersenne_conjecture.variants.prime": {
+   "id": "Mersenne.new_mersenne_conjecture.variants.prime",
+   "url": "https://lefttosolve.com/p/Mersenne.new_mersenne_conjecture.variants.prime",
+   "result": "none",
+   "title": "Mersenne.new_mersenne_conjecture.variants.prime",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "CramerConjecture.cramer_conjecture.variants.strict_bound": {
+   "id": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "result": "none",
+   "title": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge": {
+   "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "result": "none",
+   "title": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "SkewesNumber.skewes_number.variants.no_crossover_below_known_region": {
+   "id": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "url": "https://lefttosolve.com/p/SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "result": "none",
+   "title": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best": {
+   "id": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best",
+   "url": "https://lefttosolve.com/p/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best",
+   "result": "draft",
+   "title": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular": {
+   "id": "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "url": "https://lefttosolve.com/p/LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "result": "none",
+   "title": "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "AlspachConjecture.alspach_conjecture.variants.oberwolfach": {
+   "id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach",
+   "url": "https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture.variants.oberwolfach",
+   "result": "none",
+   "title": "AlspachConjecture.alspach_conjecture.variants.oberwolfach",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "wp-hilbert-s-fifteenth-problem": {
+   "id": "wp-hilbert-s-fifteenth-problem",
+   "url": "https://lefttosolve.com/p/wp-hilbert-s-fifteenth-problem",
+   "result": "none",
+   "title": "Hilbert's fifteenth problem",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 60
+  },
+  "oeis-a377466": {
+   "id": "oeis-a377466",
+   "url": "https://lefttosolve.com/p/oeis-a377466",
+   "result": "none",
+   "title": "A377466: Numbers k such that there is more than one perfect power x in the range prime(k) < x < prime(k+1).",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "arxiv-2510.11723": {
+   "id": "arxiv-2510.11723",
+   "url": "https://lefttosolve.com/p/arxiv-2510.11723",
+   "result": "none",
+   "title": "A Normality Conjecture on Rational Base Number Systems",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 70
+  },
+  "oeis-a282494.R1.H2": {
+   "id": "oeis-a282494.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a282494.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A282494: Number of ways to write n as x^4 + y^2 + z^2 + w^2 with y*(y+240*z) a positive square, where x,y,z,w are nonnegative integers.",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a253646.R1.H1": {
+   "id": "oeis-a253646.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a253646.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A253646: Primes p such that p^k is zeroless for k=1,...,6.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-350730.R1.H1": {
+   "id": "mo-350730.R1.H1",
+   "url": "https://lefttosolve.com/p/mo-350730.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Primitive roots modulo primes related to Fibonacci numbers or Lucas numbers",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-396438.R1.H1": {
+   "id": "mo-396438.R1.H1",
+   "url": "https://lefttosolve.com/p/mo-396438.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Does $a_{i}(n)$ hit every positive integers infinitely many times for all $i\\ge1$?",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-368866.R1.H2": {
+   "id": "mo-368866.R1.H2",
+   "url": "https://lefttosolve.com/p/mo-368866.R1.H2",
+   "result": "none",
+   "title": "Step H2 of On $x^2 + y^3 = z!$ with $y \\ge 0$",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-516513.R2.H1": {
+   "id": "mo-516513.R2.H1",
+   "url": "https://lefttosolve.com/p/mo-516513.R2.H1",
+   "result": "draft",
+   "title": "Step H1 of Are odd primitive abundant numbers quasi practical?",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "WieferichPrime.infinite_isWieferichPrimeBase.R1.H2": {
+   "id": "WieferichPrime.infinite_isWieferichPrimeBase.R1.H2",
+   "url": "https://lefttosolve.com/p/WieferichPrime.infinite_isWieferichPrimeBase.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Wieferich primes \u2014 infinite isWieferichPrimeBase",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "arxiv-1908.05879": {
+   "id": "arxiv-1908.05879",
+   "url": "https://lefttosolve.com/p/arxiv-1908.05879",
+   "result": "none",
+   "title": "Multiset Dimensions of Trees",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 70
+  },
+  "Erdos10.erdos_10": {
+   "id": "Erdos10.erdos_10",
+   "url": "https://lefttosolve.com/p/Erdos10.erdos_10",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 10",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 59,
+   "draft": true
+  },
+  "oeis-a005115": {
+   "id": "oeis-a005115",
+   "url": "https://lefttosolve.com/p/oeis-a005115",
+   "result": "none",
+   "title": "A005115: Let i, i+d, i+2d, ..., i+(n-1)d be an n-term arithmetic progression of primes; choose the one which minimizes the last term; then ",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "FibonacciPrimes.fib_primes_infinite.variant": {
+   "id": "FibonacciPrimes.fib_primes_infinite.variant",
+   "url": "https://lefttosolve.com/p/FibonacciPrimes.fib_primes_infinite.variant",
+   "result": "none",
+   "title": "FibonacciPrimes.fib_primes_infinite.variant",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 46
+  },
+  "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence": {
+   "id": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "url": "https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "result": "none",
+   "title": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval": {
+   "id": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "url": "https://lefttosolve.com/p/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "result": "none",
+   "title": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "AgrawalConjecture.agrawal_conjecture.variants.popovych": {
+   "id": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "url": "https://lefttosolve.com/p/AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "result": "none",
+   "title": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight": {
+   "id": "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "url": "https://lefttosolve.com/p/UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "result": "none",
+   "title": "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one": {
+   "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "url": "https://lefttosolve.com/p/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "result": "none",
+   "title": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one": {
+   "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "url": "https://lefttosolve.com/p/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "result": "draft",
+   "title": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48,
+   "draft": true
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "mo-3332.R2.H2.R1.H2": {
+   "id": "mo-3332.R2.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/mo-3332.R2.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of mo-3332.R2.H2",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a118072": {
+   "id": "oeis-a118072",
+   "url": "https://lefttosolve.com/p/oeis-a118072",
+   "result": "draft",
+   "title": "A118072: Primes which are the sum of a twin prime pair - 1.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 37,
+   "draft": true
+  },
+  "opg-behzads-conjecture.R1.H2": {
+   "id": "opg-behzads-conjecture.R1.H2",
+   "url": "https://lefttosolve.com/p/opg-behzads-conjecture.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Total Colouring Conjecture",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a347756.R1.H2": {
+   "id": "oeis-a347756.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a347756.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A347756: Local minima in A347113.",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a385812.R1.H1": {
+   "id": "oeis-a385812.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a385812.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A385812: Numbers k such that A063655(k) > A063655(k+1).",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a154800": {
+   "id": "oeis-a154800",
+   "url": "https://lefttosolve.com/p/oeis-a154800",
+   "result": "draft",
+   "title": "A154800: List of pairs of primes that are equidistant from and nearest to n, or the pair (0,0) if there is no such pair.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45,
+   "draft": true
+  },
+  "Erdos564.erdos_564.R2.H2.R2.H2": {
+   "id": "Erdos564.erdos_564.R2.H2.R2.H2",
+   "url": "https://lefttosolve.com/p/Erdos564.erdos_564.R2.H2.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Erdos564.erdos_564.R2.H2",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a002839": {
+   "id": "oeis-a002839",
+   "url": "https://lefttosolve.com/p/oeis-a002839",
+   "result": "draft",
+   "title": "A002839: Number of simple perfect squared rectangles of order n up to symmetry.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55,
+   "draft": true
+  },
+  "oeis-a351497": {
+   "id": "oeis-a351497",
+   "url": "https://lefttosolve.com/p/oeis-a351497",
+   "result": "none",
+   "title": "A351497: Lexicographically earliest infinite sequence of distinct positive numbers such that, for n>2, a(n) has a common factor with the se",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "oeis-a352148.R1.H2": {
+   "id": "oeis-a352148.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a352148.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A352148: Integers m such that nonzero digits of A000217(m) are all the same.",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a347228.R1.H2": {
+   "id": "oeis-a347228.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a347228.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A347228: Dirichlet inverse of A344695, gcd(sigma(n), psi(n)).",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a085495.R1.H1.R1.H2": {
+   "id": "oeis-a085495.R1.H1.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a085495.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a085495.R1.H1",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "arxiv-2307.09736.R1.H1": {
+   "id": "arxiv-2307.09736.R1.H1",
+   "url": "https://lefttosolve.com/p/arxiv-2307.09736.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Multipartite Ramsey numbers of complete bipartite graphs arising from algebraic combinatorial structures",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a064337.R1.H2": {
+   "id": "oeis-a064337.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a064337.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A064337: Minimal prime numbers with increasing prime differences.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "opg-3-flow-conjecture.R2.H2.R2.H1": {
+   "id": "opg-3-flow-conjecture.R2.H2.R2.H1",
+   "url": "https://lefttosolve.com/p/opg-3-flow-conjecture.R2.H2.R2.H1",
+   "result": "draft",
+   "title": "Step H1 of opg-3-flow-conjecture.R2.H2",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "oeis-a211995.R1.H2": {
+   "id": "oeis-a211995.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a211995.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A211995: a(n) = floor(7^n / 2^n) mod 2^n.",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions": {
+   "id": "wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions",
+   "url": "https://lefttosolve.com/p/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions",
+   "result": "draft",
+   "title": "Is Selberg class of Dirichlet series equal to class of automorphic L-functions?",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 60,
+   "draft": true
+  },
+  "Erdos1052.erdos_1052.R1.H2.R2.H1.R3.H4": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R2.H1.R3.H4",
+   "url": "https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R2.H1.R3.H4",
+   "result": "none",
+   "title": "Step H4 of Erdos1052.erdos_1052.R1.H2.R2.H1",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a191363.R1.H1": {
+   "id": "oeis-a191363.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a191363.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A191363: Numbers m whose deficiency is 2: sigma(m) - 2*m = -2.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  }
+ }
+}
