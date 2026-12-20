@@ -1,0 +1,322 @@
+{
+ "calls": 95,
+ "counted_est": 7437204,
+ "problems": 34,
+ "passed": 0,
+ "drafts": 6,
+ "prs": 0,
+ "by_model": {
+  "free/glm-5.3": {
+   "calls": 95,
+   "counted_est": 7437204,
+   "passed": 0,
+   "problems": 34,
+   "fails": 60
+  }
+ },
+ "errors": 15,
+ "problem_log": {
+  "oeis-a110096": {
+   "id": "oeis-a110096",
+   "url": "https://lefttosolve.com/p/oeis-a110096",
+   "result": "none",
+   "title": "A110096: Least positive integer which, when added to each of 2^1, ..., 2^n, yields all primes; or 0 if none exists.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "opg-adams-conjecture.R1.H2": {
+   "id": "opg-adams-conjecture.R1.H2",
+   "url": "https://lefttosolve.com/p/opg-adams-conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of \u00c1d\u00e1m's Conjecture",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a266314": {
+   "id": "oeis-a266314",
+   "url": "https://lefttosolve.com/p/oeis-a266314",
+   "result": "none",
+   "title": "A266314: Least positive integer x such that n + x^7 = y^2 + z^2 for some positive integers y and z, or 0 if no such x exists.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "oeis-a084829.R1.H1": {
+   "id": "oeis-a084829.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a084829.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A084829: Best packing of m>1 equal spheres in a sphere setting a new density record.",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "OeisA56777.comesFromPrimeQuadruple_of_a.R1.H1.R1.H3.R1.H1": {
+   "id": "OeisA56777.comesFromPrimeQuadruple_of_a.R1.H1.R1.H3.R1.H1",
+   "url": "https://lefttosolve.com/p/OeisA56777.comesFromPrimeQuadruple_of_a.R1.H1.R1.H3.R1.H1",
+   "result": "none",
+   "title": "Step H1 of OeisA56777.comesFromPrimeQuadruple_of_a.R1.H1.R1.H3",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "AlspachConjecture.alspach_conjecture.variants.even.R3.H2": {
+   "id": "AlspachConjecture.alspach_conjecture.variants.even.R3.H2",
+   "url": "https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture.variants.even.R3.H2",
+   "result": "none",
+   "title": "Step H2 of The even case (Bryant\u2013Horsley\u2013Pettersson 2014).",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "RiemannZetaValues.irrational_odd.R1.H2": {
+   "id": "RiemannZetaValues.irrational_odd.R1.H2",
+   "url": "https://lefttosolve.com/p/RiemannZetaValues.irrational_odd.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Particular values of the Riemann zeta function \u2014 irrational odd",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "mo-395593": {
+   "id": "mo-395593",
+   "url": "https://lefttosolve.com/p/mo-395593",
+   "result": "none",
+   "title": "Belyi functions with prescribed image of a given point",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 55
+  },
+  "oeis-a288992.R1.H2.R1.H2": {
+   "id": "oeis-a288992.R1.H2.R1.H2",
+   "url": "https://lefttosolve.com/p/oeis-a288992.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a288992.R1.H2",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a223733": {
+   "id": "oeis-a223733",
+   "url": "https://lefttosolve.com/p/oeis-a223733",
+   "result": "none",
+   "title": "A223733: Positive numbers that are the sum of three nonzero squares with no common factor > 1 in exactly two ways.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one": {
+   "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "url": "https://lefttosolve.com/p/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "result": "none",
+   "title": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "Mersenne.new_mersenne_conjecture.variants.prime": {
+   "id": "Mersenne.new_mersenne_conjecture.variants.prime",
+   "url": "https://lefttosolve.com/p/Mersenne.new_mersenne_conjecture.variants.prime",
+   "result": "none",
+   "title": "Mersenne.new_mersenne_conjecture.variants.prime",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud": {
+   "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "result": "none",
+   "title": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices": {
+   "id": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "url": "https://lefttosolve.com/p/MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "result": "none",
+   "title": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "FibonacciPrimes.fib_primes_infinite.variant": {
+   "id": "FibonacciPrimes.fib_primes_infinite.variant",
+   "url": "https://lefttosolve.com/p/FibonacciPrimes.fib_primes_infinite.variant",
+   "result": "none",
+   "title": "FibonacciPrimes.fib_primes_infinite.variant",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 46
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.composite": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.composite",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "CramerConjecture.cramer_conjecture.variants.limsup_eq_one": {
+   "id": "CramerConjecture.cramer_conjecture.variants.limsup_eq_one",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.limsup_eq_one",
+   "result": "draft",
+   "title": "CramerConjecture.cramer_conjecture.variants.limsup_eq_one",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "oeis-a090257": {
+   "id": "oeis-a090257",
+   "url": "https://lefttosolve.com/p/oeis-a090257",
+   "result": "none",
+   "title": "A090257: a(1) = 1, then least square such that every partial concatenation is a prime.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "mo-345680": {
+   "id": "mo-345680",
+   "url": "https://lefttosolve.com/p/mo-345680",
+   "result": "none",
+   "title": "What's an example of an $\\infty$-topos not equivalent to sheaves on a Grothendieck site?",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 57
+  },
+  "OeisA105751.conjecture.variants.moll_p_mod_4_eq_1": {
+   "id": "OeisA105751.conjecture.variants.moll_p_mod_4_eq_1",
+   "url": "https://lefttosolve.com/p/OeisA105751.conjecture.variants.moll_p_mod_4_eq_1",
+   "result": "none",
+   "title": "OeisA105751.conjecture.variants.moll_p_mod_4_eq_1",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 41
+  },
+  "oeis-a005117": {
+   "id": "oeis-a005117",
+   "url": "https://lefttosolve.com/p/oeis-a005117",
+   "result": "none",
+   "title": "A005117: Squarefree numbers: numbers that are not divisible by a square greater than 1.",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 37
+  },
+  "CramerConjecture.cramer_conjecture.variants.granville": {
+   "id": "CramerConjecture.cramer_conjecture.variants.granville",
+   "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture.variants.granville",
+   "result": "draft",
+   "title": "CramerConjecture.cramer_conjecture.variants.granville",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three": {
+   "id": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "url": "https://lefttosolve.com/p/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "result": "none",
+   "title": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval": {
+   "id": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "url": "https://lefttosolve.com/p/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "result": "none",
+   "title": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "url": "https://lefttosolve.com/p/PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "result": "none",
+   "title": "PrimorialPrime.infinitely_many_primorial_primes.variants.kummer",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47
+  },
+  "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge": {
+   "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "result": "draft",
+   "title": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48,
+   "draft": true
+  },
+  "SkewesNumber.skewes_number.variants.no_crossover_below_known_region": {
+   "id": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "url": "https://lefttosolve.com/p/SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "result": "draft",
+   "title": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 47,
+   "draft": true
+  },
+  "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight": {
+   "id": "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "url": "https://lefttosolve.com/p/UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "result": "draft",
+   "title": "UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 48,
+   "draft": true
+  },
+  "oeis-a160595.R1.H1": {
+   "id": "oeis-a160595.R1.H1",
+   "url": "https://lefttosolve.com/p/oeis-a160595.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A160595: Numerator of resilience R(n) = phi(n)/(n-1), with a(1) = 1 by convention.",
+   "kind": "step",
+   "model": "free/glm-5.3",
+   "draft": true
+  },
+  "opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded": {
+   "id": "opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded",
+   "url": "https://lefttosolve.com/p/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded",
+   "result": "none",
+   "title": "Graphs with a forbidden induced tree are chi-bounded",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 78
+  },
+  "wp-chvatal-s-toughness-conjecture.R1.H1": {
+   "id": "wp-chvatal-s-toughness-conjecture.R1.H1",
+   "url": "https://lefttosolve.com/p/wp-chvatal-s-toughness-conjecture.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Chv\u00e1tal's toughness conjecture",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "oeis-a339269": {
+   "id": "oeis-a339269",
+   "url": "https://lefttosolve.com/p/oeis-a339269",
+   "result": "none",
+   "title": "A339269: a(n) is the least number that is the product of n primes (not necessarily distinct) and is the sum of n consecutive primes, or 0 i",
+   "kind": "open",
+   "model": "free/glm-5.3",
+   "difficulty": 45
+  },
+  "oeis-a391938.R3.H3": {
+   "id": "oeis-a391938.R3.H3",
+   "url": "https://lefttosolve.com/p/oeis-a391938.R3.H3",
+   "result": "none",
+   "title": "Step H3 of A391938: Numbers k not divisible by p^p for any prime p, and for which A373842(k) >= k, where A373842 is the arithmetic derivative of the p",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  },
+  "opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3.H1": {
+   "id": "opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3.H1",
+   "url": "https://lefttosolve.com/p/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3.H1",
+   "result": "none",
+   "title": "Step H1 of Rainbow AP(4) in an almost equinumerous coloring",
+   "kind": "step",
+   "model": "free/glm-5.3"
+  }
+ }
+}
