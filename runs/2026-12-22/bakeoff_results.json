@@ -1,0 +1,198 @@
+{
+  "day": "2026-12-22",
+  "problems": [
+    "Erdos723.erdos_723.variants.leq_11",
+    "Erdos23.erdos_23.variants.n5",
+    "Erdos743.erdos_743.variants.almost_linear_degree",
+    "Erdos743.erdos_743.variants.bounded_degree",
+    "KaplanskyUInvariant.u_invariant_values.variants.nine",
+    "Arxiv.math.0608009.dixmier_conjecture.variants.poisson_implication"
+  ],
+  "results": {
+    "free/kimi-k3": {
+      "model": "free/kimi-k3",
+      "n_problems": 6,
+      "passed": 0,
+      "compiles_to_sorry": 0,
+      "calls": 13,
+      "junk_calls": 2,
+      "forbidden_calls": 9,
+      "tok_sum": 171785,
+      "tok_calls": 11,
+      "consec_bad": 0,
+      "dropped_reason": null,
+      "api_errors": [],
+      "problems": [
+        {
+          "id": "Erdos23.erdos_23.variants.n5",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 4,
+          "last_reason": "pre-check: forbidden token 'sorry' at line 36 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof\u2014do NOT leave"
+        },
+        {
+          "id": "Erdos723.erdos_723.variants.leq_11",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 4,
+          "last_reason": "pre-check: forbidden token 'sorry' at line 39 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof\u2014do NOT leave"
+        }
+      ],
+      "wall_time_s": 439.1,
+      "junk_rate": 0.167,
+      "forbidden_rate": 0.75,
+      "avg_tokens_per_call": 15617
+    },
+    "free/deepseek-v4-pro-0813": {
+      "model": "free/deepseek-v4-pro-0813",
+      "n_problems": 6,
+      "passed": 0,
+      "compiles_to_sorry": 0,
+      "calls": 7,
+      "junk_calls": 2,
+      "forbidden_calls": 1,
+      "tok_sum": 55506,
+      "tok_calls": 3,
+      "consec_bad": 0,
+      "dropped_reason": null,
+      "api_errors": [],
+      "problems": [
+        {
+          "id": "Erdos743.erdos_743.variants.bounded_degree",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 2,
+          "last_reason": "pre-check: forbidden token 'sorry' at line 4 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof\u2014do NOT leave "
+        }
+      ],
+      "wall_time_s": 439.1,
+      "junk_rate": 0.286,
+      "forbidden_rate": 0.143,
+      "avg_tokens_per_call": 18502
+    },
+    "free/qwen-3.8-max": {
+      "model": "free/qwen-3.8-max",
+      "n_problems": 6,
+      "passed": 0,
+      "compiles_to_sorry": 0,
+      "calls": 26,
+      "junk_calls": 3,
+      "forbidden_calls": 8,
+      "tok_sum": 341221,
+      "tok_calls": 21,
+      "consec_bad": 0,
+      "dropped_reason": null,
+      "api_errors": [],
+      "problems": [
+        {
+          "id": "Erdos743.erdos_743.variants.almost_linear_degree",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 1,
+          "last_reason": "does not compile"
+        },
+        {
+          "id": "Erdos723.erdos_723.variants.leq_11",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 1,
+          "last_reason": "does not compile"
+        },
+        {
+          "id": "Erdos23.erdos_23.variants.n5",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 2,
+          "last_reason": "does not compile"
+        },
+        {
+          "id": "Erdos743.erdos_743.variants.almost_linear_degree",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 2,
+          "last_reason": "does not compile"
+        },
+        {
+          "id": "Erdos743.erdos_743.variants.almost_linear_degree",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 4,
+          "last_reason": "does not compile"
+        }
+      ],
+      "wall_time_s": 439.1,
+      "junk_rate": 0.12,
+      "forbidden_rate": 0.32,
+      "avg_tokens_per_call": 15987
+    },
+    "free/gpt-6-luna": {
+      "model": "free/gpt-6-luna",
+      "n_problems": 6,
+      "passed": 0,
+      "compiles_to_sorry": 0,
+      "calls": 24,
+      "junk_calls": 5,
+      "forbidden_calls": 8,
+      "tok_sum": 323684,
+      "tok_calls": 19,
+      "consec_bad": 1,
+      "dropped_reason": null,
+      "api_errors": [],
+      "problems": [
+        {
+          "id": "Erdos743.erdos_743.variants.bounded_degree",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 4,
+          "last_reason": "does not compile"
+        },
+        {
+          "id": "KaplanskyUInvariant.u_invariant_values.variants.nine",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 4,
+          "last_reason": "pre-check: forbidden token 'sorry' at line 17 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof\u2014do NOT leave"
+        },
+        {
+          "id": "Arxiv.math.0608009.dixmier_conjecture.variants.poisson_implication",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 4,
+          "last_reason": "could not build imported module FormalConjectures.Arxiv.math.0608009.DixmierConjecture"
+        },
+        {
+          "id": "Erdos23.erdos_23.variants.n5",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 4,
+          "last_reason": "does not compile"
+        },
+        {
+          "id": "Erdos723.erdos_723.variants.leq_11",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 3,
+          "last_reason": "does not compile"
+        },
+        {
+          "id": "Erdos743.erdos_743.variants.almost_linear_degree",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 4,
+          "last_reason": "pre-check: forbidden token 'sorry' at line 19 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof\u2014do NOT leave"
+        },
+        {
+          "id": "Arxiv.math.0608009.dixmier_conjecture.variants.poisson_implication",
+          "passed": false,
+          "compiles_to_sorry": false,
+          "rounds_used": 4,
+          "last_reason": "lint: the file must not use the upstream declaration Arxiv.\u00abmath.0608009\u00bb.dixmier_conjecture.variants.poisson_implication itself"
+        }
+      ],
+      "wall_time_s": 424.1,
+      "junk_rate": 0.208,
+      "forbidden_rate": 0.333,
+      "avg_tokens_per_call": 17036
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+ "calls": 117,
+ "counted_est": 8131665,
+ "problems": 10,
+ "passed": 0,
+ "drafts": 10,
+ "prs": 0,
+ "by_model": {
+  "free/deepseek-v4.1-flash-1214": {
+   "calls": 117,
+   "counted_est": 8131665,
+   "passed": 0,
+   "problems": 10,
+   "fails": 104,
+   "junk": 13
+  }
+ },
+ "errors": 0,
+ "junk_retries": 13,
+ "problem_list": {
+  "Erdos723.erdos_723.variants.leq_11": {
+   "id": "Erdos723.erdos_723.variants.leq_11",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 723: The prime power conjecture. \u2014 leq 11",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 21,
+   "ts": "15:33:50",
+   "draft": true
+  },
+  "Erdos23.erdos_23.variants.n5": {
+   "id": "Erdos23.erdos_23.variants.n5",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 23 \u2014 n5",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 22,
+   "ts": "15:25:14",
+   "draft": true
+  },
+  "Erdos743.erdos_743.variants.almost_linear_degree": {
+   "id": "Erdos743.erdos_743.variants.almost_linear_degree",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 743 \u2014 almost linear degree",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 22,
+   "ts": "15:16:12",
+   "draft": true
+  },
+  "Erdos743.erdos_743.variants.bounded_degree": {
+   "id": "Erdos743.erdos_743.variants.bounded_degree",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 743 \u2014 bounded degree",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 22,
+   "ts": "15:34:26",
+   "draft": true
+  },
+  "KaplanskyUInvariant.u_invariant_values.variants.nine": {
+   "id": "KaplanskyUInvariant.u_invariant_values.variants.nine",
+   "result": "draft",
+   "title": "Izhboldin's theorem",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 30,
+   "ts": "15:37:39",
+   "draft": true
+  },
+  "Arxiv.math.0608009.dixmier_conjecture.variants.poisson_implication": {
+   "id": "Arxiv.math.0608009.dixmier_conjecture.variants.poisson_implication",
+   "result": "draft",
+   "title": "The Dixmier Conjecture \u2014 poisson implication",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "15:44:21",
+   "draft": true
+  },
+  "CramerConjecture.cramer_conjecture.variants.baker_harman_pintz": {
+   "id": "CramerConjecture.cramer_conjecture.variants.baker_harman_pintz",
+   "result": "draft",
+   "title": "Baker\u2013Harman\u2013Pintz Bound",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "15:53:46",
+   "draft": true
+  },
+  "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le": {
+   "id": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le",
+   "result": "draft",
+   "title": "Goldfeld's conjecture \u2014 two le",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "15:55:29",
+   "draft": true
+  },
+  "arxiv-2309.16252": {
+   "id": "arxiv-2309.16252",
+   "result": "draft",
+   "title": "On the finite images of finitely generated perfect groups",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 70,
+   "ts": "15:55:01",
+   "draft": true
+  },
+  "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R3.H1.R1.H3": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R3.H1.R1.H3",
+   "result": "draft",
+   "title": "Step H3 of Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R3.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:58:38",
+   "draft": true
+  }
+ }
+}

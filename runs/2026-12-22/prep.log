@@ -1,0 +1,51 @@
+06:43:57 === lts_prep start ===
+06:44:09 oma-check synced to origin/main
+06:44:09 oma-check HEAD=35d2f617f2c6 fc HEAD=9097e2f90e66 (upstreamCommit match)
+06:44:37 found 51 candidate tractable problems; validating briefs & lint for top 8...
+06:44:40   picked #1: Erdos723.erdos_723.variants.leq_11 (kind=known, diff=21, src=Erdős Problems)
+06:44:40 Traceback (most recent call last):
+  File "C:\Users\Philip Muljana\flint-agent\lts\lts_prep.py", line 224, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Philip Muljana\flint-agent\lts\lts_prep.py", line 205, in main
+    items = fetch_easiest_8(cfg, failed)
+  File "C:\Users\Philip Muljana\flint-agent\lts\lts_prep.py", line 197, in fetch_easiest_8
+    log(f'  picked #{len(picked)}: {pid} (kind={x.get("kind")}, diff={x.get("difficulty")}, src={x.get("source")})')
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Philip Muljana\flint-agent\lts\lts_prep.py", line 24, in log
+    print(line, flush=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Philip Muljana\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0151' in position 86: character maps to <undefined>
+
+06:45:14 === lts_prep start ===
+06:45:28 oma-check synced to origin/main
+06:45:29 oma-check HEAD=f5dfc7f65c2f fc HEAD=9097e2f90e66 (upstreamCommit match)
+06:45:57 found 51 candidate tractable problems; validating briefs & lint for top 8...
+06:46:01   picked #1: Erdos723.erdos_723.variants.leq_11 (kind=known, diff=21, src=Erdős Problems)
+06:46:07   picked #2: Erdos23.erdos_23.variants.n5 (kind=known, diff=22, src=Erdős Problems)
+06:46:11   picked #3: Erdos743.erdos_743.variants.almost_linear_degree (kind=known, diff=22, src=Erdős Problems)
+06:46:16   picked #4: Erdos743.erdos_743.variants.bounded_degree (kind=known, diff=22, src=Erdős Problems)
+06:46:21   picked #5: KaplanskyUInvariant.u_invariant_values.variants.nine (kind=known, diff=30, src=Papers)
+06:46:25   picked #6: Arxiv.math.0608009.dixmier_conjecture.variants.poisson_implication (kind=known, diff=31, src=arXiv papers)
+06:46:31   picked #7: CramerConjecture.cramer_conjecture.variants.baker_harman_pintz (kind=known, diff=31, src=Wikipedia)
+06:46:35   picked #8: EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le (kind=known, diff=31, src=Wikipedia)
+06:46:35 wrote 8 problems to C:\Users\PHILIP~1\flint-agent\lts\daily_queue.json
+06:46:35 === lts_prep end ===
+14:45:00 === lts_prep start ===
+14:45:01 quarantined 6 untracked proof file(s) to C:\Users\PHILIP~1\flint-agent\lts\backup\oma_check_untracked_20261222_144501
+14:48:56 oma-check synced to origin/main
+14:48:56 oma-check HEAD=c414f1bd10c0 fc HEAD=9097e2f90e66 (upstreamCommit match)
+14:49:27 found 50 candidate tractable problems; validating briefs & lint for top 8...
+14:49:31   picked #1: Erdos723.erdos_723.variants.leq_11 (kind=known, diff=21, src=Erdős Problems)
+14:49:35   picked #2: Erdos23.erdos_23.variants.n5 (kind=known, diff=22, src=Erdős Problems)
+14:49:40   picked #3: Erdos743.erdos_743.variants.almost_linear_degree (kind=known, diff=22, src=Erdős Problems)
+14:49:43   picked #4: Erdos743.erdos_743.variants.bounded_degree (kind=known, diff=22, src=Erdős Problems)
+14:49:46   picked #5: KaplanskyUInvariant.u_invariant_values.variants.nine (kind=known, diff=30, src=Papers)
+14:49:50   picked #6: Arxiv.math.0608009.dixmier_conjecture.variants.poisson_implication (kind=known, diff=31, src=arXiv papers)
+14:49:53   picked #7: CramerConjecture.cramer_conjecture.variants.baker_harman_pintz (kind=known, diff=31, src=Wikipedia)
+14:49:56   picked #8: EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le (kind=known, diff=31, src=Wikipedia)
+14:49:56 wrote 8 problems to C:\Users\PHILIP~1\flint-agent\lts\daily_queue.json
+14:49:56 === lts_prep end ===
