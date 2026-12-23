@@ -1,0 +1,88 @@
+{
+ "calls": 68,
+ "counted_est": 2262885,
+ "problems": 7,
+ "passed": 0,
+ "drafts": 7,
+ "prs": 0,
+ "by_model": {
+  "free/deepseek-v4.1-flash-1214": {
+   "calls": 68,
+   "counted_est": 2262885,
+   "passed": 0,
+   "problems": 7,
+   "fails": 63,
+   "junk": 5
+  }
+ },
+ "errors": 0,
+ "junk_retries": 5,
+ "problem_list": {
+  "mse-3286093.R1.H2": {
+   "id": "mse-3286093.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Conjecture: No positive integer can be written as $a^b+b^a$ in more than one way",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:28:03",
+   "draft": true
+  },
+  "FlintCooksonHills.flint_hills_series_converges.R1.H1": {
+   "id": "FlintCooksonHills.flint_hills_series_converges.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Convergence of the Flint Hills and Cookson Hills series \u2014 flint hills series converges",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:28:54",
+   "draft": true
+  },
+  "arxiv-2506.01830.R1.H1": {
+   "id": "arxiv-2506.01830.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A Divisor-Sum Analogue of the Collatz Map",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:40:59",
+   "draft": true
+  },
+  "oeis-a388425.R1.H1.R2.H1": {
+   "id": "oeis-a388425.R1.H1.R2.H1",
+   "result": "draft",
+   "title": "Step H1 of oeis-a388425.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:54:17",
+   "draft": true
+  },
+  "Erdos1057.erdos_1057.variants.agp_lower_bound": {
+   "id": "Erdos1057.erdos_1057.variants.agp_lower_bound",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 1057 \u2014 agp lower bound",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "15:53:43",
+   "draft": true
+  },
+  "Erdos1057.erdos_1057.variants.harman_lower_bound": {
+   "id": "Erdos1057.erdos_1057.variants.harman_lower_bound",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 1057 \u2014 harman lower bound",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "15:55:13",
+   "draft": true
+  },
+  "Erdos1057.erdos_1057.variants.lichtman_lower_bound": {
+   "id": "Erdos1057.erdos_1057.variants.lichtman_lower_bound",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 1057 \u2014 lichtman lower bound",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "15:56:41",
+   "draft": true
+  }
+ }
+}
