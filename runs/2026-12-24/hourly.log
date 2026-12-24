@@ -1,0 +1,11 @@
+12:01:27  [dry] key1=25,000,000 key2=25,000,000(not allowed) bonus=0(local) usable=24,700,000 hours_needed=2.74 hours_left=3.89 decision=SKIP_RUNNING
+12:01:28  [dry] key1=25,000,000 key2=25,000,000(not allowed) bonus=0(sim:0) usable=24,700,000 hours_needed=2.74 hours_left=4.00 decision=WAIT [sim-hours-left=4]
+12:01:28  [dry] key1=25,000,000 key2=25,000,000(not allowed) bonus=0(sim:0) usable=24,700,000 hours_needed=2.74 hours_left=2.90 decision=START (dry: nothing launched) [sim-hours-left=2.9]
+12:01:29  [dry] key1=25,000,000 key2=25,000,000(not allowed) bonus=30,000,000(sim:20M+10M) usable=54,700,000 hours_needed=6.08 hours_left=7.50 decision=WAIT [sim-hours-left=7.5]
+12:01:30  [dry] key1=25,000,000 key2=25,000,000(not allowed) bonus=30,000,000(sim:20M+10M) usable=54,700,000 hours_needed=6.08 hours_left=6.50 decision=START (dry: nothing launched) [sim-hours-left=6.5]
+12:01:31  [dry] key1=25,000,000 key2=25,000,000(not allowed) bonus=0(local) usable=24,700,000 hours_needed=2.74 hours_left=3.89 decision=WAIT
+12:02:34  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(local) usable=24,700,000 hours_needed=2.74 hours_left=3.87 decision=SKIP_RUNNING
+12:07:11  [dry] key1=25,000,000 key2=25,000,000(not allowed) bonus=0(local) usable=24,700,000 hours_needed=2.74 hours_left=3.80 decision=SKIP_RUNNING
+13:00:02  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(local) usable=24,700,000 hours_needed=2.74 hours_left=2.92 decision=SKIP_RUNNING
+14:00:03  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(local) usable=24,700,000 hours_needed=2.74 hours_left=1.92 decision=SKIP_RUNNING
+15:00:02  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(local) usable=24,700,000 hours_needed=2.74 hours_left=0.92 decision=SKIP_RUNNING

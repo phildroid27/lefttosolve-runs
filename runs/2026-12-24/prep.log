@@ -1,0 +1,38 @@
+10:47:39 === lts_prep start ===
+10:47:40 quarantined 6 untracked proof file(s) to C:\Users\PHILIP~1\flint-agent\lts\backup\oma_check_untracked_20261224_104740
+10:52:31 WARNING: git reset failed (rc=128): ating files:  97% (23298/24018)
+Updating files:  98% (23538/24018)
+Updating files:  99% (23778/24018)
+Updating files: 100% (24018/24018)
+Updating files: 100% (24018/24018), done.
+fatal: Could not reset index file to revision 'origin/main'.
+
+10:52:32 oma-check HEAD=c414f1bd10c0 fc HEAD=9097e2f90e66 (upstreamCommit match)
+10:52:59 found 35 candidate tractable problems; validating briefs & lint for top 8...
+10:53:05   picked #1: Erdos1081.erdos_1081.variants.blomer_granville (kind=known, diff=31, src=Erdős Problems)
+10:53:09   picked #2: Erdos1162.erdos_1162.variants.roney_dougal_tracey (kind=known, diff=31, src=Erdős Problems)
+10:53:13   picked #3: Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds (kind=known, diff=31, src=Erdős Problems)
+10:53:17   picked #4: Erdos325.erdos_325.variants.wooley (kind=known, diff=31, src=Erdős Problems)
+10:53:22   picked #5: Erdos5.erdos_5.variants.banks_freiberg_maynard (kind=known, diff=31, src=Erdős Problems)
+10:53:27   picked #6: Erdos5.erdos_5.variants.banks_freiberg_maynard_measure (kind=known, diff=31, src=Erdős Problems)
+10:53:32   picked #7: Erdos5.erdos_5.variants.hildebrand_maier_measure (kind=known, diff=31, src=Erdős Problems)
+10:53:36   picked #8: Erdos5.erdos_5.variants.merikoski (kind=known, diff=31, src=Erdős Problems)
+10:53:36 wrote 8 problems to C:\Users\PHILIP~1\flint-agent\lts\daily_queue.json
+10:53:36 === lts_prep end ===
+14:45:01 === lts_prep start ===
+14:45:02 quarantined 39 untracked proof file(s) to C:\Users\PHILIP~1\flint-agent\lts\backup\oma_check_untracked_20261224_144502
+14:45:11 WARNING: git fetch failed (rc=128): error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+fatal: expected flush after ref listing
+
+14:45:11 oma-check HEAD=6b639d28e0c2 fc HEAD=9097e2f90e66 (upstreamCommit match)
+14:45:40 found 29 candidate tractable problems; validating briefs & lint for top 8...
+14:45:44   picked #1: Erdos5.erdos_5.variants.banks_freiberg_maynard_measure (kind=known, diff=31, src=Erdős Problems)
+14:45:48   picked #2: Erdos5.erdos_5.variants.hildebrand_maier_measure (kind=known, diff=31, src=Erdős Problems)
+14:45:52   picked #3: Erdos5.erdos_5.variants.merikoski (kind=known, diff=31, src=Erdős Problems)
+14:45:56   picked #4: Erdos5.erdos_5.variants.merikoski_bounded_gaps (kind=known, diff=31, src=Erdős Problems)
+14:46:01   picked #5: Erdos5.erdos_5.variants.merikoski_measure (kind=known, diff=31, src=Erdős Problems)
+14:46:05   picked #6: Erdos5.erdos_5.variants.pintz (kind=known, diff=31, src=Erdős Problems)
+14:46:09   picked #7: Erdos504.erdos_504.variants.sendov (kind=known, diff=31, src=Erdős Problems)
+14:46:13   picked #8: Erdos587.erdos_587.variants.nguyen_vu (kind=known, diff=31, src=Erdős Problems)
+14:46:13 wrote 8 problems to C:\Users\PHILIP~1\flint-agent\lts\daily_queue.json
+14:46:13 === lts_prep end ===

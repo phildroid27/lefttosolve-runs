@@ -1,0 +1,515 @@
+{
+ "calls": 673,
+ "counted_est": 27168940,
+ "problems": 54,
+ "passed": 0,
+ "drafts": 54,
+ "prs": 0,
+ "by_model": {
+  "free/deepseek-v4.1-flash-1214": {
+   "calls": 673,
+   "counted_est": 27168940,
+   "passed": 0,
+   "problems": 54,
+   "fails": 632,
+   "junk": 41
+  }
+ },
+ "errors": 0,
+ "junk_retries": 41,
+ "problem_list": {
+  "LegendreConjecture.legendre_conjecture.R1.H2.R1.H2": {
+   "id": "LegendreConjecture.legendre_conjecture.R1.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of LegendreConjecture.legendre_conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:38:25",
+   "draft": true
+  },
+  "oeis-a216495.R1.H1": {
+   "id": "oeis-a216495.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A216495: Primes p with property that there exists a number d>0 such that numbers p-d, p-2*d are primes.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:46:11",
+   "draft": true
+  },
+  "oeis-a373444.R1.H2": {
+   "id": "oeis-a373444.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A373444: Positive integers that cannot be written as a sum of a practical number and a heptagonal number.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:36:32",
+   "draft": true
+  },
+  "oeis-a262922.R3.H2.R1.H1": {
+   "id": "oeis-a262922.R3.H2.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of oeis-a262922.R3.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:51:32",
+   "draft": true
+  },
+  "Erdos1029.erdos_1029.R1.H1.R3.H2": {
+   "id": "Erdos1029.erdos_1029.R1.H1.R3.H2",
+   "result": "draft",
+   "title": "Step H2 of Erdos1029.erdos_1029.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:12:45",
+   "draft": true
+  },
+  "oeis-a238703.R1.H1": {
+   "id": "oeis-a238703.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A238703: a(n) = |{0 < k < n: floor(k*n/3) is prime}|.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:15:57",
+   "draft": true
+  },
+  "wp-how-many-puzzles-with-exactly-one-solution-are-minimal.R2.H2": {
+   "id": "wp-how-many-puzzles-with-exactly-one-solution-are-minimal.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of How many puzzles with exactly one solution are minimal?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:10:59",
+   "draft": true
+  },
+  "oeis-a252984.R1.H2": {
+   "id": "oeis-a252984.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A252984: a(0)=4. a(n) is the smallest number not in the sequence such that Sum{k=1..n} a(k) divides Product{k=1..n} a(k).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:20:05",
+   "draft": true
+  },
+  "oeis-a064915.R1.H2.R1.H3.R1.H2": {
+   "id": "oeis-a064915.R1.H2.R1.H3.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of oeis-a064915.R1.H2.R1.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:32:16",
+   "draft": true
+  },
+  "Erdos86.erdos_86.R2.H2.R1.H2": {
+   "id": "Erdos86.erdos_86.R2.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Erdos86.erdos_86.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:34:09",
+   "draft": true
+  },
+  "mo-156813.R1.H2": {
+   "id": "mo-156813.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Erd\u00f6s-Fuchs Theorem for multivariate linear forms",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:51:19",
+   "draft": true
+  },
+  "OeisA234246.conjecture_2.R2.H2": {
+   "id": "OeisA234246.conjecture_2.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Number of integers $0 < k < n$ such that $k \\phi(n - k) + 1$ is a square \u2014 conjecture 2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:40:00",
+   "draft": true
+  },
+  "wpc-lang-trotter-conjecture.R1.H1.R1.H2": {
+   "id": "wpc-lang-trotter-conjecture.R1.H1.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of wpc-lang-trotter-conjecture.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:50:28",
+   "draft": true
+  },
+  "Erdos1081.erdos_1081.variants.blomer_granville": {
+   "id": "Erdos1081.erdos_1081.variants.blomer_granville",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 1081 \u2014 blomer granville",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "12:46:39",
+   "draft": true
+  },
+  "oeis-a233150.R1.H1.R1.H1.R1.H2": {
+   "id": "oeis-a233150.R1.H1.R1.H1.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of oeis-a233150.R1.H1.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:58:06",
+   "draft": true
+  },
+  "oeis-a023200.R1.H2": {
+   "id": "oeis-a023200.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A023200: Primes p such that p + 4 is also prime.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:06:44",
+   "draft": true
+  },
+  "arxiv-2107.09838.R1.H1.R2.H2": {
+   "id": "arxiv-2107.09838.R1.H1.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of arxiv-2107.09838.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:10:23",
+   "draft": true
+  },
+  "Green87.green_87.asymptotic.R1.H1": {
+   "id": "Green87.green_87.asymptotic.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Green's Open Problem 87 \u2014 asymptotic",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:14:15",
+   "draft": true
+  },
+  "mo-417403.R1.H4": {
+   "id": "mo-417403.R1.H4",
+   "result": "draft",
+   "title": "Step H4 of HTT 3.3.1.3.Reduce the class of inner anodyne morphisms to generators",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:11:14",
+   "draft": true
+  },
+  "Erdos1162.erdos_1162.variants.roney_dougal_tracey": {
+   "id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 1162 \u2014 roney dougal tracey",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "13:20:16",
+   "draft": true
+  },
+  "oeis-a230243.R1.H2": {
+   "id": "oeis-a230243.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A230243: Number of primes p < n with 3*p + 8 and (p-1)*n + 1 both prime.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:28:18",
+   "draft": true
+  },
+  "oeis-a072208.R1.H3": {
+   "id": "oeis-a072208.R1.H3",
+   "result": "draft",
+   "title": "Step H3 of A072208: a(n)-th factorial is the smallest factorial containing exactly n 8's, or 0 if no such number exists.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:38:41",
+   "draft": true
+  },
+  "mo-268590.R2.H1": {
+   "id": "mo-268590.R2.H1",
+   "result": "draft",
+   "title": "Step H1 of Can a number be palindromic in more than 3 consecutive number bases?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:38:22",
+   "draft": true
+  },
+  "oeis-a122537.R1.H2": {
+   "id": "oeis-a122537.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A122537: a(1) = 1; for n>1, a(n) is smallest number greater than a(n-1), divisible by n and not equal to any a(i)+a(j) with i and j <= n-1.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:45:30",
+   "draft": true
+  },
+  "Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds": {
+   "id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 1162 \u2014 roney dougal tracey bounds",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "13:45:31",
+   "draft": true
+  },
+  "mo-256685.R1.H2": {
+   "id": "mo-256685.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of An integral for the tribonacci constant and the general case",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:59:44",
+   "draft": true
+  },
+  "oeis-a216275.R1.H2": {
+   "id": "oeis-a216275.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A216275: Fibonacci + Goldbach: a(1)=6, a(2)=8 and for n>=3, a(n)=g(a(n-1)) + g(a(n-2)), where for m>=3, g(2*m) is the maximal prime p < 2*m",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:05:32",
+   "draft": true
+  },
+  "oeis-a247010.R1.H2": {
+   "id": "oeis-a247010.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A247010: Primes p such that (p-3)/2 and 2*p+3 are both prime.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:07:09",
+   "draft": true
+  },
+  "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R3.H2": {
+   "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R3.H2",
+   "result": "draft",
+   "title": "Step H2 of WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:08:03",
+   "draft": true
+  },
+  "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R2.H1": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R2.H1",
+   "result": "draft",
+   "title": "Step H1 of Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:17:10",
+   "draft": true
+  },
+  "oeis-a258838.R1.H1": {
+   "id": "oeis-a258838.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A258838: Practical numbers q with q-1 and q+1 twin primes: \"Sandwiches of the second kind\".",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:27:24",
+   "draft": true
+  },
+  "Erdos325.erdos_325.variants.wooley": {
+   "id": "Erdos325.erdos_325.variants.wooley",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 325 \u2014 wooley",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "14:28:39",
+   "draft": true
+  },
+  "Erdos5.erdos_5.variants.banks_freiberg_maynard": {
+   "id": "Erdos5.erdos_5.variants.banks_freiberg_maynard",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 5 \u2014 banks freiberg maynard",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "14:13:26",
+   "draft": true
+  },
+  "oeis-a217157.R1.H1.R2.H3.R1.H1": {
+   "id": "oeis-a217157.R1.H1.R2.H3.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of oeis-a217157.R1.H1.R2.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:34:01",
+   "draft": true
+  },
+  "oeis-a031932.R1.H1": {
+   "id": "oeis-a031932.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A031932: Lower prime of a pair of consecutive primes having a difference of 14.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:33:59",
+   "draft": true
+  },
+  "arxiv-2408.10447.R1.H2": {
+   "id": "arxiv-2408.10447.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Defining Upper and Lower Bounding Functions of $li(x)$ with $\\displaystyle O\\left(\\sqrt{\\frac{x}{\\log(x)}}\\right)$ Error Using Truncated Asymptotic Series",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:58:19",
+   "draft": true
+  },
+  "oeis-a348846.R1.H1": {
+   "id": "oeis-a348846.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A348846: a(1) = 1. For n >=2 the number k in n-th position becomes a(n) only if all terms a(1)..a(n-1) have already been defined, and if th",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:45:19",
+   "draft": true
+  },
+  "oeis-a238277.R1.H2": {
+   "id": "oeis-a238277.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A238277: a(n) = |{0 <= k < n: the number of primes in the interval (k*n, (k+1)*n] is a square}|.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:06:12",
+   "draft": true
+  },
+  "Bugeaud61.problem_10_61.R1.H3.R1.H1.R1.H1": {
+   "id": "Bugeaud61.problem_10_61.R1.H3.R1.H1.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Bugeaud61.problem_10_61.R1.H3.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:52:03",
+   "draft": true
+  },
+  "mo-347914.R1.H2": {
+   "id": "mo-347914.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of prime dividing no term in a sequence",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:05:19",
+   "draft": true
+  },
+  "InscribedSquare.inscribed_square_problem.R2.H3": {
+   "id": "InscribedSquare.inscribed_square_problem.R2.H3",
+   "result": "draft",
+   "title": "Step H3 of Inscribed square problem",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:02:50",
+   "draft": true
+  },
+  "OeisA135508.conjecture.R3.H2": {
+   "id": "OeisA135508.conjecture.R3.H2",
+   "result": "draft",
+   "title": "Step H2 of Recurrence involving LCM: $a(n) = x(n+1)/x(n) - 2$",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:12:39",
+   "draft": true
+  },
+  "mo-314495.R1.H2": {
+   "id": "mo-314495.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Maximal number of sets, obtained as intersections of semiintervals of $k$ linear orders",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:18:03",
+   "draft": true
+  },
+  "oeis-a069748.R1.H1": {
+   "id": "oeis-a069748.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A069748: Numbers k such that k and k^3 are both palindromes.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:27:45",
+   "draft": true
+  },
+  "LinearArboricityConjecture.linear_arboricity_conjecture.R3.H2": {
+   "id": "LinearArboricityConjecture.linear_arboricity_conjecture.R3.H2",
+   "result": "draft",
+   "title": "Step H2 of The linear arboricity conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:24:34",
+   "draft": true
+  },
+  "arxiv-2603.15098.R1.H1.R1.H1": {
+   "id": "arxiv-2603.15098.R1.H1.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of arxiv-2603.15098.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:31:30",
+   "draft": true
+  },
+  "Erdos890.erdos_890.parts.a.R2.H2": {
+   "id": "Erdos890.erdos_890.parts.a.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Erd\u0151s Problem 890 \u2014 a",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:41:57",
+   "draft": true
+  },
+  "LovaszPlummerConjecture.sheehan_conjecture.R2.H2.R1.H2": {
+   "id": "LovaszPlummerConjecture.sheehan_conjecture.R2.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of LovaszPlummerConjecture.sheehan_conjecture.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:44:13",
+   "draft": true
+  },
+  "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2": {
+   "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:48:44",
+   "draft": true
+  },
+  "Erdos287.erdos_287.R2.H1.R1.H1": {
+   "id": "Erdos287.erdos_287.R2.H1.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Erdos287.erdos_287.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:42:53",
+   "draft": true
+  },
+  "Erdos5.erdos_5.variants.banks_freiberg_maynard_measure": {
+   "id": "Erdos5.erdos_5.variants.banks_freiberg_maynard_measure",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 5 \u2014 banks freiberg maynard measure",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "15:55:21",
+   "draft": true
+  },
+  "Erdos5.erdos_5.variants.hildebrand_maier_measure": {
+   "id": "Erdos5.erdos_5.variants.hildebrand_maier_measure",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 5 \u2014 hildebrand maier measure",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "15:56:11",
+   "draft": true
+  },
+  "HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2": {
+   "id": "HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of First Hardy\u2013Littlewood conjecture \u2014 first hardy littlewood conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:55:19",
+   "draft": true
+  },
+  "mo-304310.R1.H2": {
+   "id": "mo-304310.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Transmission of finite projections",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:55:27",
+   "draft": true
+  }
+ }
+}
