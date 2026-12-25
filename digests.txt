@@ -22,3 +22,4 @@ LTS 2026-12-21: 29 problems, 0 Lean-passed, 11 drafts, 82 calls, ~10.9M counted.
 LTS 2026-12-22: 10 problems, 0 Lean-passed, 10 drafts, 117 calls, ~8.1M counted. deepseek-v4.1-flash-1214 0/10
 LTS 2026-12-23: 7 problems, 0 Lean-passed, 7 drafts, 68 calls, ~2.3M counted. deepseek-v4.1-flash-1214 0/7
 LTS 2026-12-24: 54 problems, 0 Lean-passed, 54 drafts, 673 calls, ~27.2M counted. deepseek-v4.1-flash-1214 0/54
+LTS 2026-12-25: 40 problems, 0 Lean-passed, 37 drafts, 378 calls, ~14.9M counted. deepseek-v4.1-flash-1214 0/40, qwen-3.8-max 0/0

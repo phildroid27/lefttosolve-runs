@@ -1,0 +1,395 @@
+{
+ "calls": 378,
+ "counted_est": 14863265,
+ "problems": 40,
+ "passed": 0,
+ "drafts": 37,
+ "prs": 0,
+ "by_model": {
+  "free/deepseek-v4.1-flash-1214": {
+   "calls": 343,
+   "counted_est": 13799695,
+   "passed": 0,
+   "problems": 40,
+   "fails": 353,
+   "junk": 25
+  },
+  "free/qwen-3.8-max": {
+   "calls": 35,
+   "counted_est": 1063570,
+   "passed": 0,
+   "problems": 0,
+   "fails": 0,
+   "junk": 0
+  }
+ },
+ "errors": 0,
+ "junk_retries": 25,
+ "problem_list": {
+  "Erdos5.erdos_5.variants.merikoski": {
+   "id": "Erdos5.erdos_5.variants.merikoski",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 5 \u2014 merikoski",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "12:04:53",
+   "draft": true
+  },
+  "Erdos5.erdos_5.variants.merikoski_bounded_gaps": {
+   "id": "Erdos5.erdos_5.variants.merikoski_bounded_gaps",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 5 \u2014 merikoski bounded gaps",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "12:32:41",
+   "draft": true
+  },
+  "Erdos5.erdos_5.variants.merikoski_measure": {
+   "id": "Erdos5.erdos_5.variants.merikoski_measure",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 5 \u2014 merikoski measure",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "12:07:00",
+   "draft": true
+  },
+  "Erdos5.erdos_5.variants.pintz": {
+   "id": "Erdos5.erdos_5.variants.pintz",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 5 \u2014 pintz",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "12:23:23",
+   "draft": true
+  },
+  "Erdos504.erdos_504.variants.sendov": {
+   "id": "Erdos504.erdos_504.variants.sendov",
+   "result": "draft",
+   "title": "Sendov (1995).",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "12:20:41",
+   "draft": true
+  },
+  "Erdos587.erdos_587.variants.nguyen_vu": {
+   "id": "Erdos587.erdos_587.variants.nguyen_vu",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 587 \u2014 nguyen vu",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "12:09:16",
+   "draft": true
+  },
+  "Erdos597.erdos_597.variants.baumgartner": {
+   "id": "Erdos597.erdos_597.variants.baumgartner",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 597 \u2014 baumgartner",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "12:31:50",
+   "draft": true
+  },
+  "Erdos60.erdos_60.variants.two_copies": {
+   "id": "Erdos60.erdos_60.variants.two_copies",
+   "result": "draft",
+   "title": "Erd\u0151s Problem 60 \u2014 two copies",
+   "kind": "known",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "difficulty": 31,
+   "ts": "12:37:23",
+   "draft": true
+  },
+  "arxiv-2510.19508.R1.H1": {
+   "id": "arxiv-2510.19508.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of On the maximum purity of absolutely separable bipartite states",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:34:23",
+   "draft": true
+  },
+  "mo-417511.R1.H2.R1.H3": {
+   "id": "mo-417511.R1.H2.R1.H3",
+   "result": "draft",
+   "title": "Step H3 of mo-417511.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:41:31",
+   "draft": true
+  },
+  "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.R1.H3.R2.H3": {
+   "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.R1.H3.R2.H3",
+   "result": "draft",
+   "title": "Step H3 of ChowlaLiouvilleConjecture.chowla_liouville_conjecture.R1.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:37:23",
+   "draft": true
+  },
+  "oeis-a279143.R1.H2": {
+   "id": "oeis-a279143.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A279143: Decimal representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellula",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:39:50",
+   "draft": true
+  },
+  "oeis-a392498.R1.H2": {
+   "id": "oeis-a392498.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A392498: Numbers k > 1 with the smallest prime divisor p, where the sum of divisors d in the range 1 < d < k/p is less than k/p.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:57:54",
+   "draft": true
+  },
+  "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R3.H2.R1.H2": {
+   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R3.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R3.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:37:32"
+  },
+  "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R3.H3.R1.H1.R1.H2": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R3.H3.R1.H1.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R3.H3.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:41:11",
+   "draft": true
+  },
+  "Erdos770.erdos_770.parts.i.R1.H2.R2.H2": {
+   "id": "Erdos770.erdos_770.parts.i.R1.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos770.erdos_770.parts.i.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:39:57"
+  },
+  "mo-264127.R2.H2": {
+   "id": "mo-264127.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Among regular graphs, do cliques have the highest infection rate?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:59:12",
+   "draft": true
+  },
+  "Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R3.H1": {
+   "id": "Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R3.H1",
+   "result": "draft",
+   "title": "Step H1 of Erdos64.erdos_64.R1.H1.R1.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:42:53",
+   "draft": true
+  },
+  "arxiv-2611.07082.R2.H1": {
+   "id": "arxiv-2611.07082.R2.H1",
+   "result": "draft",
+   "title": "Step H1 of Seeking the dense half in $K_4$-free graphs",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:23:52",
+   "draft": true
+  },
+  "oeis-a237523.R1.H3": {
+   "id": "oeis-a237523.R1.H3",
+   "result": "draft",
+   "title": "Step H3 of A237523: a(n) = |{0 < k < n/2: phi(k*(n-k)) + 1 is a square}|, where phi(.) is Euler's totient function.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:01:11",
+   "draft": true
+  },
+  "arxiv-2309.16252.R2.H1.R3.H2": {
+   "id": "arxiv-2309.16252.R2.H1.R3.H2",
+   "result": "draft",
+   "title": "Step H2 of arxiv-2309.16252.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:44:08",
+   "draft": true
+  },
+  "GoldbachConjecture.goldbach.R4.H2": {
+   "id": "GoldbachConjecture.goldbach.R4.H2",
+   "result": "draft",
+   "title": "Step H2 of Goldbach's conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:18:12",
+   "draft": true
+  },
+  "mse-3257373.R1.H2.R1.H2": {
+   "id": "mse-3257373.R1.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of mse-3257373.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:45:30",
+   "draft": true
+  },
+  "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H3.R3.H3.R1.H1.R1.H3.R1.H1.R1.H2.R1.H1": {
+   "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H3.R3.H3.R1.H1.R1.H3.R1.H1.R1.H2.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H3.R3.H3.R1.H1.R1.H3.R1.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:05:15",
+   "draft": true
+  },
+  "RingelConjecture.ringel_conjecture.R1.H1.R1.H2.R1.H2": {
+   "id": "RingelConjecture.ringel_conjecture.R1.H1.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of RingelConjecture.ringel_conjecture.R1.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:41:20"
+  },
+  "mo-302095.R1.H2": {
+   "id": "mo-302095.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Are the determinants $\\det[\\mu(i+j-1)]_{1\\le i,j\\le n}$ and $\\det[\\mu(i+j)^2]_{1\\le i,j\\le n}$ always nonzero?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:01:04",
+   "draft": true
+  },
+  "wp-j-barwise.R1.H2": {
+   "id": "wp-j-barwise.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Decidability of the Borel monadic theory of the real order",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:01:40",
+   "draft": true
+  },
+  "wp-monomial-conjecture-on-noetherian-local-rings.R3.H2": {
+   "id": "wp-monomial-conjecture-on-noetherian-local-rings.R3.H2",
+   "result": "draft",
+   "title": "Step H2 of Monomial conjecture on Noetherian local rings",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:04:21",
+   "draft": true
+  },
+  "BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.variants.set.R2.H2": {
+   "id": "BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.variants.set.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Beaver Math Olympiad (BMO) \u2014 set",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:21:59",
+   "draft": true
+  },
+  "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R3.H3.R1.H2.R1.H2.R2.H2": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R3.H3.R1.H2.R1.H2.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R3.H3.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:35:38",
+   "draft": true
+  },
+  "mo-507228.R3.H1": {
+   "id": "mo-507228.R3.H1",
+   "result": "draft",
+   "title": "Step H1 of Integers of the form $x_1+\\ldots+x_k$ with $\\mathrm{lcm}[x_1,\\ldots,x_k]$ a product of $k$ consecutive integers",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:22:15",
+   "draft": true
+  },
+  "oeis-a321576.R2.H1": {
+   "id": "oeis-a321576.R2.H1",
+   "result": "draft",
+   "title": "Step H1 of A321576: a(n) is the smallest b > 1 such that b^n - (b-1)^n has all divisors d == 1 (mod n).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:45:59",
+   "draft": true
+  },
+  "Erdos87.erdos_87.parts.i.R1.H2": {
+   "id": "Erdos87.erdos_87.parts.i.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Erd\u0151s Problem 87 \u2014 i",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:39:24",
+   "draft": true
+  },
+  "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.R1.H2": {
+   "id": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Montgomery's GUE pair correlation conjecture for zeta zeros",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:41:00",
+   "draft": true
+  },
+  "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R2.H2": {
+   "id": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Are prime numbers among sums of prime numbers distributed as $\\frac n{2\\ln(n)}$? \u2014 even subsequence",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:55:35",
+   "draft": true
+  },
+  "oeis-a230040.R1.H2.R1.H2": {
+   "id": "oeis-a230040.R1.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of oeis-a230040.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:43:30",
+   "draft": true
+  },
+  "wp-overfull-conjecture.R2.H2": {
+   "id": "wp-overfull-conjecture.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Overfull conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:55:26",
+   "draft": true
+  },
+  "Erdos820.erdos_820.variants.erdos_lower.R3.H2": {
+   "id": "Erdos820.erdos_820.variants.erdos_lower.R3.H2",
+   "result": "draft",
+   "title": "Step H2 of Erd\u0151s Problem 820 \u2014 erdos lower",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:48:48",
+   "draft": true
+  },
+  "Arxiv.2501.03234.conjecture_1_1.R1.H2.R1.H2": {
+   "id": "Arxiv.2501.03234.conjecture_1_1.R1.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Arxiv.2501.03234.conjecture_1_1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:55:24",
+   "draft": true
+  },
+  "mo-217529.R1.H2": {
+   "id": "mo-217529.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A question of braid words",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:57:32",
+   "draft": true
+  }
+ }
+}

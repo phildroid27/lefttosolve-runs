@@ -1,0 +1,16 @@
+00:00:02  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=15.92 decision=WAIT
+01:00:03  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=14.92 decision=WAIT
+02:00:03  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=13.92 decision=WAIT
+03:00:03  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=12.92 decision=WAIT
+04:00:03  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=11.92 decision=WAIT
+05:00:03  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=10.92 decision=WAIT
+06:00:03  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=9.92 decision=WAIT
+07:00:05  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=8.92 decision=WAIT
+08:00:03  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=7.92 decision=WAIT
+09:00:03  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=6.92 decision=WAIT
+10:00:03  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=5.92 decision=WAIT
+11:00:05  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=4.92 decision=WAIT
+12:02:14  key1=25,000,000 key2=25,000,000(not allowed) bonus=0(none) usable=24,700,000 hours_needed=3.80 hours_left=3.92 decision=START prep=prep done 130s, queue_today=True launch_rc=0
+13:00:02  key1=20,825,500 key2=25,000,000(not allowed) bonus=0(none) usable=20,525,500 hours_needed=3.16 hours_left=2.92 decision=SKIP_RUNNING
+14:00:04  key1=15,818,675 key2=25,000,000(not allowed) bonus=0(none) usable=15,518,675 hours_needed=2.39 hours_left=1.92 decision=SKIP_RUNNING
+15:00:03  key1=11,735,280 key2=25,000,000(not allowed) bonus=0(none) usable=11,435,280 hours_needed=1.76 hours_left=0.92 decision=SKIP_RUNNING
