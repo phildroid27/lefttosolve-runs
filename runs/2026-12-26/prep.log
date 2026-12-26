@@ -1,0 +1,48 @@
+00:00:04 === lts_prep start ===
+00:00:04 quarantined 24 untracked proof file(s) to C:\Users\PHILIP~1\flint-agent\lts\backup\oma_check_untracked_20261226_000004
+00:10:52 Traceback (most recent call last):
+  File "C:\Users\PHILIP~1\flint-agent\lts\lts_prep.py", line 225, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\PHILIP~1\flint-agent\lts\lts_prep.py", line 205, in main
+    head, fc_head, want, match = sync_oma_check()
+                                 ~~~~~~~~~~~~~~^^
+  File "C:\Users\PHILIP~1\flint-agent\lts\lts_prep.py", line 79, in sync_oma_check
+    r = run(['git', 'reset', '--hard', 'origin/main'], cwd=REPO, timeout=600)
+  File "C:\Users\PHILIP~1\flint-agent\lts\lts_prep.py", line 28, in run
+    return subprocess.run(
+           ~~~~~~~~~~~~~~^
+        cmd, cwd=cwd, capture_output=True, text=True, errors='replace',
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        timeout=timeout, creationflags=0x08000000,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Philip Muljana\AppData\Local\Programs\Python\Python314\Lib\subprocess.py", line 557, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Philip Muljana\AppData\Local\Programs\Python\Python314\Lib\subprocess.py", line 1221, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Philip Muljana\AppData\Local\Programs\Python\Python314\Lib\subprocess.py", line 1664, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['git', 'reset', '--hard', 'origin/main']' timed out after 600 seconds
+
+00:34:01 === lts_prep start ===
+00:34:01 quarantined 1 untracked proof file(s) to C:\Users\PHILIP~1\flint-agent\lts\backup\oma_check_untracked_20261226_003401
+00:34:19 WARNING: git fetch failed (rc=128): error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+fatal: expected flush after ref listing
+
+00:34:19 oma-check already at origin/main (ca12d2b1b52d); skip git reset --hard
+00:34:19 oma-check HEAD=ca12d2b1b52d fc HEAD=9097e2f90e66 (upstreamCommit match)
+00:34:48 found 20 candidate tractable problems; validating briefs & lint for top 8...
+00:34:51   picked #1: Erdos697.erdos_697.variants.delta_lt (kind=known, diff=31, src=Erdős Problems)
+00:34:55   picked #2: Erdos813.erdos_813.variants.erdos_hajnal (kind=known, diff=31, src=Erdős Problems)
+00:34:58   picked #3: Erdos821.erdos_821.variants.lichtman (kind=known, diff=31, src=Erdős Problems)
+00:35:02   picked #4: Erdos827.erdos_827.variants.n_five_le (kind=known, diff=31, src=Erdős Problems)
+00:35:06   picked #5: Erdos961.erdos_961.variants.erdos_upper_bound (kind=known, diff=31, src=Erdős Problems)
+00:35:09   picked #6: Erdos961.erdos_961.variants.jutila_ramachandra_shorey_upper_bound (kind=known, diff=31, src=Erdős Problems)
+00:35:13   picked #7: Erdos977.erdos_977.variants.stewart (kind=known, diff=31, src=Erdős Problems)
+00:35:17   picked #8: Green5.green_5.variants.kedlaya (kind=known, diff=31, src=Green's 100 Open Problems)
+00:35:17 wrote 8 problems to C:\Users\PHILIP~1\flint-agent\lts\daily_queue.json
+00:35:17 === lts_prep end ===

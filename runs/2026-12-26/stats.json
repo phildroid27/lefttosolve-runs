@@ -1,0 +1,46 @@
+{
+ "calls": 3,
+ "counted_est": 25755,
+ "problems": 2,
+ "passed": 0,
+ "drafts": 0,
+ "prs": 0,
+ "by_model": {
+  "free/deepseek-v4.1-flash-1214": {
+   "calls": 2,
+   "counted_est": 25755,
+   "passed": 0,
+   "problems": 2,
+   "fails": 1,
+   "junk": 0
+  },
+  "oprover-32b-q4_k_m": {
+   "calls": 1,
+   "counted_est": 0,
+   "passed": 0,
+   "problems": 0,
+   "fails": 0,
+   "junk": 0
+  }
+ },
+ "errors": 0,
+ "junk_retries": 0,
+ "problem_list": {
+  "GaussCircleProblem.error_isBigO.R1.H2": {
+   "id": "GaussCircleProblem.error_isBigO.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Gauss circle problem \u2014 error isBigO",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "00:35:48"
+  },
+  "oeis-a022008.R1.H2.R1.H2": {
+   "id": "oeis-a022008.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a022008.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "00:35:51"
+  }
+ }
+}

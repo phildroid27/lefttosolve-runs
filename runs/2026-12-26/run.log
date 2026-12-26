@@ -1,0 +1,44 @@
+00:11:01 released stale lease -> 200
+00:11:04 released stale lease -> 200
+00:11:05 start meters: key1 remaining=24617235 key2 remaining=0 (floors 300,000 / 1,200,000)
+00:11:05 daily_queue.json stale (day=2026-12-25, today=2026-12-26); will fall back to live query
+00:11:11 offline pool 0 tractable ['known'] problems (diff <= 30)
+00:11:11 === start v2; lean_ready=True models=['free/deepseek-v4.1-flash-1214'] workers=4 rounds=12 max_rpm=4 daily_queue=0
+00:11:16 [free/deepseek-v4.1-flash-1214] took single-axiom-implication-negation-21.R1.H1 (step, diff None)
+00:11:17 hybrid mode -> GUIDED (key1 effective remaining 24617235)
+00:11:17 [free/deepseek-v4.1-flash-1214] single-axiom-implication-negation-21.R1.H1 hybrid mode at start: GUIDED
+00:11:23 [free/deepseek-v4.1-flash-1214] took opg-concavity-of-van-der-waerden-numbers.R1.H2 (step, diff None)
+00:11:24 [free/deepseek-v4.1-flash-1214] opg-concavity-of-van-der-waerden-numbers.R1.H2 hybrid mode at start: GUIDED
+00:11:25 free/deepseek-v4.1-flash-1214 on key1: 7s in 2402 out 331 ~counted 13,665 (rem before 24,617,235) fin=stop
+00:11:25 [free/deepseek-v4.1-flash-1214] single-axiom-implication-negation-21.R1.H1 plan step done (1499 chars)
+00:11:43 free/deepseek-v4.1-flash-1214 on key1: 18s in 2582 out 390 ~counted 14,860 (rem before 24,617,235) fin=stop
+00:11:43 [free/deepseek-v4.1-flash-1214] opg-concavity-of-van-der-waerden-numbers.R1.H2 plan step done (1433 chars)
+00:14:32 oprover-32b-q4_k_m on local: 187s (queued 0s) in 2979 out 1598 fin=stop
+00:14:35 [oprover-32b-q4_k_m] single-axiom-implication-negation-21.R1.H1 r0 rejected: lint: set_option maxHeartbeats 4000000 not allowed (only numeric maxHeartbeats/maxRecDepth/synthInstance.* with `in`) 
+00:26:38 oprover-32b-q4_k_m on local: 895s (queued 169s) in 4855 out 6144 fin=length
+00:26:38 [oprover-32b-q4_k_m] opg-concavity-of-van-der-waerden-numbers.R1.H2 r0 rejected: pre-check: forbidden token 'sorry' at line 3 (in theorem vanDerWaerden'). Replace that sorry with a complete Lean 4 tactic proof—do NOT leave sorry or admit anywhere. Keep all earlier compiling helper lemmas intact.
+00:27:11 oprover-32b-q4_k_m on local: 757s (queued 723s) in 3402 out 280 fin=stop
+00:29:13 [oprover-32b-q4_k_m] single-axiom-implication-negation-21.R1.H1 r1 rejected: does not compile OMASubmission_1623.lean:28:3: error: unknown tactic OMASubmission_1623.lean:26:33: error: Unknown identifier `add_assoc` OMASubmission_1623.lean:26:2: error: simp_all made no progress OMA guard: ok OMA_A
+00:33:49 daily_queue.json stale (day=2026-12-25, today=2026-12-26); will fall back to live query
+00:33:53 offline pool 0 tractable ['known'] problems (diff <= 30)
+00:33:54 hybrid mode -> GUIDED (key1 effective remaining 24588710)
+00:33:54 DRY RUN v2: key1=24588710 key2=0 lean_ready=True coding_pending=None gh_ready=False oma_pr=True models=['free/deepseek-v4.1-flash-1214'] workers=4 rounds=12 max_rpm=4 daily_queue=0 pool=0 cooldowns=115 deadline=2036-12-23 00:33:54.223916 hybrid=on mode=guided oprover=oprover-32b-q4_k_m oprover_up=True workers=2 continuous=True
+00:35:30 released stale lease -> 200
+00:35:33 released stale lease -> 200
+00:35:34 start meters: key1 remaining=24588710 key2 remaining=0 (floors 300,000 / 1,200,000)
+00:35:34 loaded 8 prepped problems from daily_queue.json
+00:35:39 offline pool 0 tractable ['known'] problems (diff <= 30)
+00:35:39 === start v2; lean_ready=True models=['free/deepseek-v4.1-flash-1214'] workers=4 rounds=12 max_rpm=4 daily_queue=8
+00:35:48 [free/deepseek-v4.1-flash-1214] took GaussCircleProblem.error_isBigO.R1.H2 (step, diff None)
+00:35:49 hybrid mode -> GUIDED (key1 effective remaining 24588710)
+00:35:49 [free/deepseek-v4.1-flash-1214] GaussCircleProblem.error_isBigO.R1.H2 hybrid mode at start: GUIDED
+00:35:51 [free/deepseek-v4.1-flash-1214] took oeis-a022008.R1.H2.R1.H2 (step, diff None)
+00:35:52 [free/deepseek-v4.1-flash-1214] oeis-a022008.R1.H2.R1.H2 hybrid mode at start: GUIDED
+00:35:57 free/deepseek-v4.1-flash-1214 on key1: 8s in 2302 out 366 ~counted 13,340 (rem before 24,588,710) fin=stop
+00:35:57 [free/deepseek-v4.1-flash-1214] GaussCircleProblem.error_isBigO.R1.H2 plan step done (1409 chars)
+00:36:10 free/deepseek-v4.1-flash-1214 on key1: 18s in 1679 out 804 ~counted 12,415 (rem before 24,588,710) fin=stop
+00:36:10 [free/deepseek-v4.1-flash-1214] oeis-a022008.R1.H2.R1.H2 plan step done (2733 chars)
+00:48:04 oprover-32b-q4_k_m on local: 727s (queued 0s) in 4631 out 6144 fin=length
+00:48:05 [oprover-32b-q4_k_m] GaussCircleProblem.error_isBigO.R1.H2 r0 rejected: lint: must contain exactly one `theorem OMA.solution : OMA.R_GaussCircleProblem_error_isBigO_R1.H2 := ...` or `theorem OMA.disproof : ¬ (OMA.R_GaussCircleProblem_error_isBigO_R1.H2) := ...`, and no other mention of them 
+00:53:19 STOP file present; ending 24/7 run
+00:53:19 LTS 2026-12-26: 2 problems, 0 Lean-passed, 0 drafts, 3 calls, ~0.0M counted. deepseek-v4.1-flash-1214 0/2, oprover-32b-q4_k_m 0/0
