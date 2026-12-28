@@ -11,3 +11,10 @@
 08:01:34   picked #6: Erdos1182.erdos_1182.variants.small_values (kind=known, diff=32, src=Erdős Problems)
 08:01:34 wrote 6 problems to C:\Users\PHILIP~1\flint-agent\lts\daily_queue.json
 08:01:34 === lts_prep end ===
+14:45:01 === lts_prep start ===
+14:45:56 quarantined 74 untracked proof file(s) to C:\Users\PHILIP~1\flint-agent\lts\backup\oma_check_untracked_20261228_144556
+14:46:38 oma-check synced to origin/main
+14:46:38 oma-check HEAD=4ba728c750f9 fc HEAD=9097e2f90e66 (upstreamCommit match)
+14:47:08 found 0 candidate tractable problems; validating briefs & lint for top 8...
+14:47:08 wrote 0 problems to C:\Users\PHILIP~1\flint-agent\lts\daily_queue.json
+14:47:08 === lts_prep end ===

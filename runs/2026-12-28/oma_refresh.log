@@ -14,3 +14,12 @@
 08:00:41 updated: oma-check 911085011 -> 55d76a175 (hourly, 39s)
 09:00:52 updated: oma-check 55d76a175 -> 33d139f39 (hourly, 50s)
 10:00:50 updated: oma-check 33d139f39 -> 35bb33b66 (hourly, 48s)
+11:01:09 WARNING: blob backfill attempt 1 rc=128, missing=531: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected 'packfile' fatal: could not fetch 959d06690950c383806dd15a78cf03047f74b334 from promisor remote
+11:01:38 WARNING: blob backfill attempt 2 rc=128, missing=531: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected 'packfile' fatal: could not fetch 959d06690950c383806dd15a78cf03047f74b334 from promisor remote
+11:02:15 WARNING: blob backfill attempt 3 rc=128, missing=531: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected 'packfile' fatal: could not fetch 959d06690950c383806dd15a78cf03047f74b334 from promisor remote
+11:02:25 WARNING: failed: could not download 531 missing blob(s) for 6726f79df (GitHub 429/network?); checkout left at 35bb33b66 (hourly, 143s)
+12:00:11 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected flush after ref listing
+12:00:51 updated: oma-check 35bb33b66 -> 6726f79df (hourly, 49s)
+13:01:23 updated: oma-check 6726f79df -> 63cccbf61 (hourly, 81s)
+14:00:59 updated: oma-check 63cccbf61 -> c6dad78e2 (hourly, 58s)
+15:04:37 updated: oma-check 4ba728c75 -> 247dc3fff (hourly, 275s)

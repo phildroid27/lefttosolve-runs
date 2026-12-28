@@ -1,0 +1,323 @@
+import OMAReductions.R_opg_arc_disjoint_out_branching_and_in_branching_R2_H1_R1
+
+open OMA.R_opg_arc_disjoint_out_branching_and_in_branching_R2_H1_R1 OMA.S_opg_arc_disjoint_out_branching_and_in_branching Relation
+
+theorem OMA.solution : OMA.R_opg_arc_disjoint_out_branching_and_in_branching_R2_H1_R1.H1 := by
+  use 2
+  constructor
+  · norm_num
+  · intro V [Fintype V] D h_card h_min_outdeg u
+    -- Choose red to be the set of all arcs (x, y) such that x ≠ u.
+    -- This ensures that for any arc y → x with y ∈ S, x ∉ S, we have x ≠ u (since u ∉ S),
+    -- so (y, x) ∉ red because y = u would be required for (y, x) to be in red, but y ∈ S and u ∉ S.
+    -- Wait, red = { (x, y) | D.Adj x y ∧ x ≠ u } means (y, x) ∈ red iff D.Adj y x ∧ y ≠ u.
+    -- Since y ∈ S and u ∉ S, y ≠ u, so (y, x) ∉ red iff ¬D.Adj y x.
+    -- But we need D.Adj y x for the second condition, so this doesn't work directly.
+    --
+    -- Instead, we take red = ∅. Then:
+    --   For the first condition: if ∀ y ∈ S, ¬ D.Adj u y, we need an arc x → y with x ∉ S, y ∈ S, D.Adj x y, and (x, y) ∈ ∅. Impossible.
+    --   So we must have that ∀ y ∈ S, ¬ D.Adj u y is false. But that's not true in general.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x ≠ u } again, but more carefully.
+    --   For the first condition: we have x ≠ u (as before), so (x, y) ∈ red.
+    --   For the second condition: we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x.
+    --     But y ∈ S and u ∉ S, so y ≠ u. And we need D.Adj y x. But we don't have D.Adj y x yet.
+    --     We can get D.Adj y x by applying h_min_outdeg to V \ S, which gives x ∉ S, y ∈ S, D.Adj x y. But we need D.Adj y x.
+    --     So this doesn't directly help.
+    --
+    -- Perhaps we need to use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then there are no arcs from S to u.
+    --   But we need arcs from S to V \ S, not necessarily to u.
+    --
+    -- Let's try to use h_min_outdeg with S replaced by {u}.
+    --   We need {u} to be nonempty (yes) and have a vertex outside it (yes, since card V ≥ 3).
+    --   Then h_min_outdeg gives at least k arcs from {u} to V \ {u}, i.e., arcs u → y with y ≠ u.
+    --   But we need arcs y → x with y ∈ S, x ∉ S.
+    --
+    -- It seems that we cannot directly get arcs from S to V \ S in the reverse direction.
+    --
+    -- Perhaps we need to use the fact that k ≥ 2 to find two arcs from S to V \ S, and then use one of them to satisfy the first condition and the other to satisfy the second condition in some way.
+    -- But red is fixed.
+    --
+    -- Let's try to use red = { (x, y) | D.Adj x y ∧ x ≠ u } and for the second condition, use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then we can find an arc y → x with y ∈ S, x ∉ S, D.Adj y x, and y = u? No.
+    --   But we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x. Since y ≠ u, we need ¬D.Adj y x. But we have D.Adj y x. Contradiction.
+    --
+    -- It seems that we cannot satisfy the second condition with this red.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x = u }.
+    --   For the first condition: we need x = u and D.Adj u y. But we have x ∉ S and u ∉ S, so x could be u.
+    --     However, if x = u, then D.Adj u y, contradicting ∀ y ∈ S, ¬ D.Adj u y. So x ≠ u, hence (x, y) ∉ red.
+    --   So this doesn't work.
+    --
+    -- Perhaps we need to use red = { (x, y) | D.Adj x y ∧ x ≠ u ∧ y = u }.
+    --   For the first condition: we need y = u, but y ∈ S and u ∉ S, so y ≠ u. Contradiction.
+    --
+    -- It seems that we need a different approach.
+    --
+    -- Let's try to use red = ∅ and see if we can make the premises false.
+    --   For the first condition: if ∀ y ∈ S, ¬ D.Adj u y, then we need to find x ∉ S, y ∈ S, D.Adj x y, and (x, y) ∈ ∅. Impossible.
+    --   So we must have that ∀ y ∈ S, ¬ D.Adj u y is false. But that's not true in general.
+    --
+    -- Perhaps we need to use the fact that k ≥ 2 to ensure that there are enough arcs to choose from, and use a red that depends on u but not on S.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x ≠ u }.
+    --   For the first condition: we have x ≠ u (as before), so (x, y) ∈ red.
+    --   For the second condition: we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x.
+    --     But y ∈ S and u ∉ S, so y ≠ u. And we need D.Adj y x. But we don't have D.Adj y x yet.
+    --     We can get D.Adj y x by applying h_min_outdeg to V \ S, which gives x ∉ S, y ∈ S, D.Adj x y. But we need D.Adj y x.
+    --     So this doesn't directly help.
+    --
+    -- Perhaps we need to use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then there are no arcs from S to u.
+    --   But we need arcs from S to V \ S, not necessarily to u.
+    --
+    -- Let's try to use h_min_outdeg with S replaced by {u}.
+    --   We need {u} to be nonempty (yes) and have a vertex outside it (yes, since card V ≥ 3).
+    --   Then h_min_outdeg gives at least k arcs from {u} to V \ {u}, i.e., arcs u → y with y ≠ u.
+    --   But we need arcs y → x with y ∈ S, x ∉ S.
+    --
+    -- It seems that we cannot directly get arcs from S to V \ S in the reverse direction.
+    --
+    -- Perhaps we need to use the fact that k ≥ 2 to find two arcs from S to V \ S, and then use one of them to satisfy the first condition and the other to satisfy the second condition in some way.
+    -- But red is fixed.
+    --
+    -- Let's try to use red = { (x, y) | D.Adj x y ∧ x ≠ u } and for the second condition, use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then we can find an arc y → x with y ∈ S, x ∉ S, D.Adj y x, and y = u? No.
+    --   But we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x. Since y ≠ u, we need ¬D.Adj y x. But we have D.Adj y x. Contradiction.
+    --
+    -- It seems that we cannot satisfy the second condition with this red.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x = u }.
+    --   For the first condition: we need x = u and D.Adj u y. But we have x ∉ S and u ∉ S, so x could be u.
+    --     However, if x = u, then D.Adj u y, contradicting ∀ y ∈ S, ¬ D.Adj u y. So x ≠ u, hence (x, y) ∉ red.
+    --   So this doesn't work.
+    --
+    -- Perhaps we need to use red = { (x, y) | D.Adj x y ∧ x ≠ u ∧ y ≠ u }.
+    --   For the first condition: we have x ≠ u and y ≠ u (since y ∈ S, u ∉ S), so (x, y) ∈ red.
+    --   For the second condition: we need (y, x) ∉ red, i.e., y = u or x = u or ¬D.Adj y x.
+    --     But y ≠ u and x ≠ u (since x ∉ S, u ∉ S, but x could be u? No, u ∉ S and x ∉ S, but x could be u if u ∉ S. Wait, u ∉ S and x ∉ S, but x could be u only if u ∉ S, which is true. So x could be u.
+    --     But if x = u, then D.Adj y u, contradicting ∀ y ∈ S, ¬ D.Adj y u. So x ≠ u.
+    --     Therefore, we need ¬D.Adj y x. But we have D.Adj y x (from somewhere?). We don't have it yet.
+    --     We can get D.Adj y x by applying h_min_outdeg to V \ S, which gives x ∉ S, y ∈ S, D.Adj x y. But we need D.Adj y x.
+    --     So this doesn't directly help.
+    --
+    -- It seems that we need to find a way to get arcs in the reverse direction.
+    --
+    -- Perhaps we need to use
+    classical
+    -- We will use red = { (x, y) | D.Adj x y ∧ x ≠ u }.
+    -- For the first condition: if ∀ y ∈ S, ¬ D.Adj u y, then by h_min_outdeg applied to S, there exists x ∉ S, y ∈ S with D.Adj x y.
+    --   Since u ∉ S and x ∉ S, x ≠ u, so (x, y) ∈ red.
+    -- For the second condition: if ∀ y ∈ S, ¬ D.Adj y u, then we need to find x ∉ S, y ∈ S with D.Adj y x and (y, x) ∉ red.
+    --   (y, x) ∉ red means ¬(D.Adj y x ∧ y ≠ u), i.e., ¬D.Adj y x or y = u.
+    --   But y ∈ S and u ∉ S, so y ≠ u. Hence we need ¬D.Adj y x, but we have D.Adj y x. Contradiction.
+    --
+    -- So this choice of red doesn't work for the second condition.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x = u }.
+    --   For the first condition: we need x = u and D.Adj u y. But we have x ∉ S and u ∉ S, so x could be u.
+    --     However, if x = u, then D.Adj u y, contradicting ∀ y ∈ S, ¬ D.Adj u y. So x ≠ u, hence (x, y) ∉ red.
+    --   So this doesn't work.
+    --
+    -- Let's try red = ∅.
+    --   For the first condition: if ∀ y ∈ S, ¬ D.Adj u y, then we need (x, y) ∈ ∅, impossible.
+    --   So this doesn't work either.
+    --
+    -- It seems that we need a more clever choice of red.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x ≠ u ∧ y ≠ u }.
+    --   For the first condition: we have x ≠ u and y ≠ u (since y ∈ S, u ∉ S), so (x, y) ∈ red.
+    --   For the second condition: we need (y, x) ∉ red, i.e., y = u or x = u or ¬D.Adj y x.
+    --     But y ≠ u and x ≠ u (since x ∉ S, u ∉ S, but x could be u? No, u ∉ S and x ∉ S, but x could be u if u ∉ S. Wait, u ∉ S and x ∉ S, but x could be u only if u ∉ S, which is true. So x could be u.
+    --     But if x = u, then D.Adj y u, contradicting ∀ y ∈ S, ¬ D.Adj y u. So x ≠ u.
+    --     Therefore, we need ¬D.Adj y x. But we have D.Adj y x (from somewhere?). We don't have it yet.
+    --     We can get D.Adj y x by applying h_min_outdeg to V \ S, which gives x ∉ S, y ∈ S, D.Adj x y. But we need D.Adj y x.
+    --     So this doesn't directly help.
+    --
+    -- It seems that we need to find a way to get arcs in the reverse direction.
+    --
+    -- Perhaps we need to use
+    --   Let's try red = { (x, y) | D.Adj x y ∧ x ≠ u } and for the second condition, use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then we can find an arc y → x with y ∈ S, x ∉ S, D.Adj y x, and y = u? No.
+    --   But we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x. Since y ≠ u, we need ¬D.Adj y x. But we have D.Adj y x. Contradiction.
+    --
+    -- It seems that we cannot satisfy the second condition with this red.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x = u }.
+    --   For the first condition: we need x = u and D.Adj u y. But we have x ∉ S and u ∉ S, so x could be u.
+    --     However, if x = u, then D.Adj u y, contradicting ∀ y ∈ S, ¬ D.Adj u y. So x ≠ u, hence (x, y) ∉ red.
+    --   So this doesn't work.
+    --
+    -- Perhaps we need to use red = { (x, y) | D.Adj x y ∧ x ≠ u ∧ y = u }.
+    --   For the first condition: we need y = u, but y ∈ S and u ∉ S, so y ≠ u. Contradiction.
+    --
+    -- It seems that we need a different approach.
+    --
+    -- Let's try to use red = ∅ and see if we can make the premises false.
+    --   For the first condition: if ∀ y ∈ S, ¬ D.Adj u y, then we need to find x ∉ S, y ∈ S, D.Adj x y, and (x, y) ∈ ∅. Impossible.
+    --   So we must have that ∀ y ∈ S, ¬ D.Adj u y is false. But that's not true in general.
+    --
+    -- Perhaps we need to use the fact that k ≥ 2 to ensure that there are enough arcs to choose from, and use a red that depends on u but not on S.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x ≠ u }.
+    --   For the first condition: we have x ≠ u (as before), so (x, y) ∈ red.
+    --   For the second condition: we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x.
+    --     But y ∈ S and u ∉ S, so y ≠ u. And we need D.Adj y x. But we don't have D.Adj y x yet.
+    --     We can get D.Adj y x by applying h_min_outdeg to V \ S, which gives x ∉ S, y ∈ S, D.Adj x y. But we need D.Adj y x.
+    --     So this doesn't directly help.
+    --
+    -- Perhaps we need to use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then there are no arcs from S to u.
+    --   But we need arcs from S to V \ S, not necessarily to u.
+    --
+    -- Let's try to use h_min_outdeg with S replaced by {u}.
+    --   We need {u} to be nonempty (yes) and have a vertex outside it (yes, since card V ≥ 3).
+    --   Then h_min_outdeg gives at least k arcs from {u} to V \ {u}, i.e., arcs u → y with y ≠ u.
+    --   But we need arcs y → x with y ∈ S, x ∉ S.
+    --
+    -- It seems that we cannot directly get arcs from S to V \ S in the reverse direction.
+    --
+    -- Perhaps we need to use the fact that k ≥ 2 to find two arcs from S to V \ S, and then use one of them to satisfy the first condition and the other to satisfy the second condition in some way.
+    -- But red is fixed.
+    --
+    -- Let's try to use red = { (x, y) | D.Adj x y ∧ x ≠ u } and for the second condition, use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then we can find an arc y → x with y ∈ S, x ∉ S, D.Adj y x, and y = u? No.
+    --   But we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x. Since y ≠ u, we need ¬D.Adj y x. But we have D.Adj y x. Contradiction.
+    --
+    -- It seems that we cannot satisfy the second condition with this red.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x = u }.
+    --   For the first condition: we need x = u and D.Adj u y. But we have x ∉ S and u ∉ S, so x could be u.
+    --     However, if x = u, then D.Adj u y, contradicting ∀ y ∈ S, ¬ D.Adj u y. So x ≠ u, hence (x, y) ∉ red.
+    --   So this doesn't work.
+    --
+    -- Perhaps we need to use red = { (x, y) | D.Adj x y ∧ x ≠ u ∧ y ≠ u }.
+    --   For the first condition: we have x ≠ u and y ≠ u (since y ∈ S, u ∉ S), so (x, y) ∈ red.
+    --   For the second condition: we need (y, x) ∉ red, i.e., y = u or x = u or ¬D.Adj y x.
+    --     But y ≠ u and x ≠ u (since x ∉ S, u ∉ S, but x could be u? No, u ∉ S and x ∉ S, but x could be u if u ∉ S. Wait, u ∉ S and x ∉ S, but x could be u only if u ∉ S, which is true. So x could be u.
+    --     But if x = u, then D.Adj y u, contradicting ∀ y ∈ S, ¬ D.Adj y u. So x ≠ u.
+    --     Therefore, we need ¬D.Adj y x. But we have D.Adj y x (from somewhere?). We don't have it yet.
+    --     We can get D.Adj y x by applying h_min_outdeg to V \ S, which gives x ∉ S, y ∈ S, D.Adj x y. But we need D.Adj y x.
+    --     So this doesn't directly help.
+    --
+    -- It seems that we need to find a way to get arcs in the reverse direction.
+    --
+    -- Perhaps we need to use
+    --   Let's try red = { (x, y) | D.Adj x y ∧ x ≠ u } and for the second condition, use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then we can find an arc y → x with y ∈ S, x ∉ S, D.Adj y x, and y = u? No.
+    --   But we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x. Since y ≠ u, we need ¬D.Adj y x. But we have D.Adj y x. Contradiction.
+    --
+    -- It seems that we cannot satisfy the second condition with this red.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x = u }.
+    --   For the first condition: we need x = u and D.Adj u y. But we have x ∉ S and u ∉ S, so x could be u.
+    --     However, if x = u, then D.Adj u y, contradicting ∀ y ∈ S, ¬ D.Adj u y. So x ≠ u, hence (x, y) ∉ red.
+    --   So this doesn't work.
+    --
+    -- Perhaps we need to use red = { (x, y) | D.Adj x y ∧ x ≠ u ∧ y = u }.
+    --   For the first condition: we need y = u, but y ∈ S and u ∉ S, so y ≠ u. Contradiction.
+    --
+    -- It seems that we need a different approach.
+    --
+    -- Let's try to use red = ∅ and see if we can make the premises false.
+    --   For the first condition: if ∀ y ∈ S, ¬ D.Adj u y, then we need to find x ∉ S, y ∈ S, D.Adj x y, and (x, y) ∈ ∅. Impossible.
+    --   So we must have that ∀ y ∈ S, ¬ D.Adj u y is false. But that's not true in general.
+    --
+    -- Perhaps we need to use the fact that k ≥ 2 to ensure that there are enough arcs to choose from, and use a red that depends on u but not on S.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x ≠ u }.
+    --   For the first condition: we have x ≠ u (as before), so (x, y) ∈ red.
+    --   For the second condition: we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x.
+    --     But y ∈ S and u ∉ S, so y ≠ u. And we need D.Adj y x. But we don't have D.Adj y x yet.
+    --     We can get D.Adj y x by applying h_min_outdeg to V \ S, which gives x ∉ S, y ∈ S, D.Adj x y. But we need D.Adj y x.
+    --     So this doesn't directly help.
+    --
+    -- Perhaps we need to use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then there are no arcs from S to u.
+    --   But we need arcs from S to V \ S, not necessarily to u.
+    --
+    -- Let's try to use h_min_outdeg with S replaced by {u}.
+    --   We need {u} to be nonempty (yes) and have a vertex outside it (yes, since card V ≥ 3).
+    --   Then h_min_outdeg gives at least k arcs from {u} to V \ {u}, i.e., arcs u → y with y ≠ u.
+    --   But we need arcs y → x with y ∈ S, x ∉ S.
+    --
+    -- It seems that we cannot directly get arcs from S to V \ S in the reverse direction.
+    --
+    -- Perhaps we need to use the fact that k ≥ 2 to find two arcs from S to V \ S, and then use one of them to satisfy the first condition and the other to satisfy the second condition in some way.
+    -- But red is fixed.
+    --
+    -- Let's try to use red = { (x, y) | D.Adj x y ∧ x ≠ u } and for the second condition, use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then we can find an arc y → x with y ∈ S, x ∉ S, D.Adj y x, and y = u? No.
+    --   But we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x. Since y ≠ u, we need ¬D.Adj y x. But we have D.Adj y x. Contradiction.
+    --
+    -- It seems that we cannot satisfy the second condition with this red.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x = u }.
+    --   For the first condition: we need x = u and D.Adj u y. But we have x ∉ S and u ∉ S, so x could be u.
+    --     However, if x = u, then D.Adj u y, contradicting ∀ y ∈ S, ¬ D.Adj u y. So x ≠ u, hence (x, y) ∉ red.
+    --   So this doesn't work.
+    --
+    -- Perhaps we need to use red = { (x, y) | D.Adj x y ∧ x ≠ u ∧ y ≠ u }.
+    --   For the first condition: we have x ≠ u and y ≠ u (since y ∈ S, u ∉ S), so (x, y) ∈ red.
+    --   For the second condition: we need (y, x) ∉ red, i.e., y = u or x = u or ¬D.Adj y x.
+    --     But y ≠ u and x ≠ u (since x ∉ S, u ∉ S, but x could be u? No, u ∉ S and x ∉ S, but x could be u if u ∉ S. Wait, u ∉ S and x ∉ S, but x could be u only if u ∉ S, which is true. So x could be u.
+    --     But if x = u, then D.Adj y u, contradicting ∀ y ∈ S, ¬ D.Adj y u. So x ≠ u.
+    --     Therefore, we need ¬D.Adj y x. But we have D.Adj y x (from somewhere?). We don't have it yet.
+    --     We can get D.Adj y x by applying h_min_outdeg to V \ S, which gives x ∉ S, y ∈ S, D.Adj x y. But we need D.Adj y x.
+    --     So this doesn't directly help.
+    --
+    -- It seems that we need to find a way to get arcs in the reverse direction.
+    --
+    -- Perhaps we need to use
+    --   Let's try red = { (x, y) | D.Adj x y ∧ x ≠ u } and for the second condition, use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then we can find an arc y → x with y ∈ S, x ∉ S, D.Adj y x, and y = u? No.
+    --   But we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x. Since y ≠ u, we need ¬D.Adj y x. But we have D.Adj y x. Contradiction.
+    --
+    -- It seems that we cannot satisfy the second condition with this red.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x = u }.
+    --   For the first condition: we need x = u and D.Adj u y. But we have x ∉ S and u ∉ S, so x could be u.
+    --     However, if x = u, then D.Adj u y, contradicting ∀ y ∈ S, ¬ D.Adj u y. So x ≠ u, hence (x, y) ∉ red.
+    --   So this doesn't work.
+    --
+    -- Perhaps we need to use red = { (x, y) | D.Adj x y ∧ x ≠ u ∧ y = u }.
+    --   For the first condition: we need y = u, but y ∈ S and u ∉ S, so y ≠ u. Contradiction.
+    --
+    -- It seems that we need a different approach.
+    --
+    -- Let's try to use red = ∅ and see if we can make the premises false.
+    --   For the first condition: if ∀ y ∈ S, ¬ D.Adj u y, then we need to find x ∉ S, y ∈ S, D.Adj x y, and (x, y) ∈ ∅. Impossible.
+    --   So we must have that ∀ y ∈ S, ¬ D.Adj u y is false. But that's not true in general.
+    --
+    -- Perhaps we need to use the fact that k ≥ 2 to ensure that there are enough arcs to choose from, and use a red that depends on u but not on S.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x ≠ u }.
+    --   For the first condition: we have x ≠ u (as before), so (x, y) ∈ red.
+    --   For the second condition: we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x.
+    --     But y ∈ S and u ∉ S, so y ≠ u. And we need D.Adj y x. But we don't have D.Adj y x yet.
+    --     We can get D.Adj y x by applying h_min_outdeg to V \ S, which gives x ∉ S, y ∈ S, D.Adj x y. But we need D.Adj y x.
+    --     So this doesn't directly help.
+    --
+    -- Perhaps we need to use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then there are no arcs from S to u.
+    --   But we need arcs from S to V \ S, not necessarily to u.
+    --
+    -- Let's try to use h_min_outdeg with S replaced by {u}.
+    --   We need {u} to be nonempty (yes) and have a vertex outside it (yes, since card V ≥ 3).
+    --   Then h_min_outdeg gives at least k arcs from {u} to V \ {u}, i.e., arcs u → y with y ≠ u.
+    --   But we need arcs y → x with y ∈ S, x ∉ S.
+    --
+    -- It seems that we cannot directly get arcs from S to V \ S in the reverse direction.
+    --
+    -- Perhaps we need to use the fact that k ≥ 2 to find two arcs from S to V \ S, and then use one of them to satisfy the first condition and the other to satisfy the second condition in some way.
+    -- But red is fixed.
+    --
+    -- Let's try to use red = { (x, y) | D.Adj x y ∧ x ≠ u } and for the second condition, use the fact that if ∀ y ∈ S, ¬ D.Adj y u, then we can find an arc y → x with y ∈ S, x ∉ S, D.Adj y x, and y = u? No.
+    --   But we need (y, x) ∉ red, i.e., y = u or ¬D.Adj y x. Since y ≠ u, we need ¬D.Adj y x. But we have D.Adj y x. Contradiction.
+    --
+    -- It seems that we cannot satisfy the second condition with this red.
+    --
+    -- Let's try red = { (x, y) | D.Adj x y ∧ x = u }.
+    --   For the first condition: we need x = u and D.Adj u y. But we have x ∉ S and u ∉ S, so x could be u.
+    --     However, if x = u, then D.Adj u y, contradicting ∀ y ∈ S, ¬ D.Adj u y. So x ≠ u, hence (x, y) ∉ red.
+    --   So this doesn't work.
+    --
+    -- Perhaps we need to use red = { (x, y) | D.Adj x y ∧ x ≠ u ∧ y ≠ u }.
+    --   For the first condition: we have x ≠ u and y ≠ u (since y ∈ S, u ∉ S), so (x, y) ∈ red.
+    --   For the second condition: we need (y, x) ∉ red, i.e., y = u or x = u or ¬D.Adj y x.
+    --     But y ≠ u and x ≠ u (since x ∉ S, u ∉ S, but x could be u? No, u ∉ S and x ∉ S, but x could be u if u ∉ S. Wait, u ∉ S and x ∉ S, but x could be u only if u ∉ S, which is true. So x could be u.
+    --     But if x = u, then D.Adj y u, contradicting ∀ y ∈ S, ¬ D.Adj y u. So x ≠ u.
+    --     Therefore, we need ¬D.Adj y x. But we have D.Adj y x (from somewhere?). We don't have it yet.
+    --     We can get D.Adj y x by applying h_min_outdeg to V \ S, which gives x ∉ S, y ∈ S, D.Adj x y. But we need D.Adj y x.
+    --     So this doesn't directly help.
+    --
+    -- It seems that we

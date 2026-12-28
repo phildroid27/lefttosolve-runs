@@ -9,3 +9,8 @@
 08:01:39  key1=259,490 key2=25,000,000(not allowed) bonus=0(none) usable=0 hours_needed=0.00 hours_left=7.92 decision=START_WATCHDOG prep=prep done 55s, queue_today=True launch_rc=0 oma_refresh=updated(oma-check 911085011 -> 55d76a175)
 09:00:54  key1=259,490 key2=25,000,000(not allowed) bonus=0(none) usable=0 hours_needed=0.00 hours_left=6.92 decision=START_WATCHDOG prep=queue ok launch_rc=0 oma_refresh=updated(oma-check 55d76a175 -> 33d139f39)
 10:00:53  key1=259,490 key2=25,000,000(not allowed) bonus=0(none) usable=0 hours_needed=0.00 hours_left=5.92 decision=START_WATCHDOG prep=queue ok launch_rc=0 oma_refresh=updated(oma-check 33d139f39 -> 35bb33b66)
+11:02:27  key1=259,490 key2=25,000,000 bonus=0(none) usable=23,800,000 hours_needed=3.66 hours_left=4.92 decision=START_WATCHDOG prep=queue ok launch_rc=0 oma_refresh=failed(could not download 531 missing blob(s) for 6726f79df (GitHub 429/network?); checkout left at 35bb33b66)
+12:00:52  key1=259,490 key2=21,220,355 bonus=0(none) usable=20,020,355 hours_needed=3.08 hours_left=3.92 decision=SKIP_RUNNING oma_refresh=updated(oma-check 35bb33b66 -> 6726f79df)
+13:01:25  key1=259,490 key2=17,691,330 bonus=0(none) usable=16,491,330 hours_needed=2.54 hours_left=2.92 decision=SKIP_RUNNING oma_refresh=updated(oma-check 6726f79df -> 63cccbf61)
+14:01:01  key1=259,490 key2=14,003,855 bonus=0(none) usable=12,803,855 hours_needed=1.97 hours_left=1.92 decision=SKIP_RUNNING oma_refresh=updated(oma-check 63cccbf61 -> c6dad78e2)
+15:04:39  key1=259,490 key2=11,313,230 bonus=0(none) usable=10,113,230 hours_needed=1.56 hours_left=0.92 decision=SKIP_RUNNING oma_refresh=updated(oma-check 4ba728c75 -> 247dc3fff)
