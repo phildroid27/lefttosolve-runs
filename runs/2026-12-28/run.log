@@ -287,3 +287,20 @@
 07:49:57 oprover-32b-q4_k_m on local: 441s (queued 292s) in 8588 out 489 fin=stop
 07:54:48 STOP file present; ending 24/7 run
 07:54:48 LTS 2026-12-28: 81 problems, 0 Lean-passed, 74 drafts, 958 calls, ~18.2M counted. deepseek-v4.1-flash-1214 0/81, oprover-32b-q4_k_m 0/0
+07:54:56 push rc=0 
+07:54:56 NAS log backfilled 2026-12-27 (100 problems)
+07:54:56 NAS log appended at \\MulTeraNAS\Share\ROMS\lefttosolve\lts_log.md
+07:54:56 === end
+07:55:20 released stale lease -> 200
+07:55:23 released stale lease -> 200
+07:55:26 released stale lease -> 200
+07:55:29 released stale lease -> 200
+07:55:30 start meters: key1 remaining=259490 key2 remaining=0 (floors 300,000 / 1,200,000)
+07:55:30 daily_queue.json stale (day=2026-12-27, today=2026-12-28); will fall back to live query
+07:55:35 offline pool 0 tractable ['known'] problems (diff <= 30)
+07:55:35 === start v2 k95; lean_ready=True models=['free/deepseek-v4.1-flash-1214'] workers=4 rounds=5 max_rpm=4 daily_queue=0
+07:55:36 [free/deepseek-v4.1-flash-1214] budget floor reached before taking work ((259490, 0))
+07:55:41 [free/deepseek-v4.1-flash-1214] budget floor reached before taking work ((259490, 0))
+07:55:46 [free/deepseek-v4.1-flash-1214] budget floor reached before taking work ((259490, 0))
+07:55:51 [free/deepseek-v4.1-flash-1214] budget floor reached before taking work ((259490, 0))
+07:55:55 LTS 2026-12-28: 0 problems, 0 Lean-passed, 0 drafts, 0 calls, ~0.0M counted. 
