@@ -1,0 +1,289 @@
+00:00:13 === new local day 2026-12-28 (previous 2026-12-27); run log rotated
+00:02:47 oprover-32b-q4_k_m on local: 484s (queued 263s) in 8961 out 675 fin=stop
+00:03:46 [oprover-32b-q4_k_m] mo-257697.R1.H2 r4 rejected: does not compile OMASubmission_722.lean:7:144: error: unexpected token '<'; expected ':' or term OMASubmission_722.lean:7:142: error: Unknown identifier `𝓝` OMASubmission_722.lean:4:0: error: unsolved goals case h₁ n : ℕ
+00:03:53 [free/deepseek-v4.1-flash-1214] took oeis-a304034.R1.H2 (step, diff None)
+00:03:53 staged merged source(s): OMAReductions.R_oeis_a304034_R1, OMAStatements.S_oeis_a304034
+00:03:53 [free/deepseek-v4.1-flash-1214] oeis-a304034.R1.H2 hybrid mode at start: SOLO
+00:04:23 oprover-32b-q4_k_m on local: 627s (queued 109s) in 9286 out 1589 fin=stop
+00:05:24 [oprover-32b-q4_k_m] oeis-a377142.R1.H2.R1.H2 r4 rejected: does not compile OMASubmission_1053.lean:6:17: error: failed to synthesize instance of type class   DecidablePred fun p =>     Nat.Prime p ∧       ∃ u v,         0 < u ∧           u < v ∧             Nat.Prime (2 * p * u
+00:05:24 oprover-32b-q4_k_m on local: 529s (queued 372s) in 3343 out 507 fin=stop
+00:05:31 [free/deepseek-v4.1-flash-1214] took WrittenOnTheWallII.GraphConjecture133.conjecture133.R1.H1.R2.H2 (step, diff None)
+00:05:31 [free/deepseek-v4.1-flash-1214] WrittenOnTheWallII.GraphConjecture133.conjecture133.R1.H1.R2.H2 hybrid mode at start: SOLO
+00:06:19 [oprover-32b-q4_k_m] wp-weight-monodromy-conjecture.R1.H2 r3 rejected: does not compile OMASubmission_909.lean:9:53: error: unsolved goals K : Type inst✝¹ : NormedField K inst✝ : CompleteSpace K D : LocalData K hCharZero : CharZero K hnorm_p : ‖↑D.p‖ < 1 X : Scheme f : X ⟶ FieldSpec K ℓ i :
+00:06:19 [free/deepseek-v4.1-flash-1214] wp-weight-monodromy-conjecture.R1.H2 near-miss stalled 2 rounds on same error; staying on OProver (tag-team free/qwen-3.8-max skipped in hybrid mode)
+00:07:27 oprover-32b-q4_k_m on local: 447s (queued 263s) in 8515 out 572 fin=stop
+00:08:24 [oprover-32b-q4_k_m] opg-chords-of-longest-cycles.R1.H2.R1.H1.R1.H2 r2 rejected: does not compile OMASubmission_1521.lean:16:17: error: Function expected at   Walk.nil but this term has type   Walk ?m.92 ?m.93 ?m.93  Note: Expected a function because this term is being applied to the argument   v OMA
+00:10:30 oprover-32b-q4_k_m on local: 298s (queued 116s) in 6925 out 536 fin=stop
+00:11:29 [oprover-32b-q4_k_m] WrittenOnTheWallII.GraphConjecture133.conjecture133.R1.H1.R2.H2 r0 rejected: does not compile OMASubmission_912.lean:5:85: error: unsolved goals α : Type Fintypeα : Fintype α DecidableEqα : DecidableEq α Nontrivialα : Nontrivial α G : SimpleGraph α hGconn : G.Connected hrad3 : 3 ≤ G.radius.toNat 
+00:14:04 oprover-32b-q4_k_m on local: 611s (queued 91s) in 3146 out 2094 fin=stop
+00:14:07 [oprover-32b-q4_k_m] oeis-a304034.R1.H2 r0 rejected: lint: must contain exactly one `theorem OMA.solution : OMA.R_oeis_a304034_R1.H2 := ...` or `theorem OMA.disproof : ¬ (OMA.R_oeis_a304034_R1.H2) := ...`, and no other mention of them 
+00:17:08 oprover-32b-q4_k_m on local: 524s (queued 340s) in 8018 out 613 fin=stop
+00:18:05 [oprover-32b-q4_k_m] opg-chords-of-longest-cycles.R1.H2.R1.H1.R1.H2 r3 rejected: does not compile OMASubmission_291.lean:18:18: error: unexpected token 'from'; expected '_', '}', identifier or term OMASubmission_291.lean:18:16: error: Insufficient number of fields for `⟨...⟩` constructor: Constructor
+00:21:58 oprover-32b-q4_k_m on local: 629s (queued 340s) in 8220 out 1287 fin=stop
+00:23:01 [oprover-32b-q4_k_m] WrittenOnTheWallII.GraphConjecture133.conjecture133.R1.H1.R2.H2 r1 rejected: does not compile OMASubmission_122.lean:5:85: error: unsolved goals α : Type Fintypeα : Fintype α DecidableEqα : DecidableEq α Nontri : Nontrivial α G : SimpleGraph α hGconn : G.Connected hrad3 : 3 ≤ G.radius.toNat hpath
+00:23:01 [free/deepseek-v4.1-flash-1214] WrittenOnTheWallII.GraphConjecture133.conjecture133.R1.H1.R2.H2 near-miss stalled 2 rounds on same error; staying on OProver (tag-team free/qwen-3.8-max skipped in hybrid mode)
+00:26:14 oprover-32b-q4_k_m on local: 1195s (queued 250s) in 3406 out 4096 fin=length fences=1 head='### Lean 4 Proof Sketch (with `have` statements)\n\n```lean4\nimport OMAReductions.R_wp_weight_monodrom' tail='9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999'
+00:26:17 [oprover-32b-q4_k_m] wp-weight-monodromy-conjecture.R1.H2 r4 rejected: lint: must contain exactly one `theorem OMA.solution : OMA.R_wp_weight_monodromy_conjecture_R1.H2 := ...` or `theorem OMA.disproof : ¬ (OMA.R_wp_weight_monodromy_conjecture_R1.H2) := ...`, and no other mention of them 
+00:26:24 [free/deepseek-v4.1-flash-1214] took erdos-1163.R1.H1 (step, diff None)
+00:26:24 staged merged source(s): OMAReductions.R_erdos_1163_R1, OMAStatements.S_erdos_1163
+00:26:24 [free/deepseek-v4.1-flash-1214] erdos-1163.R1.H1 hybrid mode at start: SOLO
+00:28:54 oprover-32b-q4_k_m on local: 887s (queued 471s) in 5426 out 1643 fin=stop
+00:29:51 oprover-32b-q4_k_m on local: 706s (queued 489s) in 7471 out 618 fin=stop
+00:30:43 [oprover-32b-q4_k_m] oeis-a304034.R1.H2 r1 rejected: does not compile OMASubmission_927.lean:5:51: error: unsolved goals case h n : ℕ hn : 300 < n h₁₁ : 11 < n ⊢ Squarefree (2 + (1 + n % 2) * 3) ∧ n = 4 + (1 + n % 2) * 3 OMA guard: ok OMA_AUDIT_7c290b4df26d37f834d475026440
+00:30:51 [oprover-32b-q4_k_m] opg-chords-of-longest-cycles.R1.H2.R1.H1.R1.H2 r4 rejected: does not compile OMASubmission_1040.lean:18:17: error: Invalid `⟨...⟩` notation: The expected type `Q.Walk v v` has more than one constructor  Note: This notation can only be used when the expected type is an inductive t
+00:30:51 [free/deepseek-v4.1-flash-1214] opg-chords-of-longest-cycles.R1.H2.R1.H1.R1.H2 near-miss stalled 2 rounds on same error; staying on OProver (tag-team free/qwen-3.8-max skipped in hybrid mode)
+00:31:02 [free/deepseek-v4.1-flash-1214] took wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H1 (step, diff None)
+00:31:02 staged merged source(s): OMAReductions.R_wp_does_every_rational_number_with_an_odd_denominator_have_an_odd_greedy_expansion_R1_H1_R1_H2_R1, OMAReductions.R_wp_does_every_rational_number_with_an_odd_denominator_have_an_odd_greedy_expansion_R1_H1_R1, OMAReductions.R_wp_does_every_rational_number_with_an_odd_denominator_have_an_odd_greedy_expansion_R1, OMAStatements.S_wp_does_every_rational_number_with_an_odd_denominator_have_an_odd_greedy_expansion
+00:31:03 [free/deepseek-v4.1-flash-1214] wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H1 hybrid mode at start: SOLO
+00:33:13 oprover-32b-q4_k_m on local: 612s (queued 354s) in 10246 out 917 fin=stop
+00:34:03 [oprover-32b-q4_k_m] WrittenOnTheWallII.GraphConjecture133.conjecture133.R1.H1.R2.H2 r2 rejected: does not compile OMASubmission_1679.lean:35:31: error: unknown tactic OMASubmission_1679.lean:5:85: error: unsolved goals α : Type Fintypeα : Fintype α DecidableEqα : DecidableEq α Nontri : Nontrivial α G : SimpleGraph α
+00:35:35 oprover-32b-q4_k_m on local: 551s (queued 207s) in 3399 out 1358 fin=stop
+00:37:05 [oprover-32b-q4_k_m] erdos-1163.R1.H1 r0 rejected: does not compile OMASubmission_1709.lean:13:18: error: Unknown constant `Set.eq_empty_of_forall_not_mem` OMASubmission_1709.lean:14:18: error: No goals to be solved OMASubmission_1709.lean:74:2: error: Type mismatch: Aft
+00:42:08 oprover-32b-q4_k_m on local: 666s (queued 272s) in 5765 out 1507 fin=stop
+00:44:37 oprover-32b-q4_k_m on local: 834s (queued 150s) in 7487 out 2392 fin=stop
+00:45:19 oprover-32b-q4_k_m on local: 675s (queued 485s) in 10786 out 362 fin=stop
+00:45:22 [oprover-32b-q4_k_m] wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H1 r0 rejected: does not compile OMASubmission_802.lean:5:682: error: unsolved goals case h den : ℕ hden1 : 6 < den hden2 : den % 4 = 3 hden3 : den % 9 = 7 hden4 : den % 5 = 1 ∨ den % 5 = 3 ∨ den % 5 = 4 hden5 : den % 7 = 1 ∨ den % 7 = 
+00:45:37 [oprover-32b-q4_k_m] oeis-a304034.R1.H2 r2 rejected: does not compile OMASubmission_915.lean:5:51: error: unsolved goals case h n : ℕ hn : 300 < n hn' : 11 < n h₁ : 12 ≤ n ⊢ Squarefree (2 + (1 + n % 2) * 3) ∧ n = 4 + (1 + n % 2) * 3 OMASubmission_915.lean:32:18: warning: T
+00:45:37 [free/deepseek-v4.1-flash-1214] oeis-a304034.R1.H2 near-miss stalled 2 rounds on same error; staying on OProver (tag-team free/qwen-3.8-max skipped in hybrid mode)
+00:46:20 [oprover-32b-q4_k_m] WrittenOnTheWallII.GraphConjecture133.conjecture133.R1.H1.R2.H2 r3 rejected: does not compile OMASubmission_1200.lean:5:85: error: unsolved goals α : Type Fintypeα : Fintype α DecidableEqα : DecidableEq α Nontri : Nontrivial α G : SimpleGraph α hGconn : G.Connected hrad3 : 3 ≤ G.radius.toNat hpat
+00:50:03 oprover-32b-q4_k_m on local: 280s (queued 0s) in 8061 out 1271 fin=stop
+00:51:02 [oprover-32b-q4_k_m] wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H1 r1 rejected: does not compile OMASubmission_1213.lean:5:682: error: unsolved goals case h den : ℕ h₁ : 6 < den h₂ : den % 4 = 3 h₃ : den % 9 = 7 h₄ : den % 5 = 1 ∨ den % 5 = 3 ∨ den % 5 = 4 h₅ : den % 7 = 1 ∨ den % 7 = 3 ∨ den % 7 = 
+00:51:02 [free/deepseek-v4.1-flash-1214] wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H1 near-miss stalled 2 rounds on same error; staying on OProver (tag-team free/qwen-3.8-max skipped in hybrid mode)
+00:54:01 oprover-32b-q4_k_m on local: 1016s (queued 452s) in 6121 out 2105 fin=stop
+00:55:04 [oprover-32b-q4_k_m] erdos-1163.R1.H1 r1 rejected: does not compile OMASubmission_1292.lean:14:18: error: Unknown constant `Set.eq_empty_of_forall_not_mem` OMASubmission_1292.lean:15:18: error: No goals to be solved OMASubmission_1292.lean:111:18: warning: This simp argu
+00:56:10 oprover-32b-q4_k_m on local: 590s (queued 461s) in 9803 out 405 fin=stop
+00:57:14 [oprover-32b-q4_k_m] WrittenOnTheWallII.GraphConjecture133.conjecture133.R1.H1.R2.H2 r4 rejected: does not compile  b c ∧ G.Adj c d ∧ G.Adj d a hrad3 : 3 ≤ G.radius.toNat hpath1 : G.radius.toNat + 3 ≤ G.path hpath2 : 2 * G.radius.toNat - 1 ≤ G.path hreal : ↑(G.radius.toNat - 1) < G.l h_exists_v : ∃ v, G.path < G.radi
+00:57:24 [free/deepseek-v4.1-flash-1214] took BurningNumberConjecture.burning_number_conjecture.R1.H2.R1.H2.R1.H2.R1.H1 (step, diff None)
+00:57:24 staged merged source(s): OMAReductions.R_BurningNumberConjecture_burning_number_conjecture_R1_H2_R1_H2_R1_H2_R1, OMAReductions.R_BurningNumberConjecture_burning_number_conjecture_R1_H2_R1_H2_R1, OMAReductions.R_BurningNumberConjecture_burning_number_conjecture_R1_H2_R1, OMAReductions.R_BurningNumberConjecture_burning_number_conjecture_R1
+00:57:24 [free/deepseek-v4.1-flash-1214] BurningNumberConjecture.burning_number_conjecture.R1.H2.R1.H2.R1.H2.R1.H1 hybrid mode at start: SOLO
+01:05:09 oprover-32b-q4_k_m on local: 847s (queued 309s) in 10869 out 2069 fin=stop
+01:06:19 [oprover-32b-q4_k_m] wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H1 r2 rejected: does not compile OMASubmission_119.lean:5:682: error: unsolved goals case h den : ℕ hden1 : 6 < den hden2 : den % 4 = 3 hden3 : den % 9 = 7 hden4 : den % 5 = 1 ∨ den % 5 = 3 ∨ den % 5 = 4 hden5 : den % 7 = 1 ∨ den % 7 = 
+01:09:12 oprover-32b-q4_k_m on local: 1415s (queued 266s) in 8601 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_oeis_a304034_R1\n\nopen OMA.R_oeis_a304034_R1\n\ntheorem OMA.solution : O' tail='s for all n > 300\n  -- This is not true in general, but we use it as a placeholder\n  -- A real proof would need to find p, k, m based on n\n  -- We need to prove'
+01:10:08 [oprover-32b-q4_k_m] oeis-a304034.R1.H2 r3 rejected: does not compile OMASubmission_1526.lean:5:51: error: unsolved goals n : ℕ hn : 300 < n hn' : 11 < n h₁ : n ≥ 12 ⊢ ∃ p k m, Nat.Prime p ∧ 0 < k ∧ 0 < m ∧ Squarefree (2 ^ k + (1 + n % 2) * 3 ^ m) ∧ n = p + 2 ^ k + (1 + n 
+01:12:54 oprover-32b-q4_k_m on local: 930s (queued 708s) in 5521 out 713 fin=stop
+01:15:58 [oprover-32b-q4_k_m] BurningNumberConjecture.burning_number_conjecture.R1.H2.R1.H2.R1.H2.R1.H1 r0 rejected: does not compile OMASubmission_1768.lean:86:2: error: omega could not prove the goal: a possible counterexample may satisfy the constraints   f ≥ 0   e ≥ 0   d ≥ 3   c ≥ 3   b ≥ 0   3 ≤ a ≤ 300   a - f ≤ -1   2*a - e ≤ -
+01:16:42 oprover-32b-q4_k_m on local: 1296s (queued 604s) in 9337 out 2113 fin=stop
+01:17:40 [oprover-32b-q4_k_m] erdos-1163.R1.H1 r2 rejected: does not compile OMASubmission_1161.lean:14:18: error: Unknown constant `Set.eq_empty_of_forall_not_mem` OMASubmission_1161.lean:15:18: error: No goals to be solved OMASubmission_1161.lean:111:18: warning: This simp argu
+01:22:25 oprover-32b-q4_k_m on local: 965s (queued 395s) in 11727 out 1416 fin=stop
+01:23:28 [oprover-32b-q4_k_m] wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H1 r3 rejected: does not compile OMASubmission_1834.lean:5:682: error: unsolved goals case h den : ℕ hden1 : 6 < den hden2 : den % 4 = 3 hden3 : den % 9 = 7 hden4 : den % 5 = 1 ∨ den % 5 = 3 ∨ den % 5 = 4 hden5 : den % 7 = 1 ∨ den % 7 =
+01:25:26 oprover-32b-q4_k_m on local: 568s (queued 387s) in 6664 out 707 fin=stop
+01:26:28 [oprover-32b-q4_k_m] BurningNumberConjecture.burning_number_conjecture.R1.H2.R1.H2.R1.H2.R1.H1 r1 rejected: does not compile OMASubmission_80.lean:70:2: error: omega could not prove the goal: a possible counterexample may satisfy the constraints   f ≥ 0   e ≥ 0   d ≥ 3   c ≥ 3   b ≥ 0   3 ≤ a ≤ 300   a - f ≤ -1   2*a - e ≤ -1 
+01:35:29 oprover-32b-q4_k_m on local: 1069s (queued 466s) in 9848 out 2113 fin=stop
+01:36:21 [oprover-32b-q4_k_m] erdos-1163.R1.H1 r3 rejected: does not compile OMASubmission_1344.lean:14:18: error: Unknown constant `Set.eq_empty_of_forall_not_mem` OMASubmission_1344.lean:15:18: error: No goals to be solved OMASubmission_1344.lean:111:18: warning: This simp argu
+01:38:51 oprover-32b-q4_k_m on local: 1723s (queued 394s) in 10647 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_oeis_a304034_R1\n\nopen OMA.R_oeis_a304034_R1\n\ntheorem OMA.solution : O' tail='1 works for all n > 300\n  -- This is not true in general, but we use it as a placeholder\n  -- A real proof would need to find p, k, m based on n\n  -- We need to'
+01:39:40 [oprover-32b-q4_k_m] oeis-a304034.R1.H2 r4 rejected: does not compile OMASubmission_654.lean:5:51: error: unsolved goals n : ℕ hn : 300 < n hn' : 11 < n h₁ : n ≥ 12 ⊢ ∃ p k m, Nat.Prime p ∧ 0 < k ∧ 0 < m ∧ Squarefree (2 ^ k + (1 + n % 2) * 3 ^ m) ∧ n = p + 2 ^ k + (1 + n %
+01:39:51 [free/deepseek-v4.1-flash-1214] took Erdos251.erdos_251.R2.H1.R1.H2 (step, diff None)
+01:39:51 staged merged source(s): OMAReductions.R_Erdos251_erdos_251_R2_H1_R1, OMAReductions.R_Erdos251_erdos_251_R2
+01:39:52 [free/deepseek-v4.1-flash-1214] Erdos251.erdos_251.R2.H1.R1.H2 hybrid mode at start: SOLO
+01:41:55 oprover-32b-q4_k_m on local: 927s (queued 743s) in 7794 out 707 fin=stop
+01:43:00 [oprover-32b-q4_k_m] BurningNumberConjecture.burning_number_conjecture.R1.H2.R1.H2.R1.H2.R1.H1 r2 rejected: does not compile OMASubmission_484.lean:70:2: error: omega could not prove the goal: a possible counterexample may satisfy the constraints   f ≥ 0   e ≥ 0   d ≥ 3   c ≥ 3   b ≥ 0   3 ≤ a ≤ 300   a - f ≤ -1   2*a - e ≤ -1
+01:47:14 oprover-32b-q4_k_m on local: 1426s (queued 721s) in 11918 out 2110 fin=stop
+01:48:13 [oprover-32b-q4_k_m] wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H1 r4 rejected: does not compile OMASubmission_1904.lean:5:682: error: unsolved goals case h den : ℕ hden1 : 6 < den hden2 : den % 4 = 3 hden3 : den % 9 = 7 hden4 : den % 5 = 1 ∨ den % 5 = 3 ∨ den % 5 = 4 hden5 : den % 7 = 1 ∨ den % 7 =
+01:48:21 [free/deepseek-v4.1-flash-1214] took oeis-a087791.R1.H1 (step, diff None)
+01:48:22 staged merged source(s): OMAReductions.R_oeis_a087791_R1, OMAStatements.S_oeis_a087791
+01:48:22 [free/deepseek-v4.1-flash-1214] oeis-a087791.R1.H1 hybrid mode at start: SOLO
+01:52:04 oprover-32b-q4_k_m on local: 943s (queued 335s) in 9863 out 2113 fin=stop
+01:52:57 [oprover-32b-q4_k_m] erdos-1163.R1.H1 r4 rejected: does not compile OMASubmission_1787.lean:14:18: error: Unknown constant `Set.eq_empty_of_forall_not_mem` OMASubmission_1787.lean:15:18: error: No goals to be solved OMASubmission_1787.lean:111:18: warning: This simp argu
+01:53:06 desk next step -> 503 error code: 1102
+
+01:53:06 [free/deepseek-v4.1-flash-1214] took Green97.green_97.variants.simkin (known, diff 31)
+01:53:06 [free/deepseek-v4.1-flash-1214] Green97.green_97.variants.simkin hybrid mode at start: SOLO
+01:55:03 oprover-32b-q4_k_m on local: 723s (queued 544s) in 7783 out 692 fin=stop
+01:55:57 [oprover-32b-q4_k_m] BurningNumberConjecture.burning_number_conjecture.R1.H2.R1.H2.R1.H2.R1.H1 r3 rejected: does not compile OMASubmission_1178.lean:70:2: error: omega could not prove the goal: a possible counterexample may satisfy the constraints   f ≥ 0   e ≥ 0   d ≥ 3   c ≥ 3   b ≥ 0   3 ≤ a ≤ 300   a - f ≤ -1   2*a - e ≤ -
+01:55:57 [free/deepseek-v4.1-flash-1214] BurningNumberConjecture.burning_number_conjecture.R1.H2.R1.H2.R1.H2.R1.H1 early bailout after 3 dead-end rounds
+01:56:05 [free/deepseek-v4.1-flash-1214] took Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1 (step, diff None)
+01:56:05 staged merged source(s): OMAReductions.R_Erdos19_erdos_19_R1_H1_R1_H3_R1_H2_R1, OMAReductions.R_Erdos19_erdos_19_R1_H1_R1_H3_R1, OMAReductions.R_Erdos19_erdos_19_R1_H1_R1, OMAReductions.R_Erdos19_erdos_19_R1
+01:56:06 [free/deepseek-v4.1-flash-1214] Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1 hybrid mode at start: SOLO
+02:04:09 oprover-32b-q4_k_m on local: 1457s (queued 442s) in 3319 out 4096 fin=length fences=1 head='```lean4\nimport OMAReductions.R_Erdos251_erdos_251_R2_H1_R1\n\ntheorem OMA.solution : OMA.R_Erdos251_e' tail='e are only required to show that the cardinality is positive.\n    -- But Lean requires us to actually find an element in the filtered set.\n    -- We can use the'
+02:06:29 [oprover-32b-q4_k_m] Erdos251.erdos_251.R2.H1.R1.H2 r0 rejected: does not compile OMASubmission_495.lean:6:123: error: unsolved goals n : ℕ hn : n ≥ 0 m : ℕ f : ℕ → ℕ h : m ≤ 8 * n ∧ StrictMono f ∧ f m ≤ 17 * (16 * n + 2) ^ 2 ∧ ∀ k ≤ m, Nat.Prime (f k) ∧ 8 * n + 1 < f k ⊢ 0 < {x ∈ Fin
+02:16:16 oprover-32b-q4_k_m on local: 1674s (queued 401s) in 5105 out 4096 fin=length fences=1 head='```lean4\nimport OMAReductions.R_oeis_a087791_R1\n\ntheorem OMA.solution : OMA.R_oeis_a087791_R1.H1 := ' tail='=> (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ'
+02:17:53 [oprover-32b-q4_k_m] oeis-a087791.R1.H1 r0 rejected: does not compile OMASubmission_1701.lean:4:9316: error: unexpected token '#oma_guard'; expected '↦', '=>' OMA guard: ok OMA_AUDIT_0a4d601c4f352917306aefffb6447a4c 'OMA.solution' depends on axioms: [propext, sorryAx, Clas
+02:19:24 oprover-32b-q4_k_m on local: 1398s (queued 1210s) in 6466 out 427 fin=stop
+02:23:18 [oprover-32b-q4_k_m] Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1 r0 rejected: does not compile OMASubmission_774.lean:4:151: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce  n : ℕ L : Finset (Finset (Fin n)) hn : 13 ≤ n hL_card2 : ∀ a ∈ L, 
+02:27:42 oprover-32b-q4_k_m on local: 2074s (queued 662s) in 16814 out 4096 fin=length fences=1 head='```lean4\nimport FormalConjectures.GreensOpenProblems.«97»\n\nset_option maxHeartbeats 4000000\ntheorem ' tail='0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'
+02:33:18 [oprover-32b-q4_k_m] Green97.green_97.variants.simkin r0 rejected: does not compile OMASubmission_175.lean:4:49: error: Unknown identifier `Tendsto` OMASubmission_175.lean:4:138: error: unsolved goals ⊢ ∃ α, 1.94 < α ∧ α < 1.9449 ∧ sorry OMASubmission_175.lean:3:69: error: unsolved goal
+02:37:43 oprover-32b-q4_k_m on local: 1874s (queued 775s) in 6385 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_Erdos251_erdos_251_R2_H1_R1\n\ntheorem OMA.solution : OMA.R_Erdos251_er' tail=' only required to show that the cardinality is positive.\n    -- But Lean requires us to actually find an element in the filtered set.\n    -- We can use the fact'
+02:40:26 oprover-32b-q4_k_m on local: 1028s (queued 865s) in 8273 out 568 fin=stop
+02:42:57 oprover-32b-q4_k_m on local: 578s (queued 427s) in 21916 out 127 fin=stop
+02:42:57 [oprover-32b-q4_k_m] Green97.green_97.variants.simkin r1 rejected: pre-check: forbidden token 'sorry' at line 4 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof—do NOT leave sorry or admit anywhere. Keep all earlier compiling helper lemmas intact.
+02:43:55 [oprover-32b-q4_k_m] Erdos251.erdos_251.R2.H1.R1.H2 r1 rejected: does not compile OMASubmission_1159.lean:6:123: error: unsolved goals n : ℕ hn : n ≥ 0 m : ℕ f : ℕ → ℕ h : m ≤ 8 * n ∧ StrictMono f ∧ f m ≤ 17 * (16 * n + 2) ^ 2 ∧ ∀ k ≤ m, Nat.Prime (f k) ∧ 8 * n + 1 < f k ⊢ 0 < {x ∈ Fi
+02:43:55 [free/deepseek-v4.1-flash-1214] Erdos251.erdos_251.R2.H1.R1.H2 near-miss stalled 2 rounds on same error; staying on OProver (tag-team free/qwen-3.8-max skipped in hybrid mode)
+02:48:09 [oprover-32b-q4_k_m] Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1 r1 rejected: does not compile OMASubmission_1272.lean:3:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached  Note: Use `set_option maxHeartbeats <num>` to set the limit.  Hint: Addition
+02:48:11 oprover-32b-q4_k_m on local: 1818s (queued 588s) in 9906 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_oeis_a087791_R1\n\ntheorem OMA.solution : OMA.R_oeis_a087791_R1.H1 := b' tail='ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n :'
+02:53:13 [oprover-32b-q4_k_m] oeis-a087791.R1.H1 r1 rejected: does not compile OMASubmission_1251.lean:4:9305: error: unexpected token '#oma_guard'; expected term OMA guard: ok OMA_AUDIT_aaae00e5fd9dddd409199183f5da7d67 'OMA.solution' depends on axioms: [propext, sorryAx, Classical
+03:02:18 oprover-32b-q4_k_m on local: 1161s (queued 0s) in 22230 out 4096 fin=length fences=1 head='```lean\nimport FormalConjectures.GreensOpenProblems.«97»\n\ntheorem OMA.solution : type_of% @Green97.g' tail='ce these `sorry`s with detailed arguments or lemmas.\n    -- The final Lean proof would need to ensure that all `sorry`s are removed.\n    -- For now, this sketch'
+03:04:27 oprover-32b-q4_k_m on local: 978s (queued 849s) in 9327 out 448 fin=stop
+03:07:19 oprover-32b-q4_k_m on local: 846s (queued 674s) in 14705 out 310 fin=stop
+03:08:08 oprover-32b-q4_k_m on local: 1453s (queued 256s) in 9454 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_Erdos251_erdos_251_R2_H1_R1\n\nset_option maxHeartbeats 4000000\ntheorem' tail='he filter condition is not required to be checked because we are only required to show that the cardinality is positive.\n    -- But Lean requires us to actually'
+03:08:54 [oprover-32b-q4_k_m] Green97.green_97.variants.simkin r2 rejected: does not compile OMASubmission_1077.lean:4:138: error: Unknown identifier `𝓝` OMASubmission_1077.lean:4:160: error: unsolved goals ⊢ ∃ α, 1.94 < α ∧ α < 1.9449 ∧ Filter.Tendsto (fun n => ↑(Green97.numQueens n) ^ (1 / ↑n)
+03:11:40 [oprover-32b-q4_k_m] oeis-a087791.R1.H1 r2 rejected: does not compile OMASubmission_1448.lean:4:2: error: simp_all made no progress OMA guard: ok OMA_AUDIT_3800ee5f82ced0c6c6af91d620078d73 'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+03:12:08 [oprover-32b-q4_k_m] Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1 r2 rejected: does not compile OMASubmission_1187.lean:3:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached  Note: Use `set_option maxHeartbeats <num>` to set the limit.  Hint: Addition
+03:12:40 [oprover-32b-q4_k_m] Erdos251.erdos_251.R2.H1.R1.H2 r2 rejected: does not compile OMASubmission_1733.lean:6:123: error: unsolved goals n : ℕ hn : n ≥ 0 m : ℕ f : ℕ → ℕ h : m ≤ 8 * n ∧ StrictMono f ∧ f m ≤ 17 * (16 * n + 2) ^ 2 ∧ ∀ k ≤ m, Nat.Prime (f k) ∧ 8 * n + 1 < f k ⊢ 0 < {x ∈ Fi
+03:27:58 oprover-32b-q4_k_m on local: 1144s (queued 0s) in 20037 out 4096 fin=length fences=1 head='```lean\nimport FormalConjectures.GreensOpenProblems.«97»\n\ntheorem OMA.solution : type_of% @Green97.g' tail='w, this sketch provides an outline of the proof based on the problem statement and the bounds provided.\n    -- A full proof would require detailed combinatorial'
+03:30:16 oprover-32b-q4_k_m on local: 1088s (queued 951s) in 8470 out 448 fin=stop
+03:33:27 oprover-32b-q4_k_m on local: 1307s (queued 0s) in 10501 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_oeis_a087791_R1\n\ntheorem OMA.solution : OMA.R_oeis_a087791_R1.H1 := b' tail='ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n :'
+03:34:24 [oprover-32b-q4_k_m] Green97.green_97.variants.simkin r3 rejected: does not compile OMASubmission_278.lean:4:140: error: Unknown identifier `𝓝` OMASubmission_278.lean:4:162: error: unsolved goals ⊢ ∃ α, 1.94 < α ∧ α < 1.9449 ∧ Filter.Tendsto (fun n => ↑(Green97.numQueens n) ^ (1 / ↑n) /
+03:34:24 [free/deepseek-v4.1-flash-1214] Green97.green_97.variants.simkin near-miss stalled 2 rounds on same error; staying on OProver (tag-team free/qwen-3.8-max skipped in hybrid mode)
+03:36:24 [oprover-32b-q4_k_m] oeis-a087791.R1.H1 r3 rejected: does not compile OMASubmission_615.lean:4:9305: error: unexpected token '#oma_guard'; expected term OMA guard: ok OMA_AUDIT_4ea20d67c648c50c98a741bb6e275ef6 'OMA.solution' depends on axioms: [propext, sorryAx, Classical.
+03:36:44 [oprover-32b-q4_k_m] Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1 r3 rejected: does not compile OMASubmission_388.lean:3:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached  Note: Use `set_option maxHeartbeats <num>` to set the limit.  Hint: Additiona
+03:51:19 oprover-32b-q4_k_m on local: 2318s (queued 1055s) in 9452 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_Erdos251_erdos_251_R2_H1_R1\n\nset_option maxHeartbeats 4000000\ntheorem' tail='he filter condition is not required to be checked because we are only required to show that the cardinality is positive.\n    -- But Lean requires us to actually'
+03:52:22 [oprover-32b-q4_k_m] Erdos251.erdos_251.R2.H1.R1.H2 r3 rejected: does not compile OMASubmission_1247.lean:6:123: error: unsolved goals n : ℕ hn : n ≥ 0 m : ℕ f : ℕ → ℕ h : m ≤ 8 * n ∧ StrictMono f ∧ f m ≤ 17 * (16 * n + 2) ^ 2 ∧ ∀ k ≤ m, Nat.Prime (f k) ∧ 8 * n + 1 < f k ⊢ 0 < {x ∈ Fi
+03:56:05 oprover-32b-q4_k_m on local: 1301s (queued 0s) in 22620 out 4096 fin=length fences=1 head='```lean4\nimport FormalConjectures.GreensOpenProblems.«97»\n\nset_option maxHeartbeats 4000000\ntheorem ' tail='α and the required bounds.\n    -- We will now provide a sketch of the proof using `have` statements to outline the key steps.\n    -- The actual Lean proof would'
+03:56:57 [oprover-32b-q4_k_m] Green97.green_97.variants.simkin r4 rejected: does not compile OMASubmission_493.lean:4:165: error: unsolved goals ⊢ ∃ α,     1.94 < α ∧       α < 1.9449 ∧ Filter.Tendsto (fun n => ↑(Green97.numQueens n) ^ (1 / ↑n) / ↑n) Filter.atTop (nhds (Real.exp (-α))) OMASubmis
+03:57:04 desk next step -> 503 error code: 1102
+
+03:57:04 [free/deepseek-v4.1-flash-1214] took KaplanskyUInvariant.u_invariant_values.variants.karpenko (known, diff 31)
+03:57:05 [free/deepseek-v4.1-flash-1214] KaplanskyUInvariant.u_invariant_values.variants.karpenko hybrid mode at start: SOLO
+03:58:14 oprover-32b-q4_k_m on local: 1290s (queued 1161s) in 8368 out 448 fin=stop
+03:59:31 [oprover-32b-q4_k_m] Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1 r4 rejected: does not compile OMASubmission_1812.lean:3:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached  Note: Use `set_option maxHeartbeats <num>` to set the limit.  Hint: Addition
+03:59:31 [free/deepseek-v4.1-flash-1214] Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1 early bailout after 3 dead-end rounds
+03:59:37 desk next step -> 503 {"error":"main_index_unavailable","hint":"The desk could not check which problems are already solved on main, so it hands out nothing rather than risk a solved 
+04:01:43 desk next step -> 503 {"error":"main_index_unavailable","hint":"The desk could not check which problems are already solved on main, so it hands out nothing rather than risk a solved 
+04:05:55 [free/deepseek-v4.1-flash-1214] took arxiv-2209.09843.R2.H1 (step, diff None)
+04:05:55 staged merged source(s): OMAReductions.R_arxiv_2209_09843_R2, OMAStatements.S_arxiv_2209_09843
+04:05:56 [free/deepseek-v4.1-flash-1214] arxiv-2209.09843.R2.H1 hybrid mode at start: SOLO
+04:12:02 oprover-32b-q4_k_m on local: 2138s (queued 895s) in 10504 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_oeis_a087791_R1\n\ntheorem OMA.solution : OMA.R_oeis_a087791_R1.H1 := b' tail='ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n : ℕ => (Nat.nth (fun n :'
+04:16:53 [oprover-32b-q4_k_m] oeis-a087791.R1.H1 r4 rejected: does not compile OMASubmission_740.lean:4:9305: error: unexpected token '#oma_guard'; expected term OMA guard: ok OMA_AUDIT_a6d2d3d6c9231d6cf7857a52b0dc7880 'OMA.solution' depends on axioms: [propext, sorryAx, Classical.
+04:17:09 desk next step -> 503 error code: 1102
+
+04:18:19 desk next step -> 503 error code: 1102
+
+04:20:13 oprover-32b-q4_k_m on local: 1671s (queued 352s) in 9445 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_Erdos251_erdos_251_R2_H1_R1\n\ntheorem OMA.solution : OMA.R_Erdos251_er' tail=' only required to show that the cardinality is positive.\n    -- But Lean requires us to actually find an element in the filtered set.\n    -- We can use the fact'
+04:20:30 desk next step -> 503 error code: 1102
+
+04:21:11 [oprover-32b-q4_k_m] Erdos251.erdos_251.R2.H1.R1.H2 r4 rejected: does not compile OMASubmission_822.lean:6:123: error: unsolved goals n : ℕ hn : n ≥ 0 m : ℕ f : ℕ → ℕ h : m ≤ 8 * n ∧ StrictMono f ∧ f m ≤ 17 * (16 * n + 2) ^ 2 ∧ ∀ k ≤ m, Nat.Prime (f k) ∧ 8 * n + 1 < f k ⊢ 0 < {x ∈ Fin
+04:24:42 [free/deepseek-v4.1-flash-1214] took wpc-factoring-in-p.R1.H1 (step, diff None)
+04:24:42 staged merged source(s): OMAReductions.R_wpc_factoring_in_p_R1, OMAStatements.S_wpc_factoring_in_p
+04:24:43 [free/deepseek-v4.1-flash-1214] wpc-factoring-in-p.R1.H1 hybrid mode at start: SOLO
+04:24:53 [free/deepseek-v4.1-flash-1214] took oeis-a399907.R1.H1 (step, diff None)
+04:24:53 staged merged source(s): OMAReductions.R_oeis_a399907_R1, OMAStatements.S_oeis_a399907
+04:24:53 [free/deepseek-v4.1-flash-1214] oeis-a399907.R1.H1 hybrid mode at start: SOLO
+04:26:37 oprover-32b-q4_k_m on local: 1241s (queued 857s) in 6062 out 1360 fin=stop
+04:26:41 [oprover-32b-q4_k_m] arxiv-2209.09843.R2.H1 r0 rejected: lint: must contain exactly one `theorem OMA.solution : OMA.R_arxiv_2209_09843_R2.H1 := ...` or `theorem OMA.disproof : ¬ (OMA.R_arxiv_2209_09843_R2.H1) := ...`, and no other mention of them 
+04:29:46 oprover-32b-q4_k_m on local: 1961s (queued 897s) in 13014 out 3146 fin=stop
+04:29:46 [oprover-32b-q4_k_m] KaplanskyUInvariant.u_invariant_values.variants.karpenko r0 rejected: pre-check: forbidden token 'native_decide' found. Remove all forbidden tokens (sorry, admit, axiom, native_decide, #commands, double quotes, attribute, opaque) and return the complete Lean file.
+04:33:05 oprover-32b-q4_k_m on local: 491s (queued 293s) in 4736 out 715 fin=stop
+04:36:30 oprover-32b-q4_k_m on local: 589s (queued 383s) in 6925 out 872 fin=stop
+04:38:12 oprover-32b-q4_k_m on local: 506s (queued 404s) in 16339 out 144 fin=stop
+04:38:12 [oprover-32b-q4_k_m] KaplanskyUInvariant.u_invariant_values.variants.karpenko r1 rejected: pre-check: forbidden token 'sorry' at line 4 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof—do NOT leave sorry or admit anywhere. Keep all earlier compiling helper lemmas intact.
+04:39:21 [oprover-32b-q4_k_m] oeis-a399907.R1.H1 r0 rejected: does not compile OMASubmission_1038.lean:4:56: error: Unknown identifier `row` OMASubmission_1038.lean:14:18: error: Unknown identifier `row` OMASubmission_1038.lean:20:20: error: Unknown identifier `row` OMASubmission_1
+04:40:55 oprover-32b-q4_k_m on local: 163s (queued 0s) in 16682 out 650 fin=stop
+04:40:55 [oprover-32b-q4_k_m] KaplanskyUInvariant.u_invariant_values.variants.karpenko r2 rejected: pre-check: forbidden token 'sorry' at line 13 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof—do NOT leave sorry or admit anywhere. Keep all earlier compiling helper lemmas intact.
+04:40:55 [free/deepseek-v4.1-flash-1214] KaplanskyUInvariant.u_invariant_values.variants.karpenko early bailout after 3 dead-end rounds
+04:41:00 [oprover-32b-q4_k_m] arxiv-2209.09843.R2.H1 r1 rejected: does not compile OMASubmission_1151.lean:48:13: error: unknown tactic OMASubmission_1151.lean:5:54: error: Unknown identifier `antidiagonal` OMASubmission_1151.lean:5:124: error: Invalid projection: Type of   pair is not
+04:41:02 [free/deepseek-v4.1-flash-1214] took OeisA238281.conjecture_3.R2.H1 (step, diff None)
+04:41:02 staged merged source(s): OMAReductions.R_OeisA238281_conjecture_3_R2
+04:41:03 [free/deepseek-v4.1-flash-1214] OeisA238281.conjecture_3.R2.H1 hybrid mode at start: SOLO
+04:43:29 oprover-32b-q4_k_m on local: 247s (queued 94s) in 6309 out 600 fin=stop
+04:44:37 oprover-32b-q4_k_m on local: 217s (queued 149s) in 8815 out 168 fin=stop
+04:44:37 [oprover-32b-q4_k_m] arxiv-2209.09843.R2.H1 r2 rejected: pre-check: forbidden token 'sorry' at line 6 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof—do NOT leave sorry or admit anywhere. Keep all earlier compiling helper lemmas intact.
+04:46:06 [oprover-32b-q4_k_m] oeis-a399907.R1.H1 r1 rejected: does not compile OMASubmission_1850.lean:4:77: error: unexpected token ':='; expected ')', ',' or ':' OMASubmission_1850.lean:4:59: error: invalid `do` notation, expected type is not a monad application   ℕ You can use t
+04:46:06 [free/deepseek-v4.1-flash-1214] oeis-a399907.R1.H1 near-miss stalled 2 rounds on same error; staying on OProver (tag-team free/qwen-3.8-max skipped in hybrid mode)
+04:46:10 oprover-32b-q4_k_m on local: 307s (queued 214s) in 3359 out 284 fin=stop
+04:46:10 [oprover-32b-q4_k_m] OeisA238281.conjecture_3.R2.H1 r0 rejected: pre-check: forbidden token 'sorry' at line 7 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof—do NOT leave sorry or admit anywhere. Keep all earlier compiling helper lemmas intact.
+04:46:59 oprover-32b-q4_k_m on local: 1337s (queued 114s) in 5277 out 4096 fin=length fences=1 head='```lean4\nimport OMAReductions.R_wpc_factoring_in_p_R1\n\ntheorem OMA.solution : OMA.R_wpc_factoring_in' tail=') * 2 ^ (q₁.eval (enc N).length).\n      -- But this seems too strong.\n      -- Actually, perhaps we can set q₁ = 0, as in:\n      -- q₁ = 0, then q₁.eval (enc N)'
+04:49:09 [oprover-32b-q4_k_m] wpc-factoring-in-p.R1.H1 r0 rejected: does not compile OMASubmission_1106.lean:14:321: error: Unknown identifier `valBE` OMASubmission_1106.lean:14:226: error: Unknown identifier `enc` OMASubmission_1106.lean:14:287: error: Unknown identifier `enc` OMASubmis
+04:49:39 oprover-32b-q4_k_m on local: 214s (queued 54s) in 7418 out 654 fin=stop
+04:50:35 [oprover-32b-q4_k_m] oeis-a399907.R1.H1 r2 rejected: does not compile OMASubmission_649.lean:4:57: error: invalid `do` notation, expected type is not a monad application   ℕ You can use the `do` notation in pure code by writing `Id.run do` instead of `do`, where `Id` is th
+04:52:02 oprover-32b-q4_k_m on local: 445s (queued 92s) in 8228 out 1364 fin=stop
+04:53:05 [oprover-32b-q4_k_m] arxiv-2209.09843.R2.H1 r3 rejected: does not compile OMASubmission_1487.lean:5:56: error: Unknown identifier `antidiagonal` OMASubmission_1487.lean:5:144: error: Unknown identifier `p` OMASubmission_1487.lean:5:181: error: Unknown identifier `p` OMASubmiss
+04:55:12 oprover-32b-q4_k_m on local: 542s (queued 210s) in 3750 out 1230 fin=stop
+04:57:09 [oprover-32b-q4_k_m] OeisA238281.conjecture_3.R2.H1 r1 rejected: does not compile OMASubmission_1715.lean:7:418: error: unsolved goals case h n : ℕ hn : 4 < n ⊢ n / 2 ≤ n / 2 ∧     n / 2 < Nat.nth Nat.Prime (n - 1) ∧       3 * (n.sqrt + 1) ∣           (((n / 2 + 1) * n).primeCounting 
+04:58:04 oprover-32b-q4_k_m on local: 449s (queued 277s) in 7386 out 603 fin=stop
+04:59:20 oprover-32b-q4_k_m on local: 375s (queued 298s) in 8777 out 154 fin=stop
+04:59:20 [oprover-32b-q4_k_m] arxiv-2209.09843.R2.H1 r4 rejected: pre-check: forbidden token 'sorry' at line 6 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof—do NOT leave sorry or admit anywhere. Keep all earlier compiling helper lemmas intact.
+04:59:28 [free/deepseek-v4.1-flash-1214] took Erdos270.erdos_270.variants.monotone.R2.H2 (step, diff None)
+04:59:29 staged merged source(s): OMAReductions.R_Erdos270_erdos_270_variants_monotone_R2
+04:59:29 [free/deepseek-v4.1-flash-1214] Erdos270.erdos_270.variants.monotone.R2.H2 hybrid mode at start: SOLO
+05:04:31 oprover-32b-q4_k_m on local: 442s (queued 131s) in 6162 out 1225 fin=stop
+05:06:58 oprover-32b-q4_k_m on local: 449s (queued 302s) in 4946 out 397 fin=stop
+05:06:58 [oprover-32b-q4_k_m] Erdos270.erdos_270.variants.monotone.R2.H2 r0 rejected: pre-check: forbidden token 'sorry' at line 21 (in theorem OMA.solution). Replace that sorry with a complete Lean 4 tactic proof—do NOT leave sorry or admit anywhere. Keep all earlier compiling helper lemmas intact.
+05:11:27 oprover-32b-q4_k_m on local: 1338s (queued 172s) in 9474 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_wpc_factoring_in_p_R1\n\ntheorem OMA.solution : OMA.R_wpc_factoring_in_' tail='-- This is not a correct approach, but it is a placeholder\n    -- for the actual proof, which would involve constructing a TM\n    -- For now, we will use `0` as'
+05:12:36 oprover-32b-q4_k_m on local: 337s (queued 0s) in 5451 out 1680 fin=stop
+05:13:27 [oprover-32b-q4_k_m] oeis-a399907.R1.H1 r3 rejected: lean check timeout
+05:13:30 [oprover-32b-q4_k_m] OeisA238281.conjecture_3.R2.H1 r2 rejected: does not compile OMASubmission_2099.lean:5:63: error: unsolved goals case refine'_2 n : ℕ hn : 4 < n h₂ : n ≥ 5 ⊢ n / 2 < Nat.nth Nat.Prime (n - 1)  case refine'_3 n : ℕ hn : 4 < n h₂ : n ≥ 5 ⊢ 3 * (n.sqrt + 1) ∣     ((f
+05:16:55 oprover-32b-q4_k_m on local: 208s (queued 0s) in 6944 out 603 fin=stop
+05:18:06 oprover-32b-q4_k_m on local: 276s (queued 0s) in 7615 out 1240 fin=stop
+05:22:44 [oprover-32b-q4_k_m] wpc-factoring-in-p.R1.H1 r1 rejected: does not compile OMASubmission_2350.lean:5:2: error: unsolved goals case refine'_1 ⊢ Nonempty (Turing.TM2ComputableInPolyTime id id fun x => []) OMASubmission_2350.lean:3:57: error: unsolved goals case refine'_2 ⊢ ∀ (N :
+05:23:24 [oprover-32b-q4_k_m] Erdos270.erdos_270.variants.monotone.R2.H2 r1 rejected: does not compile OMASubmission_2401.lean:7:24: error: Unknown identifier `series` OMASubmission_2401.lean:18:26: error: Unknown identifier `series` OMASubmission_2401.lean:23:29: error: Unknown identifier `series` OMASub
+05:27:23 [oprover-32b-q4_k_m] oeis-a399907.R1.H1 r4 rejected: does not compile OMASubmission_2773.lean:4:61: error: invalid `do` notation, expected type is not a monad application   ℕ You can use the `do` notation in pure code by writing `Id.run do` instead of `do`, where `Id` is t
+05:27:28 [oprover-32b-q4_k_m] OeisA238281.conjecture_3.R2.H1 r3 rejected: does not compile OMASubmission_2949.lean:20:10: error: unsolved goals case zero n : ℕ hn : 4 < n h₂ : n ≥ 5 m : ℕ hm : m ≥ 1 ⊢ 1 ≤     if h : (Set.ofPred Nat.Prime).Finite then (h.toFinset.sort fun a b => a ≤ b)[0]?.getD
+05:27:29 [free/deepseek-v4.1-flash-1214] took least-thirty-circle-packing-in-circle.R1.H2 (step, diff None)
+05:27:31 staged merged source(s): OMAReductions.R_least_thirty_circle_packing_in_circle_R1, OMAStatements.S_least_thirty_circle_packing_in_circle
+05:27:31 [free/deepseek-v4.1-flash-1214] least-thirty-circle-packing-in-circle.R1.H2 hybrid mode at start: SOLO
+05:36:26 oprover-32b-q4_k_m on local: 781s (queued 0s) in 8283 out 2357 fin=stop
+05:42:45 oprover-32b-q4_k_m on local: 917s (queued 537s) in 7747 out 1179 fin=stop
+05:45:47 oprover-32b-q4_k_m on local: 1383s (queued 0s) in 12589 out 4096 fin=length fences=1 head='```lean4\nimport OMAReductions.R_wpc_factoring_in_p_R1\n\ntheorem OMA.solution : OMA.R_wpc_factoring_in' tail='   -- This TM will always halt and output []\n      -- We will use the fact that this TM is polynomial-time computable\n      -- In Lean, we can use the fact that'
+05:46:12 [oprover-32b-q4_k_m] Erdos270.erdos_270.variants.monotone.R2.H2 r2 rejected: does not compile OMASubmission_1085.lean:7:24: error: Unknown identifier `series` OMASubmission_1085.lean:18:26: error: Unknown identifier `series` OMASubmission_1085.lean:23:29: error: Unknown identifier `series` OMASub
+05:46:12 [free/deepseek-v4.1-flash-1214] Erdos270.erdos_270.variants.monotone.R2.H2 near-miss stalled 2 rounds on same error; staying on OProver (tag-team free/qwen-3.8-max skipped in hybrid mode)
+05:46:19 [oprover-32b-q4_k_m] OeisA238281.conjecture_3.R2.H1 r4 rejected: does not compile OMASubmission_1256.lean:18:14: error: unsolved goals case zero n : ℕ hn : 4 < n h₂ : n ≥ 5 m : ℕ hm : m ≥ 1 k : ℕ ⊢ 1 ≤     if h : (Set.ofPred Nat.Prime).Finite then (h.toFinset.sort fun a b => a ≤ b)[0]
+05:46:26 [free/deepseek-v4.1-flash-1214] took opg-does-the-symmetric-chromatic-function-distinguish-trees.R1.H2 (step, diff None)
+05:46:26 staged merged source(s): OMAReductions.R_opg_does_the_symmetric_chromatic_function_distinguish_trees_R1, OMAStatements.S_opg_does_the_symmetric_chromatic_function_distinguish_trees
+05:46:26 [free/deepseek-v4.1-flash-1214] opg-does-the-symmetric-chromatic-function-distinguish-trees.R1.H2 hybrid mode at start: SOLO
+05:48:31 [oprover-32b-q4_k_m] wpc-factoring-in-p.R1.H1 r2 rejected: does not compile OMASubmission_1491.lean:4:363: error: Unknown identifier `OMA.R_wpc_factoring_in_p_R1.PolytimeMachines.valBE` OMASubmission_1491.lean:7:4: error: unsolved goals case h.left ⊢ Nonempty (Turing.TM2Computab
+05:49:09 oprover-32b-q4_k_m on local: 1299s (queued 914s) in 4906 out 1163 fin=stop
+05:50:37 oprover-32b-q4_k_m on local: 251s (queued 163s) in 4851 out 162 fin=stop
+05:50:51 [oprover-32b-q4_k_m] least-thirty-circle-packing-in-circle.R1.H2 r0 rejected: does not compile OMASubmission_1519.lean:6:6: error: Unknown identifier `IsLargestRoot` OMASubmission_1519.lean:17:19: error: Unknown identifier `IsLargestRoot` OMASubmission_1519.lean:18:19: error: Unknown identifier `I
+05:52:14 [oprover-32b-q4_k_m] opg-does-the-symmetric-chromatic-function-distinguish-trees.R1.H2 r0 rejected: does not compile OMASubmission_1690.lean:10:4: error: Tactic `assumption` failed  V W : Type inst✝¹ : Fintype V inst✝ : Fintype W T : SimpleGraph V T' : SimpleGraph W hcard : Fintype.card V = Fintype.card W hsize : 30 ≤ 
+05:59:32 oprover-32b-q4_k_m on local: 799s (queued 0s) in 11288 out 2358 fin=stop
+06:09:10 oprover-32b-q4_k_m on local: 1239s (queued 126s) in 11470 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_wpc_factoring_in_p_R1\n\ntheorem OMA.solution : OMA.R_wpc_factoring_in_' tail='e will use the fact that this TM is polynomial-time computable\n    -- In Lean, we can use the fact that the constant function is polynomial-time computable by a'
+06:10:09 [oprover-32b-q4_k_m] Erdos270.erdos_270.variants.monotone.R2.H2 r3 rejected: lean check timeout
+06:10:11 oprover-32b-q4_k_m on local: 1077s (queued 1016s) in 5446 out 220 fin=stop
+06:10:15 [oprover-32b-q4_k_m] opg-does-the-symmetric-chromatic-function-distinguish-trees.R1.H2 r1 rejected: lint: must contain exactly one `theorem OMA.solution : OMA.R_opg_does_the_symmetric_chromatic_function_distinguish_trees_R1.H2 := ...` or `theorem OMA.disproof : ¬ (OMA.R_opg_does_the_symmetric_chromatic_function_disting
+06:14:26 [oprover-32b-q4_k_m] wpc-factoring-in-p.R1.H1 r3 rejected: does not compile OMASubmission_368.lean:5:2: error: unsolved goals case refine'_1 ⊢ Nonempty (Turing.TM2ComputableInPolyTime id id fun x => []) OMASubmission_368.lean:3:57: error: unsolved goals case refine'_2 ⊢ ∀ (N : ℕ
+06:17:47 oprover-32b-q4_k_m on local: 1616s (queued 520s) in 6345 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_least_thirty_circle_packing_in_circle_R1\n\ntheorem OMA.solution : OMA.' tail=', y ≤ x (by the definition of x as the largest root).\n      -- But since P is not in scope, we instead directly work with the given hypotheses.\n      -- We will'
+06:18:42 oprover-32b-q4_k_m on local: 506s (queued 452s) in 5853 out 194 fin=stop
+06:20:17 oprover-32b-q4_k_m on local: 608s (queued 2s) in 10877 out 1785 fin=stop
+06:27:29 [oprover-32b-q4_k_m] opg-does-the-symmetric-chromatic-function-distinguish-trees.R1.H2 r2 rejected: does not compile OMASubmission_1879.lean:11:2: error: Tactic `assumption` failed  V W : Type inst✝¹ : Fintype V inst✝ : Fintype W T : SimpleGraph V T' : SimpleGraph W hcard : Fintype.card V = Fintype.card W hsize : 30 ≤ 
+06:27:30 [oprover-32b-q4_k_m] least-thirty-circle-packing-in-circle.R1.H2 r1 rejected: does not compile OMASubmission_1766.lean:6:38: error: unsolved goals x R : ℝ p : Fin 30 → EuclideanSpace ℝ (Fin 2) h₁ : S_least_thirty_circle_packing_in_circle.IsLargestRoot x h₂ : ∀ (i : Fin 30), ‖p i‖ + 1 ≤ R h₃ : ∀ (i
+06:30:17 oprover-32b-q4_k_m on local: 951s (queued 256s) in 11214 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_wpc_factoring_in_p_R1\n\nset_option maxHeartbeats 4000000\ntheorem OMA.s' tail='ays halt and output []\n      -- We will use the fact that this TM is polynomial-time computable\n      -- In Lean, we can use the fact that the constant function'
+06:41:06 [oprover-32b-q4_k_m] wpc-factoring-in-p.R1.H1 r4 rejected: lean check timeout
+06:41:08 [oprover-32b-q4_k_m] Erdos270.erdos_270.variants.monotone.R2.H2 r4 rejected: lean check timeout
+06:41:19 desk next step -> 503 error code: 1102
+
+06:41:22 desk next step -> 503 error code: 1102
+
+06:43:35 desk next step -> 503 error code: 1102
+
+06:44:45 oprover-32b-q4_k_m on local: 1036s (queued 0s) in 5898 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_opg_does_the_symmetric_chromatic_function_distinguish_trees_R1\n\ntheor' tail="uld need to use the properties of the chromatic symmetric function\n  -- and the structure of trees to deduce that T and T' must be isomorphic.\n  -- However, the"
+06:46:13 oprover-32b-q4_k_m on local: 1123s (queued 167s) in 9775 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_least_thirty_circle_packing_in_circle_R1\n\ntheorem OMA.solution : OMA.' tail="     -- Use the given hypotheses to derive the required inequality.\n      -- This is a placeholder for the actual proof using the polynomial's properties.\n     "
+06:47:46 [free/deepseek-v4.1-flash-1214] took oeis-a089026.R1.H1 (step, diff None)
+06:47:47 staged merged source(s): OMAReductions.R_oeis_a089026_R1, OMAStatements.S_oeis_a089026
+06:47:47 [free/deepseek-v4.1-flash-1214] oeis-a089026.R1.H1 hybrid mode at start: SOLO
+06:48:06 [free/deepseek-v4.1-flash-1214] took NavierStokes.navier_stokes_existence_and_smoothness_periodic.R1.H2 (step, diff None)
+06:48:06 staged merged source(s): OMAReductions.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R1
+06:48:06 [free/deepseek-v4.1-flash-1214] NavierStokes.navier_stokes_existence_and_smoothness_periodic.R1.H2 hybrid mode at start: SOLO
+06:50:19 oprover-32b-q4_k_m on local: 133s (queued 0s) in 5703 out 180 fin=stop
+06:51:47 oprover-32b-q4_k_m on local: 239s (queued 0s) in 4789 out 1026 fin=stop
+06:52:34 [oprover-32b-q4_k_m] opg-does-the-symmetric-chromatic-function-distinguish-trees.R1.H2 r3 rejected: does not compile OMASubmission_371.lean:3:98: error: unsolved goals V W : Type inst✝¹ : Fintype V inst✝ : Fintype W T : SimpleGraph V T' : SimpleGraph W hcard : Fintype.card V = Fintype.card W hsize : 30 ≤ Fintype.card V
+06:52:34 [oprover-32b-q4_k_m] least-thirty-circle-packing-in-circle.R1.H2 r2 rejected: does not compile OMASubmission_484.lean:6:38: error: unsolved goals x R : ℝ p : Fin 30 → EuclideanSpace ℝ (Fin 2) h₁ : S_least_thirty_circle_packing_in_circle.IsLargestRoot x h₂ : ∀ (i : Fin 30), ‖p i‖ + 1 ≤ R h₃ : ∀ (i 
+06:52:34 [free/deepseek-v4.1-flash-1214] least-thirty-circle-packing-in-circle.R1.H2 near-miss stalled 2 rounds on same error; staying on OProver (tag-team free/qwen-3.8-max skipped in hybrid mode)
+06:52:39 [oprover-32b-q4_k_m] NavierStokes.navier_stokes_existence_and_smoothness_periodic.R1.H2 r0 rejected: lint: must contain exactly one `theorem OMA.solution : OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R1.H2 := ...` or `theorem OMA.disproof : ¬ (OMA.R_NavierStokes_navier_stokes_existence_and_smoothn
+06:59:22 [oprover-32b-q4_k_m] oeis-a089026.R1.H1 r0 rejected: does not compile OMASubmission_831.lean:10:26: error: linarith failed to find a contradiction p : ℕ hp : Nat.Prime p h₁ : 3 < p r : ℕ hr₀ : 0 < r hr₁ : r < p a✝ : p < 5 ⊢ False failed OMASubmission_831.lean:11:41: error:
+07:10:32 oprover-32b-q4_k_m on local: 1078s (queued 0s) in 8357 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_opg_does_the_symmetric_chromatic_function_distinguish_trees_R1\n\ntheor' tail='provided here because it would require a detailed analysis of the problem.\n  -- For now, we will use `trivial` to close the goal.\n  -- In a real proof, we would'
+07:10:41 oprover-32b-q4_k_m on local: 1086s (queued 0s) in 11374 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_least_thirty_circle_packing_in_circle_R1\n\ntheorem OMA.solution : OMA.' tail="'s definition and the given hypotheses.\n      -- For now, we use the fact that the polynomial's largest root x satisfies sqrt(x) ≤ R - 1.\n      -- Use the given"
+07:13:00 oprover-32b-q4_k_m on local: 1221s (queued 1073s) in 6061 out 531 fin=stop
+07:15:30 oprover-32b-q4_k_m on local: 968s (queued 678s) in 6530 out 1779 fin=stop
+07:22:14 [oprover-32b-q4_k_m] opg-does-the-symmetric-chromatic-function-distinguish-trees.R1.H2 r4 rejected: lean check timeout
+07:22:14 [oprover-32b-q4_k_m] least-thirty-circle-packing-in-circle.R1.H2 r3 rejected: lean check timeout
+07:22:20 [free/deepseek-v4.1-flash-1214] took mo-152946.R2.H2.R1.H2 (step, diff None)
+07:22:22 staged merged source(s): OMAReductions.R_mo_152946_R2_H2_R1, OMAReductions.R_mo_152946_R2
+07:22:22 [free/deepseek-v4.1-flash-1214] mo-152946.R2.H2.R1.H2 hybrid mode at start: SOLO
+07:28:30 [oprover-32b-q4_k_m] oeis-a089026.R1.H1 r1 rejected: does not compile OMASubmission_1559.lean:4:5: error: unknown namespace `OMA.S_089026` OMASubmission_1559.lean:8:75: error: Unknown identifier `wolstenholme` OMASubmission_1559.lean:12:22: error: Unknown identifier `wolst
+07:29:52 [oprover-32b-q4_k_m] NavierStokes.navier_stokes_existence_and_smoothness_periodic.R1.H2 r1 rejected: does not compile OMASubmission_1558.lean:7:32: error: Unknown identifier `Ico` OMASubmission_1558.lean:5:99: error: unsolved goals u₀ : EuclideanSpace ℝ (Fin 3) → EuclideanSpace ℝ (Fin 3) hu₀ : NavierStokes.InitialVeloci
+07:38:27 oprover-32b-q4_k_m on local: 973s (queued 0s) in 10201 out 4096 fin=length fences=1 head='```lean\nimport OMAReductions.R_least_thirty_circle_packing_in_circle_R1\n\nset_option maxHeartbeats 40' tail=" proof, we would expand on this using the polynomial's definition and the given hypotheses.\n      -- For now, we use the fact that the polynomial's largest root"
+07:38:27 oprover-32b-q4_k_m on local: 965s (queued 0s) in 2114 out 4096 fin=length fences=1 head='```lean4\nimport OMAReductions.R_mo_152946_R2_H2_R1\n\ntheorem OMA.solution : OMA.R_mo_152946_R2_H2_R1.' tail=' set {v_p(300 + k) | k ∈ ℕ} is finite, because v_p(300 + k) ≤ log_p(300 + k) ≤ log_p(300) + log_p(k) (very rough bound), but actually we can do better:\n  -- for'
+07:41:00 oprover-32b-q4_k_m on local: 668s (queued 516s) in 7799 out 344 fin=stop
+07:41:36 [oprover-32b-q4_k_m] least-thirty-circle-packing-in-circle.R1.H2 r4 rejected: does not compile OMASubmission_891.lean:6:38: error: unsolved goals x R : ℝ p : Fin 30 → EuclideanSpace ℝ (Fin 2) h₁ : S_least_thirty_circle_packing_in_circle.IsLargestRoot x h₂ : ∀ (i : Fin 30), ‖p i‖ + 1 ≤ R h₃ : ∀ (i 
+07:41:46 [free/deepseek-v4.1-flash-1214] took OeisA232616.conjecture_3.R1.H1.R2.H1.R1.H2.R1.H1 (step, diff None)
+07:41:46 staged merged source(s): OMAReductions.R_OeisA232616_conjecture_3_R1_H1_R2_H1_R1_H2_R1, OMAReductions.R_OeisA232616_conjecture_3_R1_H1_R2_H1_R1, OMAReductions.R_OeisA232616_conjecture_3_R1_H1_R2, OMAReductions.R_OeisA232616_conjecture_3_R1
+07:41:46 [free/deepseek-v4.1-flash-1214] OeisA232616.conjecture_3.R1.H1.R2.H1.R1.H2.R1.H1 hybrid mode at start: SOLO
+07:42:21 [oprover-32b-q4_k_m] mo-152946.R2.H2.R1.H2 r0 rejected: does not compile OMASubmission_892.lean:3:54: error: unsolved goals case h n : ℕ hn : 300 < n h : ∀ (p : ℕ), ∃ E, ∀ (k : ℕ), (S_mo_152946.f^[k] n).factorization p ≤ E k : ℕ ⊢ (S_mo_152946.f^[k] n).primeFactors ⊆ Finset.i
+07:42:36 [oprover-32b-q4_k_m] NavierStokes.navier_stokes_existence_and_smoothness_periodic.R1.H2 r2 rejected: does not compile OMASubmission_1231.lean:12:29: error: unsolved goals u₀ : EuclideanSpace ℝ (Fin 3) → EuclideanSpace ℝ (Fin 3) hu₀ : NavierStokes.InitialVelocityConditionPeriodic u₀ T : ℝ v : EuclideanSpace ℝ (Fin 3) → ℝ
+07:44:02 oprover-32b-q4_k_m on local: 136s (queued 0s) in 4284 out 434 fin=stop
+07:46:52 [oprover-32b-q4_k_m] OeisA232616.conjecture_3.R1.H1.R2.H1.R1.H2.R1.H1 r0 rejected: does not compile OMASubmission_65.lean:5:33: error: unsolved goals x z n : ℕ hx : 1 < x hz : 1 < z hn : 1 < n hnot2 : n % 2 = 1 hEven : x % 2 = 0 hn8 : n % 8 = 1 hNotSquare : ¬IsSquare x h_mod3 : x % 3 = 1 h_mod5 : (x % 
+07:47:28 oprover-32b-q4_k_m on local: 1138s (queued 597s) in 9832 out 1890 fin=stop
+07:48:26 [oprover-32b-q4_k_m] oeis-a089026.R1.H1 r2 rejected: does not compile OMASubmission_379.lean:84:8: error: omega could not prove the goal: a possible counterexample may satisfy the constraints   c ≥ 1   b ≥ 6   b - c ≥ 1 where  b := ↑p  c := ↑r OMASubmission_379.lean:90:27:
+07:49:57 oprover-32b-q4_k_m on local: 441s (queued 292s) in 8588 out 489 fin=stop
+07:54:48 STOP file present; ending 24/7 run
+07:54:48 LTS 2026-12-28: 81 problems, 0 Lean-passed, 74 drafts, 958 calls, ~18.2M counted. deepseek-v4.1-flash-1214 0/81, oprover-32b-q4_k_m 0/0
