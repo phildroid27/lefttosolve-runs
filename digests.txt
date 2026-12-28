@@ -28,3 +28,4 @@ LTS 2026-12-26: 2 problems, 0 Lean-passed, 0 drafts, 2 calls, ~0.0M counted. dee
 LTS 2026-12-28: 81 problems, 0 Lean-passed, 74 drafts, 958 calls, ~18.2M counted. deepseek-v4.1-flash-1214 0/81, oprover-32b-q4_k_m 0/0
 LTS 2026-12-28: 0 problems, 0 Lean-passed, 0 drafts, 0 calls, ~0.0M counted. 
 LTS 2026-12-28: 0 problems, 0 Lean-passed, 0 drafts, 0 calls, ~0.0M counted. 
+LTS 2026-12-28: 0 problems, 0 Lean-passed, 0 drafts, 0 calls, ~0.0M counted. 
