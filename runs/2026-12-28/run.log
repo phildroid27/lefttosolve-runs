@@ -304,3 +304,18 @@
 07:55:46 [free/deepseek-v4.1-flash-1214] budget floor reached before taking work ((259490, 0))
 07:55:51 [free/deepseek-v4.1-flash-1214] budget floor reached before taking work ((259490, 0))
 07:55:55 LTS 2026-12-28: 0 problems, 0 Lean-passed, 0 drafts, 0 calls, ~0.0M counted. 
+07:55:58 push rc=0 
+07:55:58 NAS log appended at \\MulTeraNAS\Share\ROMS\lefttosolve\lts_log.md
+07:55:58 === end
+07:57:48 daily_queue.json stale (day=2026-12-27, today=2026-12-28); will fall back to live query
+07:57:51 offline pool 0 tractable ['known'] problems (diff <= 30)
+07:57:52 DRY RUN v2: key1=259490 key2=0 lean_ready=True coding_pending=None gh_ready=False oma_pr=True models=['free/deepseek-v4.1-flash-1214'] workers=4 rounds=5 max_rpm=4 daily_queue=0 pool=0 cooldowns=228 deadline=2036-12-25 07:57:52.546914
+08:01:40 start meters: key1 remaining=259490 key2 remaining=0 (floors 300,000 / 1,200,000)
+08:01:40 loaded 6 prepped problems from daily_queue.json
+08:01:43 offline pool 0 tractable ['known'] problems (diff <= 30)
+08:01:43 === start v2 k95; lean_ready=True models=['free/deepseek-v4.1-flash-1214'] workers=4 rounds=5 max_rpm=4 daily_queue=6
+08:01:44 [free/deepseek-v4.1-flash-1214] budget floor reached before taking work ((259490, 0))
+08:01:49 [free/deepseek-v4.1-flash-1214] budget floor reached before taking work ((259490, 0))
+08:01:54 [free/deepseek-v4.1-flash-1214] budget floor reached before taking work ((259490, 0))
+08:01:59 [free/deepseek-v4.1-flash-1214] budget floor reached before taking work ((259490, 0))
+08:02:03 LTS 2026-12-28: 0 problems, 0 Lean-passed, 0 drafts, 0 calls, ~0.0M counted. 

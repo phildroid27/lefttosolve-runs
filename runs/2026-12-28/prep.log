@@ -1,0 +1,13 @@
+08:00:44 === lts_prep start ===
+08:00:44 quarantined 62 untracked proof file(s) to C:\Users\PHILIP~1\flint-agent\lts\backup\oma_check_untracked_20261228_080044
+08:00:47 oma-check already at origin/main (55d76a17593f); skip git reset --hard
+08:00:47 oma-check HEAD=55d76a17593f fc HEAD=9097e2f90e66 (upstreamCommit match)
+08:01:17 found 6 candidate tractable problems; validating briefs & lint for top 8...
+08:01:20   picked #1: Erdos827.erdos_827.variants.n_five_le (kind=known, diff=31, src=Erdős Problems)
+08:01:23   picked #2: KaplanskyUInvariant.u_invariant_values.variants.two_pow_add_one (kind=known, diff=31, src=Papers)
+08:01:26   picked #3: Kourovka.1.74.kourovka_1_74.variants.tarski_monster (kind=known, diff=31, src=Kourovka Notebook)
+08:01:29   picked #4: ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point (kind=known, diff=32, src=Wikipedia)
+08:01:32   picked #5: ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point (kind=known, diff=32, src=Wikipedia)
+08:01:34   picked #6: Erdos1182.erdos_1182.variants.small_values (kind=known, diff=32, src=Erdős Problems)
+08:01:34 wrote 6 problems to C:\Users\PHILIP~1\flint-agent\lts\daily_queue.json
+08:01:34 === lts_prep end ===
