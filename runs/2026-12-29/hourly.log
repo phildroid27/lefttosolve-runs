@@ -1,0 +1,5 @@
+00:01:01  key1=12,964,320 key2=25,000,000(not allowed) bonus=0(none) usable=12,664,320 hours_needed=1.95 hours_left=15.92 decision=SKIP_RUNNING oma_refresh=updated(oma-check d031e83f3 -> dd72bcd0e)
+01:01:28  key1=12,434,445 key2=25,000,000(not allowed) bonus=0(none) usable=12,134,445 hours_needed=1.87 hours_left=14.92 decision=SKIP_RUNNING oma_refresh=updated(oma-check dd72bcd0e -> 0e6ad88c5)
+02:00:13  key1=10,718,675 key2=25,000,000(not allowed) bonus=0(none) usable=10,418,675 hours_needed=1.60 hours_left=13.92 decision=SKIP_RUNNING oma_refresh=failed(fetch failed and origin/main == HEAD 0e6ad88c5)
+03:00:46  key1=9,677,415 key2=25,000,000(not allowed) bonus=0(none) usable=9,377,415 hours_needed=1.44 hours_left=12.92 decision=SKIP_RUNNING oma_refresh=updated(oma-check 0e6ad88c5 -> 41c032a4c)
+04:00:30  key1=7,936,305 key2=25,000,000(not allowed) bonus=0(none) usable=7,636,305 hours_needed=1.17 hours_left=11.92 decision=SKIP_RUNNING oma_refresh=failed(fetch failed and origin/main == HEAD 41c032a4c)

@@ -1,0 +1,9 @@
+00:00:59 updated: oma-check d031e83f3 -> dd72bcd0e (hourly, 58s)
+01:00:51 WARNING: blob backfill attempt 1 rc=128, missing=544: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected 'packfile' fatal: could not fetch 0f8d26a517fbeb0c499c8a9641c5f1481ae4ab4b from promisor remote
+01:01:26 updated: oma-check dd72bcd0e -> 0e6ad88c5 (hourly, 85s)
+02:00:12 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected flush after ref listing
+02:00:12 WARNING: failed: fetch failed and origin/main == HEAD 0e6ad88c5 (hourly, 10s)
+03:00:19 copied 1 untracked file(s) that upstream now tracks to C:\Users\Philip Muljana\flint-agent\lts\backup\oma_refresh_collision_20261229_030019
+03:00:45 updated: oma-check 0e6ad88c5 -> 41c032a4c (hourly, 43s)
+04:00:28 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected 'acknowledgments'
+04:00:28 WARNING: failed: fetch failed and origin/main == HEAD 41c032a4c (hourly, 27s)
