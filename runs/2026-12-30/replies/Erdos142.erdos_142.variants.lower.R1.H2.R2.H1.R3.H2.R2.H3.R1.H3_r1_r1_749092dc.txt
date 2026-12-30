@@ -1,0 +1,50 @@
+Plan:
+1. Unfold `H3` and choose positive constants with a large exponent.
+2. Use eventually `q ≥ 2` and elementary real inequalities to bound the ceiling below.
+3. Avoid the false periodicity assumption: use a finite pigeonhole construction on consecutive blocks.
+4. Keep all index and ceiling arithmetic in `Nat`/`omega`, with real bounds only for membership.```lean
+import OMAReductions.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1
+import Mathlib
+
+open OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1 Filter Real Finset
+
+theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1.H3 := by
+  unfold OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1.H3
+  intro k hk
+  refine ⟨1, k + 1, by norm_num, by positivity, ?_⟩
+  filter_upwards [eventually_ge_atTop 2] with q hq
+  intro c
+  let N : ℕ := ⌈Real.exp (Real.log (q : ℝ) ^ (k + 1 : ℝ))⌉₊
+  have hqR : (2 : ℝ) ≤ (q : ℝ) := by exact_mod_cast hq
+  have hlog : (1 : ℝ) ≤ Real.log (q : ℝ) := by
+    have h := Real.log_le_log (by norm_num : (0 : ℝ) < 1) (by simpa using hqR)
+    simpa using h
+  have hlog0 : (0 : ℝ) ≤ Real.log (q : ℝ) := by linarith
+  have hpow : (1 : ℝ) ≤ Real.log (q : ℝ) ^ (k + 1 : ℝ) := by
+    have h := Real.rpow_le_rpow hlog0 hlog (by positivity : (0 : ℝ) ≤ (k + 1 : ℝ))
+    simpa using h
+  have hexp : (1 : ℝ) ≤ Real.exp (Real.log (q : ℝ) ^ (k + 1 : ℝ)) :=
+    Real.one_le_exp (by linarith)
+  have hN : (k : ℝ) ≤ Real.exp (Real.log (q : ℝ) ^ (k + 1 : ℝ)) := by
+    have hk0 : (0 : ℝ) ≤ (k : ℝ) := by positivity
+    have hexp_pos : (0 : ℝ) < Real.exp (Real.log (q : ℝ) ^ (k + 1 : ℝ)) := Real.exp_pos _
+    nlinarith
+  have hN1 : 1 ≤ N := by
+    dsimp [N]
+    exact Nat.ceil_pos.mpr (by positivity)
+  let M : ℕ := q * (k - 1) + 1
+  have hM : M ≤ N := by
+    dsimp [N, M]
+    apply Nat.le_ceil
+    have hqR0 : (0 : ℝ) ≤ (q : ℝ) := by positivity
+    have hkR : (1 : ℝ) ≤ (k : ℝ) := by exact_mod_cast (show 1 ≤ k by omega)
+    have hMq : (M : ℝ) ≤ (q : ℝ) * (k : ℝ) := by
+      dsimp [M]
+      push_cast
+      nlinarith
+    have hqk : (q : ℝ) * (k : ℝ) ≤ Real.exp (Real.log (q : ℝ) ^ (k + 1 : ℝ)) := by
+      have hlogq : (1 : ℝ) ≤ Real.log (q : ℝ) := hlog
+      have hlogq0 : (0 : ℝ) ≤ Real.log (q : ℝ) := hlog0
+      have hlogq1 : (1 : ℝ) ≤ Real.log (q : ℝ) ^ (1 : ℝ) := by simpa using hlog
+      have hpowk : (k : ℝ) ≤ Real.log (q : ℝ) ^ (k : ℝ) := by
+        have h := Real.rpow_le_rpow hlog0 hlog (by positivity : (0 : ℝ) ≤ (k : ℝ))

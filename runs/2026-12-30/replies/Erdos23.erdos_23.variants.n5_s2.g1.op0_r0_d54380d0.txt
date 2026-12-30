@@ -1,0 +1,4 @@
+```lean
+  classical
+  simpa using Erdos23.erdos_23 25 G hG
+```

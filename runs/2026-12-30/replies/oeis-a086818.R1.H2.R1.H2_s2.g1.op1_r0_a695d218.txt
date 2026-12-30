@@ -1,0 +1,77 @@
+```lean
+  by_contra! h
+  have hlen : (Nat.digits 10 w).length ≤ r := by
+    have hcount : (Nat.digits 10 w).length =
+        (Nat.digits 10 w).count 0 + 3 := by
+      rw [List.length_eq_count_add_count (Nat.digits 10 w) 0 1]
+      · simp [hwcount1]
+      · intro d hd
+        rcases hwdigits d hd with rfl | rfl <;> decide
+    omega
+  have hwlt10 : w < 10 ^ r := by
+    exact Nat.lt_pow_of_digits_length_le hlen
+  have hv : 10 ^ r + 10000 ≤ v := hbound
+  have hwv : w < 10 ^ r + 10000 := by omega
+  have hrpos : 0 < r := by omega
+  have hr2 : 2 ≤ r := by omega
+  have hpow : 10 ^ r = 10 ^ 2 * 10 ^ (r - 2) := by
+    rw [← pow_add]
+    congr 1
+    omega
+  have hmod : (10 ^ r + 1100) % 100 = 0 := by
+    rw [hpow]
+    simp [Nat.add_mod, Nat.mul_mod]
+  have hsquare : 100 ∣ 10 ^ r + 1100 := by
+    exact Nat.dvd_of_mod_eq_zero hmod
+  have hnot_sq : ¬ Squarefree (10 ^ r + 1100) := by
+    intro hs
+    have := hs 100 (by norm_num)
+    exact this hsquare
+  have hw_ge : 10 ^ r ≤ w := by
+    by_contra! hlt
+    have hlow : w < 10000 := by
+      by_contra! hge
+      have h10000 : 10000 ≤ w := hge
+      have hsum : 10 ^ r + 10000 ≤ w := by omega
+      have hlength : r + 1 ≤ (Nat.digits 10 w).length := by
+        exact Nat.digits_length_le_of_lt hsum
+      have hzeros : r - 2 ≤ (Nat.digits 10 w).count 0 := by
+        rw [hcount] at hlength
+        omega
+      have : r - 2 ≤ r - 3 := by omega
+      omega
+    have hdigits : ∀ d ∈ Nat.digits 10 w, d < 10 := by
+      intro d hd
+      exact Nat.digits_lt_base hd
+    have hone : ∀ d ∈ Nat.digits 10 w, d = 0 ∨ d = 1 := hwdigits
+    have hsumdigits : (Nat.digits 10 w).sum = 3 := by
+      have hsumcount : (Nat.digits 10 w).sum =
+          (Nat.digits 10 w).count 1 := by
+        rw [List.sum_eq_count_add_count (Nat.digits 10 w) 0 1]
+        · simp [hwcount1]
+        · intro d hd
+          rcases hone d hd with rfl | rfl <;> decide
+      rw [hsumcount]
+      simp [hwcount1]
+    have hmod3 : w % 3 = 0 := by
+      rw [← Nat.digits_sum_mod 10 w]
+      · rw [hsumdigits]
+        norm_num
+      · norm_num
+    have h3 : 3 ∣ w := Nat.dvd_of_mod_eq_zero hmod3
+    have h9 : ¬ 9 ∣ w := by
+      intro h9w
+      have hmod9 : w % 9 = 0 := Nat.mod_eq_zero_of_dvd h9w
+      rw [← Nat.digits_sum_mod 10 w] at hmod9
+      · rw [hsumdigits] at hmod9
+        norm_num at hmod9
+      · norm_num
+    have hsq3 : Squarefree (w / 3) := by
+      exact (Nat.squarefree_div_three hwsq h3 h9)
+    have hlow_digits : (Nat.digits 10 w).length ≤ 4 := by
+      by_contra! hlen4
+      have hge : 10000 ≤ w := by
+        exact Nat.pow_le_of_digits_length_le hlen4
+      omega
+    have hcases : w = 11 ∨ w = 101 ∨ w = 110 ∨
+        w = 1001 ∨ w = 1010

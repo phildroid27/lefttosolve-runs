@@ -1,0 +1,76 @@
+```lean
+  by_contra! h
+  have hlen : (Nat.digits 10 w).length ≤ r := by
+    have hcount : (Nat.digits 10 w).length =
+        (Nat.digits 10 w).count 0 + 3 := by
+      rw [List.length_eq_count_add_count (Nat.digits 10 w) 0 1]
+      · simp [hwcount1]
+      · intro d hd
+        rcases hwdigits d hd with rfl | rfl <;> decide
+    omega
+  have hwlt10 : w < 10 ^ r := Nat.lt_pow_of_digits_length_le hlen
+  have hr2 : 2 ≤ r := by
+    by_contra! hr1
+    interval_cases r <;> norm_num at h11 h101 h110 h1001 h1010
+  have hpow : 10 ^ r = 100 * 10 ^ (r - 2) := by
+    rw [← pow_add]
+    congr 1
+    omega
+  have hmod : (10 ^ r + 1100) % 100 = 0 := by
+    rw [hpow]
+    simp [Nat.add_mod, Nat.mul_mod]
+  have hsquare : 100 ∣ 10 ^ r + 1100 := Nat.dvd_of_mod_eq_zero hmod
+  have hnot_sq : ¬ Squarefree (10 ^ r + 1100) := by
+    intro hs
+    exact (hs 10 (by norm_num)) (by
+      rw [show 10 * 10 = 100 by norm_num]
+      exact hsquare)
+  have hw_ge : 10 ^ r ≤ w := by
+    by_contra! hlt
+    have hlow : w < 10000 := by
+      by_contra! hge
+      have hlength : 5 ≤ (Nat.digits 10 w).length := by
+        exact Nat.digits_length_le_of_lt hge
+      rw [hcount] at hlength
+      omega
+    have hsum : (Nat.digits 10 w).sum = 3 := by
+      rw [List.sum_eq_count_add_count (Nat.digits 10 w) 0 1]
+      · simp [hwcount1]
+      · intro d hd
+        rcases hwdigits d hd with rfl | rfl <;> decide
+    have hmod3 : w % 3 = 0 := by
+      rw [← Nat.digits_sum_mod 10 w]
+      · rw [hsum]
+        norm_num
+      · norm_num
+    have h3 : 3 ∣ w := Nat.dvd_of_mod_eq_zero hmod3
+    have h9 : ¬ 9 ∣ w := by
+      intro h9w
+      have hmod9 : w % 9 = 0 := Nat.mod_eq_zero_of_dvd h9w
+      rw [← Nat.digits_sum_mod 10 w] at hmod9
+      · rw [hsum] at hmod9
+        norm_num at hmod9
+      · norm_num
+    have hsq3 : Squarefree (w / 3) :=
+      Nat.squarefree_div_three hwsq h3 h9
+    have hlow_digits : (Nat.digits 10 w).length ≤ 4 := by
+      by_contra! hlen4
+      have hge : 10000 ≤ w := Nat.pow_le_of_digits_length_le hlen4
+      omega
+    have hcases : w = 11 ∨ w = 101 ∨ w = 110 ∨
+        w = 1001 ∨ w = 1010 := by
+      interval_cases w <;> norm_num [Nat.digits, List.count] at hwcount1 hwdigits hsum
+      · exact Or.inl rfl
+      · exact Or.inr (Or.inl rfl)
+      · exact Or.inr (Or.inr (Or.inl rfl))
+      · exact Or.inr (Or.inr (Or.inr (Or.inl rfl)))
+      · exact Or.inr (Or.inr (Or.inr (Or.inr rfl)))
+    rcases hcases with rfl | rfl | rfl | rfl | rfl
+    · exact h11 (by simpa using hsq3)
+    · exact h101 (by simpa using hsq3)
+    · exact h110 (by simpa using hsq3)
+    · exact h1001 (by simpa using hsq3)
+    · exact h1010 (by simpa using hsq3)
+  have hlow : w < 10000 := by
+    by_contra! hge
+    have hlength

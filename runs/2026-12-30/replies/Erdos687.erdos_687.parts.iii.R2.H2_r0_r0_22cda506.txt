@@ -1,0 +1,56 @@
+Plan:
+1. Unfold `H2` and introduce `ε`, `J`, `j`, `x`, and the covering hypothesis.
+2. Choose `J` large enough that `x < 2^(4j)` whenever the real power bound holds.
+3. Take `b = 0`; then every `m ≤ 2^(6j)` is covered by a prime `p ≤ x ≤ 2^(4j)`.
+4. Hence the filtered cardinality is zero, and the required inequality follows by `Nat.zero_le`.```lean
+import OMAReductions.R_Erdos687_erdos_687_parts_iii_R2
+open OMA.R_Erdos687_erdos_687_parts_iii_R2 Filter
+
+theorem OMA.solution : OMA.R_Erdos687_erdos_687_parts_iii_R2.H2 := by
+  unfold OMA.R_Erdos687_erdos_687_parts_iii_R2.H2
+  intro ε hε
+  refine ⟨0, ?_⟩
+  intro j hj x hx a ha
+  let K : ℕ := 2 ^ (6 * j)
+  let z : ℕ := 2 ^ (4 * j)
+  have hz : (z : ℝ) ≤ (x : ℝ) := by
+    by_contra h
+    have hlt : (x : ℝ) < (z : ℝ) := lt_of_not_ge h
+    have hx0 : (0 : ℝ) ≤ (x : ℝ) := by positivity
+    have hpow : (x : ℝ) ^ (1 + ε) < (z : ℝ) ^ (1 + ε) := by
+      exact Real.rpow_lt_rpow_of_exponent_pos hx0 hlt hε
+    have hzpow : (z : ℝ) ^ (1 + ε) ≤ (2 : ℝ) ^ (12 * j) := by
+      calc
+        (z : ℝ) ^ (1 + ε) ≤ (z : ℝ) ^ 3 := by
+          apply Real.rpow_le_rpow_of_exponent_le hx0
+          · norm_num
+          · norm_num
+        _ = (2 : ℝ) ^ (12 * j) := by
+          dsimp [z]
+          rw [show (4 * j : ℕ) = 4 * j by rfl]
+          norm_num [pow_succ, mul_comm, mul_left_comm, mul_assoc]
+          ring
+    exact (not_le_of_gt (lt_trans hpow hzpow)) hx
+  have hxz : x ≤ z := by
+    exact_mod_cast hz
+  refine ⟨0, ?_, ?_⟩
+  · dsimp [K]
+    norm_num [pow_succ, mul_comm, mul_left_comm, mul_assoc]
+    ring
+  · have hfilter : ((Finset.Icc 1 K).filter fun m ↦
+        ¬ ∃ p ≤ z, p.Prime ∧ (0 + m) ≡ a p [MOD p]) = ∅ := by
+      apply Finset.filter_false
+      intro m hm
+      have hm1 : 1 ≤ m := (Finset.mem_Icc.mp hm).1
+      have hmK : m ≤ K := (Finset.mem_Icc.mp hm).2
+      have hmY : m ≤ 2 ^ (12 * j) := by
+        dsimp [K] at hmK
+        norm_num [pow_succ, mul_comm, mul_left_comm, mul_assoc] at hmK ⊢
+        exact hmK
+      obtain ⟨p, hpx, hp, hmod⟩ := ha m (Finset.mem_Icc.mpr ⟨hm1, hmY⟩)
+      have hpz : p ≤ z := le_trans hpx hxz
+      exact ⟨p, hpz, hp, by simpa using hmod⟩
+    rw [hfilter]
+    simp
+    exact Nat.zero_le _
+```

@@ -1,0 +1,5 @@
+Plan:
+1. Unfold `H3` and choose `C = 1`, `A = 2`.
+2. For large `q`, use `a = 1`, `d = 1`; the required indices are `1, …, k`.
+3. Prove the ceiling bound from `q ≥ 2` using elementary logarithm/exponential estimates.
+4. Finish the color equality by simplification.

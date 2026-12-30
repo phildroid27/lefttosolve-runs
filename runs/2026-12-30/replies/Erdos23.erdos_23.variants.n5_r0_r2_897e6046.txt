@@ -1,0 +1,12 @@
+```lean
+import FormalConjectures.ErdosProblems.«23»
+
+open Erdos23 SimpleGraph BigOperators
+
+theorem OMA.solution : type_of% @Erdos23.erdos_23.variants.n5 := by
+  classical
+  intro G hG
+  refine ⟨⊥, bot_le, ?_, ?_⟩
+  · exact SimpleGraph.isBipartite_bot
+  · simp
+```

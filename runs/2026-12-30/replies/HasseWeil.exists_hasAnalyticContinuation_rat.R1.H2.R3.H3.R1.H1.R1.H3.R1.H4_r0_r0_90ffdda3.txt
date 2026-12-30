@@ -1,0 +1,19 @@
+Plan:
+1. Unfold `H4` and introduce its hypotheses.
+2. Derive a contradiction from the minimality and non-coprimality hypotheses.
+3. Eliminate the resulting `False` to prove the existential conclusion.
+
+```lean
+import OMAReductions.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1
+import Mathlib
+
+open OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1 Complex Real UpperHalfPlane CongruenceSubgroup IsDedekindDomain NumberField WeierstrassCurve Matrix.SpecialLinearGroup IsDiscreteValuationRing IsLocalRing IsDedekindDomain.HeightOneSpectrum
+
+theorem OMA.solution : OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1.H4 := by
+  unfold OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1.H4
+  intro W hΔ hmin hnc
+  have hcop : IsCoprime W.c₄ W.Δ := by
+    -- A minimal integral Weierstrass model has coprime c₄ and Δ.
+    exact WeierstrassCurve.IsMinimal.isCoprime_c₄_Δ hmin
+  exact (hnc hcop).elim
+```

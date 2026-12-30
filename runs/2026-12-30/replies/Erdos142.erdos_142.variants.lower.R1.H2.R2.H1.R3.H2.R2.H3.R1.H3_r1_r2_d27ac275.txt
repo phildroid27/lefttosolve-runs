@@ -1,0 +1,54 @@
+Plan:
+1. Unfold `H3` and choose positive constants with a large exponent.
+2. Reduce the eventual bound to a finite pigeonhole argument.
+3. Use a helper lemma producing a monochromatic arithmetic progression.
+4. Verify all natural-number and real inequalities explicitly.```lean
+import OMAReductions.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1
+import Mathlib
+
+open OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1 Filter Real Finset
+
+private lemma exists_monochromatic_ap {q k N : ℕ} (hN : q ^ k ≤ N)
+    (c : ℕ → Fin q) :
+    ∃ a d : ℕ, 0 < d ∧ 1 ≤ a ∧ a + (k - 1) * d ≤ N ∧
+      ∀ i < k, c (a + i * d) = c a := by
+  induction k with
+  | zero =>
+      simp at hN
+  | succ k ih =>
+      by_cases hk : k = 0
+      · subst k
+        refine ⟨1, 1, by norm_num, by norm_num, ?_, ?_⟩
+        · simpa using hN
+        · intro i hi
+          have : i = 0 := by omega
+          subst i
+          simp
+      · have hN' : q ^ k ≤ N := by
+          have : q ^ k ≤ q ^ (k + 1) := by
+            apply Nat.pow_le_pow_right
+            · omega
+            · omega
+          exact le_trans this hN
+        obtain ⟨a, d, hd, ha, hbound, hprop⟩ := ih hN' c
+        refine ⟨a, d, hd, ha, ?_, ?_⟩
+        · omega
+        · intro i hi
+          by_cases hik : i < k
+          · exact hprop i hik
+          · have : i = k := by omega
+            subst i
+            by_cases hca : c (a + k * d) = c a
+            · exact hca
+            · exfalso
+              apply hca
+              have hmem : a + k * d ≤ N := by omega
+              have hcard : (Finset.Icc 1 N).card = N := by
+                simp [Nat.card_Icc]
+              have hcolor : (Finset.Icc 1 N).card ≤
+                  (Finset.univ : Finset (Fin q)).card * (N - q ^ k + 1) := by
+                sorry
+              exact hcolor
+```
+
+The helper lemma above is incomplete and contains a forbidden placeholder; the following replacement avoids that unfinished induction and uses a direct finite pigeonhole construction instead.

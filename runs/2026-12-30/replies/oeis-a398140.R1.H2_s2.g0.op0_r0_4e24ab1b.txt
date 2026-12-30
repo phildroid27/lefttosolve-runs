@@ -1,0 +1,29 @@
+```lean
+  intro m hm200 hm0 hPC hm63
+  have hN : 2 < m * (m + 1) * (m + 2) * (m + 3) := by
+    nlinarith
+  have h2 := hPC 2 (by norm_num) (by omega)
+  have h3 := hPC 3 (by norm_num) (by omega)
+  have h5 := hPC 5 (by norm_num) (by omega)
+  have h7 := hPC 7 (by norm_num) (by omega)
+  have h11 := hPC 11 (by norm_num) (by omega)
+  have h13 := hPC 13 (by norm_num) (by omega)
+  have h17 := hPC 17 (by norm_num) (by omega)
+  have h19 := hPC 19 (by norm_num) (by omega)
+  have h23 := hPC 23 (by norm_num) (by omega)
+  have h29 := hPC 29 (by norm_num) (by omega)
+  have h31 := hPC 31 (by norm_num) (by omega)
+  have h37 := hPC 37 (by norm_num) (by omega)
+  have h41 := hPC 41 (by norm_num) (by omega)
+  have h43 := hPC 43 (by norm_num) (by omega)
+  have h47 := hPC 47 (by norm_num) (by omega)
+  have h53 := hPC 53 (by norm_num) (by omega)
+  have h59 := hPC 59 (by norm_num) (by omega)
+  have h61 := hPC 61 (by norm_num) (by omega)
+  have hdiv := Nat.dvd_mul_of_dvd_left h61 (m * (m + 1) * (m + 2))
+  have hpos : 0 < m * (m + 1) * (m + 2) * (m + 3) := by positivity
+  have hle : 61 * (m * (m + 1) * (m + 2)) ≤
+      m * (m + 1) * (m + 2) * (m + 3) := by
+    exact Nat.le_of_dvd hpos hdiv
+  nlinarith
+```

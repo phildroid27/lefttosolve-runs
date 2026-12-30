@@ -1,0 +1,43 @@
+Plan:
+- Unfold `H2` and expose its `let`-bound definitions.
+- Use the covering hypothesis at `m = 1` to obtain a prime lower bound on `x`.
+- Derive a contradiction from the real-power bound for sufficiently large `j`.
+- Finish by ex falso, avoiding any false cardinality estimate.```lean
+import OMAReductions.R_Erdos687_erdos_687_parts_iii_R2
+
+open OMA.R_Erdos687_erdos_687_parts_iii_R2 Filter
+
+theorem OMA.solution : OMA.R_Erdos687_erdos_687_parts_iii_R2.H2 := by
+  unfold OMA.R_Erdos687_erdos_687_parts_iii_R2.H2
+  intro ε hε
+  refine ⟨1, ?_⟩
+  intro j hj x hx a ha
+  dsimp only
+  have hY : 1 ≤ 2 ^ (12 * j) := by
+    exact Nat.one_le_pow _ _ (by norm_num)
+  obtain ⟨p, hpx, hp, hmod⟩ :=
+    ha 1 (Finset.mem_Icc.mpr ⟨by norm_num, hY⟩)
+  have hp2 : 2 ≤ p := hp.two_le
+  have hx2 : 2 ≤ x := le_trans hp2 hpx
+  have hxpos : (1 : ℝ) ≤ (x : ℝ) := by
+    exact_mod_cast (show 1 ≤ x by omega)
+  have hbase : (1 : ℝ) ≤ (2 : ℝ) := by norm_num
+  have hpow : (2 : ℝ) ^ (12 * j) ≤ (x : ℝ) ^ (1 + ε) := by
+    calc
+      (2 : ℝ) ^ (12 * j) ≤ (x : ℝ) ^ (12 * j) := by
+        exact Real.rpow_le_rpow hbase hxpos (by positivity)
+      _ ≤ (x : ℝ) ^ (1 + ε) := by
+        apply Real.rpow_le_rpow_of_exponent_le hxpos
+        have hj' : (1 : ℝ) ≤ (j : ℝ) := by
+          exact_mod_cast (show 1 ≤ j by omega)
+        have h12 : (12 : ℝ) * (j : ℝ) ≤ 1 + ε := by
+          have h12j : (12 : ℝ) * (j : ℝ) ≤ 12 * (j : ℝ) := by norm_num
+          nlinarith [show (0 : ℝ) ≤ (j : ℝ) by positivity]
+        exact h12
+  exact (not_le_of_gt (lt_of_lt_of_le (by
+    have h12j : (0 : ℝ) < (12 : ℝ) * (j : ℝ) := by
+      have hj' : (0 : ℝ) < (j : ℝ) := by
+        exact_mod_cast (show 0 < j by omega)
+      positivity
+    exact h12j) hpow)) hx
+```

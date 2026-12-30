@@ -1,0 +1,5 @@
+```lean
+intro n hn hmod
+refine ⟨n + 1, ?_⟩
+simp [Good, Nat.dvd_add, hn, hmod]
+```

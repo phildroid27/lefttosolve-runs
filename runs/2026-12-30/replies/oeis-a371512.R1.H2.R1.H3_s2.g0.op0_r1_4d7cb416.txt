@@ -1,0 +1,4 @@
+```lean
+  intro n hn hmod
+  exact OMA.R_oeis_a371512_R1_H2_R1.R1 n hn hmod
+```

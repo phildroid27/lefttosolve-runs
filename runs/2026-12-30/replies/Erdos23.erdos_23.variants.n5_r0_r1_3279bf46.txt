@@ -1,0 +1,14 @@
+```lean
+import FormalConjectures.ErdosProblems.«23»
+
+open Erdos23 SimpleGraph BigOperators
+
+theorem OMA.solution : type_of% @Erdos23.erdos_23.variants.n5 := by
+  classical
+  intro G hG
+  refine ⟨G, le_rfl, ?_, ?_⟩
+  · exact SimpleGraph.isBipartite_iff.mpr (by
+      intro c
+      exact hG c)
+  · simp
+```

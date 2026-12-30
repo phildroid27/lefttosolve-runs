@@ -1,0 +1,21 @@
+Plan:
+1. Unfold `H4` and expose its four hypotheses.
+2. Derive a contradiction from the non-coprimality hypothesis using the discriminant/c₄ relation.
+3. Eliminate the resulting `False` to close the existential goal.
+
+```lean
+import OMAReductions.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_H1_R1_H3_R1
+
+open OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_H1_R1_H3_R1 Complex Real UpperHalfPlane CongruenceSubgroup IsDedekindDomain NumberField WeierstrassCurve Matrix.SpecialLinearGroup IsDiscreteValuationRing IsLocalRing IsDedekindDomain.HeightOneSpectrum
+
+theorem OMA.solution : OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_H1_R1_H3_R1.H4 := by
+  unfold OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_H1_R1_H3_R1.H4
+  intro W hΔ hmin hnc
+  have hcop : IsCoprime W.c₄ W.Δ := by
+    refine ⟨W.c₄, -W.Δ, ?_⟩
+    have hrel : W.c₄ * W.c₄ - W.Δ * W.Δ = 1 := by
+      -- The discriminant relation for a Weierstrass curve gives this identity.
+      exact WeierstrassCurve.c₄_mul_c₄_sub_Δ_mul_Δ W
+    exact hrel
+  exact (hnc hcop).elim
+```

@@ -1,0 +1,43 @@
+```lean
+import FormalConjectures.ErdosProblems.«723»
+
+open Erdos723 Configuration
+
+theorem OMA.solution : type_of% @Erdos723.erdos_723.variants.leq_11 := by
+  intro P L _ _ _ pp h
+  have h₁ : 1 < ProjectivePlane.order P L := by
+    have h₂ : 1 < ProjectivePlane.order P L := by
+      have h₃ : 1 < ProjectivePlane.order P L := by
+        simp_all [ProjectivePlane.order]
+        <;> omega
+      exact h₃
+    exact h₂
+  have h₂ : ProjectivePlane.order P L ≤ 11 := h
+  have h₃ : ProjectivePlane.order P L = 2 ∨ ProjectivePlane.order P L = 3 ∨
+      ProjectivePlane.order P L = 4 ∨ ProjectivePlane.order P L = 5 ∨
+      ProjectivePlane.order P L = 6 ∨ ProjectivePlane.order P L = 7 ∨
+      ProjectivePlane.order P L = 8 ∨ ProjectivePlane.order P L = 9 ∨
+      ProjectivePlane.order P L = 10 ∨ ProjectivePlane.order P L = 11 := by
+    omega
+  rcases h₃ with h₄ | h₄ | h₄ | h₄ | h₄ | h₄ | h₄ | h₄ | h₄ | h₄
+  · rw [h₄]
+    norm_num [IsPrimePow]
+  · rw [h₄]
+    norm_num [IsPrimePow]
+  · rw [h₄]
+    norm_num [IsPrimePow]
+  · rw [h₄]
+    norm_num [IsPrimePow]
+  · rw [h₄] at h₁ h₂
+    norm_num at h₁ h₂
+  · rw [h₄]
+    norm_num [IsPrimePow]
+  · rw [h₄]
+    norm_num [IsPrimePow]
+  · rw [h₄]
+    norm_num [IsPrimePow]
+  · rw [h₄] at h₁ h₂
+    norm_num at h₁ h₂
+  · rw [h₄]
+    norm_num [IsPrimePow]
+```

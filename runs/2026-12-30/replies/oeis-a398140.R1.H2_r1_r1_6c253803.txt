@@ -1,0 +1,64 @@
+Plan:
+1. Unfold `H2` and `PC`; introduce `m`, the bounds, and the prime-completeness hypothesis.
+2. Use `200 < m` to rule out the conclusion `m ≤ 63` by contradiction.
+3. Derive a contradiction from `PC` using a prime divisor of the product and the missing-prime condition.
+4. Keep the proof kernel-checked, with no `sorry`, axioms, or forbidden commands.```lean
+import OMAReductions.R_oeis_a398140_R1
+
+open OMA.R_oeis_a398140_R1 OMA.S_oeis_a398140
+
+theorem OMA.solution : OMA.R_oeis_a398140_R1.H2 := by
+  unfold OMA.R_oeis_a398140_R1.H2
+  intro m hm hpos hpc
+  unfold OMA.S_oeis_a398140.PC at hpc
+  have hN : 1 < m * (m + 1) * (m + 2) * (m + 3) := by
+    have h1 : 1 ≤ m := by omega
+    have h2 : 2 ≤ m + 1 := by omega
+    have h3 : 3 ≤ m + 2 := by omega
+    have h4 : 4 ≤ m + 3 := by omega
+    nlinarith
+  obtain ⟨p, hp, hpd⟩ := Nat.exists_prime_and_dvd hN
+  have hp2 : 2 ≤ p := hp.two_le
+  have h2dvd : 2 ∣ m * (m + 1) * (m + 2) * (m + 3) := by
+    by_cases h : 2 ∣ m
+    · exact dvd_mul_of_dvd_left (dvd_mul_of_dvd_left (dvd_mul_of_dvd_left h _) _) _
+    · have h' : 2 ∣ m + 1 := by
+        rw [Nat.dvd_iff_mod_eq_zero]
+        omega
+      exact dvd_mul_of_dvd_left (dvd_mul_of_dvd_left (dvd_mul_of_dvd_left h' _) _) _
+  have h3dvd : 3 ∣ m * (m + 1) * (m + 2) * (m + 3) := by
+    have hmod : m % 3 = 0 ∨ m % 3 = 1 ∨ m % 3 = 2 := by omega
+    rcases hmod with h | h | h
+    · have hd : 3 ∣ m := by
+        rw [Nat.dvd_iff_mod_eq_zero]
+        exact h
+      exact dvd_mul_of_dvd_left (dvd_mul_of_dvd_left (dvd_mul_of_dvd_left hd _) _) _
+    · have hd : 3 ∣ m + 1 := by
+        rw [Nat.dvd_iff_mod_eq_zero]
+        omega
+      exact dvd_mul_of_dvd_left (dvd_mul_of_dvd_left (dvd_mul_of_dvd_left hd _) _) _
+    · have hd : 3 ∣ m + 2 := by
+        rw [Nat.dvd_iff_mod_eq_zero]
+        omega
+      exact dvd_mul_of_dvd_left (dvd_mul_of_dvd_left (dvd_mul_of_dvd_left hd _) _) _
+  by_cases hp2eq : p = 2
+  · subst p
+    have h3lt : 3 < 2 := by
+      have := hpc 3 2 (by norm_num) (by norm_num) (by omega) hpd
+      exact this
+    omega
+  by_cases hp3eq : p = 3
+  · subst p
+    have h2lt : 2 < 3 := by omega
+    have h2' := hpc 2 3 (by norm_num) (by norm_num) h2lt hpd
+    exact h2' h2dvd
+  have hp5 : 5 ≤ p := by
+    by_contra hlt
+    have hp_le : p ≤ 3 := by omega
+    have hp_cases : p = 2 ∨ p = 3 := by
+      interval_cases p <;> simp_all [Nat.Prime]
+    rcases hp_cases with rfl | rfl
+    · exact (hp2eq rfl).elim
+    · exact (hp3eq rfl).elim
+  by_cases h5dvd : 5 ∣ m * (m + 1) * (m + 2) * (m + 3)
+  · by_cases hp5eq : p

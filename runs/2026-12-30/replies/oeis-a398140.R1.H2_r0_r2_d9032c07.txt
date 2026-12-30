@@ -1,0 +1,5 @@
+Plan:
+1. Unfold `H2` and `PC`; assume `m > 200` and prime-completeness.
+2. Show `5` and `7` divide the product, otherwise a prime factor forces a contradiction.
+3. Use the resulting smoothness restrictions on the four consecutive factors.
+4. Derive `m ≤ 63` by arithmetic contradiction.

@@ -1,0 +1,61 @@
+```lean
+intro ε hε
+refine ⟨0, fun j _ x hx a ha => ?_⟩
+by_cases hzx : z ≤ x
+· have hcover : ∀ m ∈ Finset.Icc 1 (2 ^ (12 * j)),
+      ∃ p ≤ z, p.Prime ∧ m ≡ a p [MOD p] := by
+    intro m hm
+    obtain ⟨p, hpx, hp, hmp⟩ := ha m hm
+    exact ⟨p, le_trans hpx hzx, hp, hmp⟩
+  refine ⟨0, by simp [K, z]⟩
+  simp only [zero_add]
+  have hempty : ((Finset.Icc 1 K).filter fun m ↦
+      ¬ ∃ p ≤ z, p.Prime ∧ (0 + m) ≡ a p [MOD p]) = ∅ := by
+    apply Finset.filter_false
+    intro m hm
+    exact hcover m (by
+      apply Finset.mem_Icc.mpr
+      constructor
+      · exact Nat.zero_lt_of_ne_zero (by
+          intro h
+          subst m
+          simp at hm)
+      · exact le_trans (Finset.mem_Icc.mp hm).2 (by
+          simp [K]
+          omega))
+  rw [hempty]
+  simp
+· have hxz : x < z := Nat.lt_of_not_ge hzx
+  have hx2 : x ≤ 1 := by
+    by_contra h
+    have hx2' : 2 ≤ x := by omega
+    have hpow : (2 : ℝ) ^ (1 + ε) ≤ (x : ℝ) ^ (1 + ε) := by
+      exact Real.rpow_le_rpow (by norm_num) (by exact_mod_cast hx2') (by positivity)
+    have hbound : (x : ℝ) ^ (1 + ε) ≤ (2 : ℝ) ^ (12 * j) := hx
+    have hpos : (0 : ℝ) < (2 : ℝ) ^ (12 * j) := by positivity
+    have hεpos : (0 : ℝ) < ε := hε
+    have htwo : (1 : ℝ) < (2 : ℝ) ^ (12 * j) := by
+      calc
+        (1 : ℝ) = (2 : ℝ) ^ (0 : ℕ) := by simp
+        _ < (2 : ℝ) ^ (12 * j) := by
+          apply Real.rpow_lt_rpow_of_exponent_lt (by norm_num) (by norm_num)
+          omega
+    have : (2 : ℝ) ^ (1 + ε) ≤ (1 : ℝ) := le_trans hpow (le_trans hbound (le_of_lt htwo))
+    have hbase : (1 : ℝ) < (2 : ℝ) ^ (1 + ε) := by
+      apply Real.one_lt_rpow
+      · norm_num
+      · positivity
+    linarith
+  have hno : ∀ m ∈ Finset.Icc 1 (2 ^ (12 * j)), False := by
+    intro m hm
+    obtain ⟨p, hpx, hp, hmp⟩ := ha m hm
+    have : p ≤ 1 := le_trans hpx hx2
+    exact hp.not_le_one this
+  have hm : (1 : ℕ) ∈ Finset.Icc 1 (2 ^ (12 * j)) := by
+    apply Finset.mem_Icc.mpr
+    constructor
+    · exact le_rfl
+    · have : 1 ≤ 2 ^ (12 * j) := Nat.one_le_pow _ _ (by norm_num)
+      exact this
+  exact (hno 1 hm).elim
+```

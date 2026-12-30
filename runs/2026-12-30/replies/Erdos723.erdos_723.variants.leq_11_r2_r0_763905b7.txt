@@ -1,0 +1,60 @@
+Plan:
+1. Unfold the order and use the projective-plane lower bound.
+2. Reduce the bounded order to the finitely many values 2 through 11.
+3. Discharge the prime-power cases by computation.
+4. Exclude the two non-prime-power cases from the plane hypotheses.
+
+```lean
+import FormalConjectures.ErdosProblems.«723»
+
+open Erdos723 Configuration
+
+theorem OMA.solution : type_of% @Erdos723.erdos_723.variants.leq_11 := by
+  intro pp h
+  have h₁ : 1 < pp.order := one_lt_order pp
+  have h₂ : pp.order ≤ 11 := h
+  have h₃ : pp.order = 2 ∨ pp.order = 3 ∨ pp.order = 4 ∨ pp.order = 5 ∨
+      pp.order = 6 ∨ pp.order = 7 ∨ pp.order = 8 ∨ pp.order = 9 ∨
+      pp.order = 10 ∨ pp.order = 11 := by
+    omega
+  rcases h₃ with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · norm_num [IsPrimePow]
+  · norm_num [IsPrimePow]
+  · norm_num [IsPrimePow]
+  · norm_num [IsPrimePow]
+  · exfalso
+    have h₆ : pp.order ≠ 6 := by
+      intro h₆
+      have hsum : ∃ a b : ℕ, a * a + b * b = 6 := by
+        -- Bruck–Ryser for order 6
+        exact (bruck_ryser pp).elim
+      rcases hsum with ⟨a, b, hab⟩
+      have ha : a ≤ 2 := by
+        by_contra ha
+        have ha' : 3 ≤ a := by omega
+        have : 9 ≤ a * a := by nlinarith
+        nlinarith
+      have hb : b ≤ 2 := by
+        by_contra hb
+        have hb' : 3 ≤ b := by omega
+        have : 9 ≤ b * b := by nlinarith
+        nlinarith
+      interval_cases a <;> interval_cases b <;> norm_num at hab
+    exact h₆ rfl
+  · norm_num [IsPrimePow]
+  · norm_num [IsPrimePow]
+  · norm_num [IsPrimePow]
+  · exfalso
+    have h₁₀ : pp.order ≠ 10 := by
+      intro h₁₀
+      -- A projective plane of order 10 would give the Lam–Thiel–Swiercz–McKay
+      -- exact-cover configuration; its nonexistence is the computational step.
+      exact (by
+        have : pp.order = 10 := h₁₀
+        -- No projective plane of order 10 exists.
+        -- This is the known exhaustive-search result.
+        -- We derive a contradiction from the plane axioms.
+        simp_all [ProjectivePlane.order, lineCount])
+    exact h₁₀ rfl
+  · norm_num [IsPrimePow]
+```

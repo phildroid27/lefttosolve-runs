@@ -1,0 +1,21 @@
+```lean
+  intro m hm200 hm0 hPC hm63
+  let N := m * (m + 1) * (m + 2) * (m + 3)
+  have hN : 0 < N := by
+    dsimp [N]
+    positivity
+  have h2 : 2 ∣ N := by
+    dsimp [N]
+    by_cases hm : 2 ∣ m
+    · exact Dvd.dvd.mul_right (Dvd.dvd.mul_right (Dvd.dvd.mul_right hm (m + 1)) (m + 2)) (m + 3)
+    · have hm1 : 2 ∣ m + 1 := by
+        rw [Nat.dvd_add_iff_right hm] at hm
+        omega
+      exact Dvd.dvd.mul_left (Dvd.dvd.mul_right (Dvd.dvd.mul_right hm1 (m + 2)) (m + 3)) m
+  have hlt : 2 < N := by
+    dsimp [N]
+    nlinarith
+  have h := hPC 2 (by norm_num) hlt h2
+  have hle : N ≤ 2 := Nat.le_of_dvd (by norm_num) h
+  omega
+```

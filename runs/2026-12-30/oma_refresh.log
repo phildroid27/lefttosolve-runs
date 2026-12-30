@@ -1,0 +1,17 @@
+00:00:49 updated: oma-check f654c3d34 -> 37fbe839f (hourly, 48s)
+01:00:28 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected flush after ref listing
+01:00:28 WARNING: failed: fetch failed and origin/main == HEAD 37fbe839f (hourly, 26s)
+02:00:57 updated: oma-check 37fbe839f -> 401127a21 (hourly, 56s)
+03:00:11 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected flush after ref listing
+03:00:11 WARNING: failed: fetch failed and origin/main == HEAD 401127a21 (hourly, 9s)
+04:00:11 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected flush after ref listing
+04:00:11 WARNING: failed: fetch failed and origin/main == HEAD 401127a21 (hourly, 9s)
+05:01:36 WARNING: blob backfill attempt 1 rc=128, missing=2450: Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds fatal: protocol error: bad pack header fatal: could not fetch 30dfd8a90b4ce8a231bf2ebb63e240271ea4b3fd from promisor remote
+05:02:44 WARNING: blob backfill attempt 2 rc=128, missing=2450: Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds fatal: protocol error: bad pack header fatal: could not fetch 30dfd8a90b4ce8a231bf2ebb63e240271ea4b3fd from promisor remote
+05:04:11 updated: oma-check 401127a21 -> c4be0afb3 (hourly, 249s)
+06:00:11 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected flush after ref listing
+06:00:11 WARNING: failed: fetch failed and origin/main == HEAD c4be0afb3 (hourly, 9s)
+07:01:22 updated: oma-check c4be0afb3 -> 51a5bfd44 (hourly, 80s)
+08:00:44 updated: oma-check 51a5bfd44 -> 76b726561 (hourly, 43s)
+09:00:10 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected flush after ref listing
+09:00:10 WARNING: failed: fetch failed and origin/main == HEAD 76b726561 (hourly, 9s)

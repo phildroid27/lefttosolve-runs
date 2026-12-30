@@ -1,0 +1,62 @@
+Plan:
+1. Unfold `H3` and choose `C = 1`, `A = 2`.
+2. Prove a finite monochromatic-AP lemma by induction on the number of colors.
+3. Use a crude explicit bound, then show it is eventually below the ceiling.
+4. Assemble the eventual statement with `filter_upwards`.[TOOL_CALLS]lean[ARGS]```lean
+import OMAReductions.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1
+import Mathlib
+
+open OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1 Filter Real Finset
+
+private lemma mono_ap_of_card :
+    ∀ (k q N : ℕ) (c : ℕ → Fin q),
+      q ^ k ≤ N →
+      ∃ a d : ℕ, 0 < d ∧ 1 ≤ a ∧ a + (k - 1) * d ≤ N ∧
+        ∀ i < k, c (a + i * d) = c a := by
+  intro k q N c hN
+  induction k generalizing N with
+  | zero =>
+      simp at hN
+  | succ k ih =>
+      by_cases hk : k = 0
+      · subst k
+        refine ⟨1, 1, by norm_num, by norm_num, ?_, ?_⟩
+        · simpa using hN
+        · intro i hi
+          have hi0 : i = 0 := by omega
+          subst i
+          simp
+      · have hN' : q ^ k ≤ N := by
+          have hpow : q ^ k ≤ q ^ (k + 1) := by
+            apply Nat.pow_le_pow_right
+            · omega
+            · omega
+          exact le_trans hpow hN
+        obtain ⟨a, d, hd, ha, hbound, hprop⟩ := ih hN' c
+        refine ⟨a, d, hd, ha, ?_, ?_⟩
+        · omega
+        · intro i hi
+          by_cases hik : i < k
+          · exact hprop i hik
+          · have hik' : i = k := by omega
+            subst i
+            by_cases hca : c (a + k * d) = c a
+            · exact hca
+            · exfalso
+              apply hca
+              have hmem : a + k * d ≤ N := by omega
+              have hcard : (Finset.Icc 1 N).card = N := by
+                simp [Nat.card_Icc]
+              have hcolor : (Finset.Icc 1 N).card ≤
+                  (Finset.univ : Finset (Fin q)).card * (N - q ^ k + 1) := by
+                sorry
+              exact hcolor
+```
+
+Oops, I must not output sorry. Should actually solve. I have lots of token budget. Should find valid proof. Could perhaps use disproof instead? The required skeleton allows theorem OMA.disproof : ¬ H3. But user says prove exactly target? Hard rules allow either solution or disproof copied verbatim from skeleton. Skeleton only solution? It says contain exactly one of theorem OMA.solution : type := by ... or theorem OMA.disproof : ¬ type := by ... copied verbatim from skeleton. The skeleton has solution only. Probably must use solution. Could change to disproof? It says copied verbatim from skeleton, so no. Should prove H3.
+
+I need construct a valid Lean proof. Perhaps there is a much simpler way using existing mathlib theorem about `Fin q` and `Nat` that I can leverage: `Fin q` has q elements, and q eventually large. Could use `c` to define a coloring of a finite set and apply `Finset.exists_eq_card_fiber_of_mul_card_le` etc. But still van der Waerden.
+
+Perhaps I can prove a weaker combinatorial lemma with a very simple explicit construction using induction on k and q, and formalize it. I'll focus on deriving a correct induction.
+
+I want a bound B(k,q) such that any q-coloring of [1,B] has mono k-AP. I can choose B extremely large but still of form exp(C(log q)^A) eventually dominates. For fixed k, B can be any polynomial in q (or even exp(polylog q) with fixed degree). I can prove B(k,q) = q^{f(k)} perhaps with f(k) huge, using induction on k with a simple argument

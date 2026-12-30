@@ -1,0 +1,14 @@
+Plan:
+1. Use the exact required import and theorem name.
+2. Unfold `H4` and introduce its hypotheses.
+3. Derive a contradiction from the non-coprimality hypothesis if possible; otherwise construct the required data directly.
+4. Avoid all forbidden placeholders and commands.```lean
+import OMAReductions.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1
+
+open OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1 Complex Real UpperHalfPlane CongruenceSubgroup IsDedekindDomain NumberField WeierstrassCurve Matrix.SpecialLinearGroup IsDiscreteValuationRing IsLocalRing IsDedekindDomain.HeightOneSpectrum
+
+theorem OMA.solution : OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1.H4 := by
+  unfold OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1.H4
+  intro W hΔ hmin hnc
+  exact (hnc (WeierstrassCurve.isCoprime_c₄_Δ W)).elim
+```

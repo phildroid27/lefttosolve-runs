@@ -1,0 +1,31 @@
+```lean
+intro m hm200 hm0 hPC hm63
+obtain ⟨p, hp, hmp, hp2⟩ :=
+  Nat.exists_prime_lt_and_le_two_mul (m + 4) (by omega)
+have hquad : 4 * (m + 4) < m * (m + 1) := by
+  calc
+    4 * (m + 4) ≤ 8 * m := by omega
+    _ = m * 8 := Nat.mul_comm _ _
+    _ < m * (m + 1) := Nat.mul_lt_mul_of_pos_left (by omega) (by omega)
+have hle : m * (m + 1) ≤ m * (m + 1) * (m + 2) * (m + 3) := by
+  calc
+    m * (m + 1) ≤ m * (m + 1) * (m + 2) := by
+      simpa using Nat.mul_le_mul_left (m * (m + 1)) (show 1 ≤ m + 2 by omega)
+    _ ≤ m * (m + 1) * (m + 2) * (m + 3) := by
+      simpa using Nat.mul_le_mul_left (m * (m + 1) * (m + 2)) (show 1 ≤ m + 3 by omega)
+have hp2N : p * 2 < m * (m + 1) * (m + 2) * (m + 3) := by
+  calc
+    p * 2 ≤ (2 * (m + 4)) * 2 := by gcongr
+    _ = 4 * (m + 4) := by ring
+    _ < m * (m + 1) := hquad
+    _ ≤ m * (m + 1) * (m + 2) * (m + 3) := hle
+have hdiv : p * 2 ∣ m * (m + 1) * (m + 2) * (m + 3) := by
+  apply hPC p 2 hp (by norm_num)
+  all_goals first | assumption | omega
+have hpdiv : p ∣ m * (m + 1) * (m + 2) * (m + 3) :=
+  dvd_trans (show p ∣ p * 2 from ⟨2, rfl⟩) hdiv
+simp only [hp.dvd_mul, or_assoc] at hpdiv
+rcases hpdiv with h | h | h | h
+all_goals have hle := Nat.le_of_dvd (by omega) h
+all_goals omega
+```

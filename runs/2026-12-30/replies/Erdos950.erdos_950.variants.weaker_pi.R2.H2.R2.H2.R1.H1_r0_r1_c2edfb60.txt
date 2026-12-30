@@ -1,0 +1,60 @@
+Plan:
+1. Prove a successor formula for `Nat.primeCounting` using filtered finite ranges.
+2. For large prime `x`, show `x - 1` and `x - 3` are nonprime by parity.
+3. Take `y = x - 3`; then `π x = π y` and `π (x - y) = π 3 = 1`.
+4. Conclude the strict inequality by `omega`.
+
+```lean
+import OMAReductions.R_Erdos950_erdos_950_variants_weaker_pi_R2_H2_R2_H2_R1
+
+open OMA.R_Erdos950_erdos_950_variants_weaker_pi_R2_H2_R2_H2_R1 Filter
+
+lemma erdos950_primeCounting_succ (n : ℕ) :
+    Nat.primeCounting (n + 1) =
+      Nat.primeCounting n + if n.Prime then 1 else 0 := by
+  classical
+  change ((Finset.range (n + 1)).filter Nat.Prime).card =
+    ((Finset.range n).filter Nat.Prime).card + if n.Prime then 1 else 0
+  rw [Finset.range_succ]
+  by_cases hn : n.Prime
+  · simp [hn, Finset.filter_insert, add_comm]
+  · simp [hn, Finset.filter_insert]
+
+lemma erdos950_not_prime_of_even {n : ℕ} (hn : 2 < n)
+    (hmod : n % 2 = 0) : ¬n.Prime := by
+  intro h
+  have hdvd : 2 ∣ n := Nat.dvd_iff_mod_eq_zero.mpr hmod
+  rcases (Nat.dvd_prime h).mp hdvd with h1 | h2
+  · omega
+  · omega
+
+theorem OMA.solution : OMA.R_Erdos950_erdos_950_variants_weaker_pi_R2_H2_R2_H2_R1.H1 := by
+  intro j hj hj2
+  filter_upwards [eventually_gt_atTop 5] with x hx
+  intro hxp hxnp h
+  have hx2 : x ≠ 2 := by omega
+  have hodd : Odd x := hxp.odd_of_ne_two hx2
+  have hmod : x % 2 = 1 := Nat.odd_iff.mp hodd
+  have hpred1 : ¬(x - 1).Prime := by
+    apply erdos950_not_prime_of_even (by omega)
+    omega
+  have hpred3 : ¬(x - 3).Prime := by
+    apply erdos950_not_prime_of_even (by omega)
+    omega
+  have h32 : Nat.primeCounting (x - 2) = Nat.primeCounting (x - 3) := by
+    rw [show x - 2 = (x - 3) + 1 by omega, erdos950_primeCounting_succ]
+    simp [hpred3]
+  have h21 : Nat.primeCounting (x - 1) = Nat.primeCounting (x - 2) := by
+    rw [show x - 1 = (x - 2) + 1 by omega, erdos950_primeCounting_succ]
+    simp [hxnp]
+  have hx1 : Nat.primeCounting x = Nat.primeCounting (x - 1) := by
+    rw [show x = (x - 1) + 1 by omega, erdos950_primeCounting_succ]
+    simp [hpred1]
+  have hxy : Nat.primeCounting x = Nat.primeCounting (x - 3) := by
+    rw [hx1, h21, h32]
+  have hpi3 : Nat.primeCounting 3 = 1 := by decide
+  refine ⟨x - 3, by omega, ?_⟩
+  have hsub : x - (x - 3) = 3 := by omega
+  rw [hsub, hpi3, hxy]
+  omega
+```

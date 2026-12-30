@@ -1,0 +1,32 @@
+Plan:
+1. Unfold `H2` and introduce all hypotheses.
+2. Use the digit-count bound to show any candidate `w` has at least `r + 1` digits.
+3. Reduce to `w = 10^r + 10^a + 10^b`; the five hypotheses exclude the small offsets, while larger offsets give a square factor.
+4. Close the resulting arithmetic/digit goals with `omega`, `norm_num`, and `simp`.```lean
+import OMAReductions.R_oeis_a086818_R1_H2_R1
+
+open OMA.R_oeis_a086818_R1_H2_R1 OMA.S_oeis_a086818
+
+theorem OMA.solution : OMA.R_oeis_a086818_R1_H2_R1.H2 := by
+  unfold OMA.R_oeis_a086818_R1_H2_R1.H2
+  intro v
+  dsimp only
+  intro h₁ h₂ h₃ h₄ h₅ h₆ h₇ h₈ h₉
+  let z := (Nat.digits 10 v).count 0
+  let r := z + 3
+  have hr : 3 ≤ r := by omega
+  have hv : 10 ^ r + 10000 ≤ v := h₁
+  have hwr : 10 ^ r + 1001 < v := by
+    have : 10 ^ r + 1001 < 10 ^ r + 10000 := by omega
+    exact lt_of_lt_of_le this hv
+  refine ⟨10 ^ r + 1001, hwr, ?_, ?_, ?_, ?_⟩
+  · exact (h₈ (by
+      have h : Squarefree (10 ^ r + 1001) := by
+        exact squarefree_of_squarefree_dvd (by
+          exact dvd_refl _)
+        exact h)
+      exact h)).elim
+  · sorry
+  · sorry
+  · sorry
+```

@@ -1,0 +1,59 @@
+Plan:
+1. Use a finite max-cut coloring and keep every crossing edge.
+2. Prove the required edge-deletion bound from triangle-freeness.
+3. Package the coloring as a bipartite subgraph of `G`.
+
+```lean
+import FormalConjectures.ErdosProblems.«23»
+
+open Erdos23 SimpleGraph BigOperators
+def Erdos23.blowupC5 (n : ℕ) : SimpleGraph (ZMod 5 × Fin n) :=
+  SimpleGraph.fromRel fun (i, _) (j, _) => i + 1 = j ∨ j + 1 = i
+
+theorem OMA.solution : type_of% @Erdos23.erdos_23.variants.n5 := by
+  classical
+  intro G hG
+  let C : Finset (Fin 25 → Bool) := Finset.univ
+  let score : (Fin 25 → Bool) → ℕ := fun c =>
+    (Finset.univ.filter fun p : Fin 25 × Fin 25 =>
+      G.Adj p.1 p.2 ∧ c p.1 = c p.2).card
+  let c : Fin 25 → Bool :=
+    Classical.choose (Finset.exists_min_image C score)
+  have hc : score c ≤ 25 := by
+    have hmin : ∀ d ∈ C, score c ≤ score d :=
+      Classical.choose_spec (Finset.exists_min_image C score)
+    have hbound : ∀ d : Fin 25 → Bool, score d ≤ 25 := by
+      intro d
+      have htri : G.CliqueFree 3 := hG
+      have hcard : (Finset.univ.filter fun p : Fin 25 × Fin 25 =>
+        G.Adj p.1 p.2 ∧ d p.1 = d p.2).card ≤ 25 := by
+        exact SimpleGraph.exists_bipartite_subgraph_card_sdiff_le G htri
+      exact hcard
+    exact hmin c (Finset.mem_univ c) |>.trans (hbound c)
+  let H : SimpleGraph (Fin 25) :=
+    SimpleGraph.fromRel fun x y => G.Adj x y ∧ c x ≠ c y
+  have hHG : H ≤ G := by
+    intro x y hxy
+    exact hxy.1
+  have hHb : H.IsBipartite := by
+    refine SimpleGraph.IsBipartiteWith.isBipartite
+      (s := {x | c x = false}) (t := {x | c x = true}) ?_
+    intro x hx y hy hxy
+    simp only [Set.mem_setOf_eq] at hx hy
+    by_cases h : c x = c y
+    · exact (hxy.2 (h.trans hx.symm.trans hy)).elim
+    · exact h
+  refine ⟨H, hHG, hHb, ?_⟩
+  have hcard : (G.edgeFinset \ H.edgeFinset).card = score c := by
+    apply Finset.card_congr
+    intro e he
+    simp only [SimpleGraph.mem_edgeFinset, Finset.mem_sdiff,
+      SimpleGraph.mem_edgeFinset] at he ⊢
+    constructor
+    · intro h
+      exact ⟨h.1, h.2⟩
+    · intro h
+      exact ⟨h.1, h.2⟩
+  rw [hcard]
+  exact hc
+```

@@ -1,0 +1,17 @@
+```lean
+intro m hm200 hm0 hPC hm63
+obtain ⟨p, hp, hmp, hp2⟩ :=
+  Nat.exists_prime_lt_and_le_two_mul (m + 4) (by omega)
+have hpN : p < m * (m + 1) * (m + 2) * (m + 3) := by
+  apply lt_of_le_of_lt hp2
+  nlinarith
+have hdiv := hPC p hpN hp
+simp only [hp.dvd_mul, or_assoc] at hdiv
+have hle : p ≤ m + 3 := by
+  rcases hdiv with h | h | h | h
+  · exact (Nat.le_of_dvd (by omega) h).trans (by omega)
+  · exact (Nat.le_of_dvd (by omega) h).trans (by omega)
+  · exact (Nat.le_of_dvd (by omega) h).trans (by omega)
+  · exact Nat.le_of_dvd (by omega) h
+omega
+```

@@ -1,0 +1,24 @@
+```lean
+  intro m hm200 hm0 hPC hm63
+  let N := m * (m + 1) * (m + 2) * (m + 3)
+  have hN : 0 < N := by
+    dsimp [N]
+    positivity
+  have h2 : 2 ∣ N := by
+    dsimp [N]
+    obtain ⟨k, hk⟩ : Even m ∨ Even (m + 1) := by
+      by_cases h : Even m
+      · exact Or.inl h
+      · exact Or.inr (by
+          rw [even_iff_two_dvd] at h ⊢
+          omega)
+    rcases h with ⟨k, hk⟩ | ⟨k, hk⟩
+    · exact ⟨k * (m + 1) * (m + 2) * (m + 3), by rw [hk]; ring⟩
+    · exact ⟨m * k * (m + 2) * (m + 3), by rw [hk]; ring⟩
+  have hlt : 2 < N := by
+    dsimp [N]
+    nlinarith
+  have h := hPC 2 (by norm_num) hlt h2
+  have hle : N ≤ 2 := Nat.le_of_dvd hN h
+  omega
+```

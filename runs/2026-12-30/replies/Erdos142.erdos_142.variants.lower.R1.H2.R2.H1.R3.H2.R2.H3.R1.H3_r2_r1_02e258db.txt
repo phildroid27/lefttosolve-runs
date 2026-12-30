@@ -1,0 +1,5 @@
+Plan:
+1. Unfold `H3` and choose `C = 1`, `A = 2`.
+2. Use a finite pigeonhole lemma to obtain a monochromatic arithmetic progression once the interval is large enough.
+3. Show eventually `q ^ k ≤ ⌈exp ((log q) ^ 2)⌉₊`.
+4. Convert the resulting bounds into membership in `Finset.Icc`.

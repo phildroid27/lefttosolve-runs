@@ -1,0 +1,6 @@
+```lean
+  intro n
+  exact fun _ _ _ _ _ => by
+    simp only [Set.encard_le_coe_iff] at *
+    exact Set.encard_le_coe_iff.mp (by simp)
+```

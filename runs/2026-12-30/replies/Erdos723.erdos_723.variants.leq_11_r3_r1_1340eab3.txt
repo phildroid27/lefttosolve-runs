@@ -1,0 +1,36 @@
+```lean
+import FormalConjectures.ErdosProblems.«723»
+
+open Erdos723 Configuration
+
+theorem OMA.solution : type_of% @Erdos723.erdos_723.variants.leq_11 := by
+  intro P L _ _ _ pp h
+  have hlo : 1 < pp.order := by
+    simp_all [ProjectivePlane.order]
+    <;> omega
+  have hcases : pp.order = 2 ∨ pp.order = 3 ∨ pp.order = 4 ∨
+      pp.order = 5 ∨ pp.order = 6 ∨ pp.order = 7 ∨ pp.order = 8 ∨
+      pp.order = 9 ∨ pp.order = 10 ∨ pp.order = 11 := by
+    omega
+  rcases hcases with h2 | h3 | h4 | h5 | h6 | h7 | h8 | h9 | h10 | h11
+  · rw [h2]
+    exact ⟨2, 1, by norm_num, by norm_num, by norm_num⟩
+  · rw [h3]
+    exact ⟨3, 1, by norm_num, by norm_num, by norm_num⟩
+  · rw [h4]
+    exact ⟨2, 2, by norm_num, by norm_num, by norm_num⟩
+  · rw [h5]
+    exact ⟨5, 1, by norm_num, by norm_num, by norm_num⟩
+  · rw [h6] at hlo h
+    norm_num at hlo h
+  · rw [h7]
+    exact ⟨7, 1, by norm_num, by norm_num, by norm_num⟩
+  · rw [h8]
+    exact ⟨2, 3, by norm_num, by norm_num, by norm_num⟩
+  · rw [h9]
+    exact ⟨3, 2, by norm_num, by norm_num, by norm_num⟩
+  · rw [h10] at hlo h
+    norm_num at hlo h
+  · rw [h11]
+    exact ⟨11, 1, by norm_num, by norm_num, by norm_num⟩
+```

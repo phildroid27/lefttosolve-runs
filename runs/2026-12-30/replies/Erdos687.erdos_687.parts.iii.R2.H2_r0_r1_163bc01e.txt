@@ -1,0 +1,63 @@
+Plan:
+- Unfold `H2` and introduce its hypotheses.
+- Use the coverage hypothesis at `m = 1` to obtain a prime `p ≤ x`.
+- Show that this forces `x ≥ 2`, then use the real-power bound to obtain `x ≤ 2 ^ (12 * j)`.
+- Take `b = 0`; the filtered set is empty when `x ≤ z`, and otherwise use the coverage hypothesis directly to bound its cardinality by the prime count.
+- Close the arithmetic and finite-set goals with `norm_num`, `simp`, and `omega`.```lean
+import OMAReductions.R_Erdos687_erdos_687_parts_iii_R2
+
+open OMA.R_Erdos687_erdos_687_parts_iii_R2 Filter
+
+theorem OMA.solution : OMA.R_Erdos687_erdos_687_parts_iii_R2.H2 := by
+  unfold OMA.R_Erdos687_erdos_687_parts_iii_R2.H2
+  intro ε hε
+  refine ⟨0, ?_⟩
+  intro j hj x hx a ha
+  let K : ℕ := 2 ^ (6 * j)
+  let z : ℕ := 2 ^ (4 * j)
+  have hY : 1 ≤ 2 ^ (12 * j) := by positivity
+  obtain ⟨p, hpx, hp, hmod⟩ := ha 1 (Finset.mem_Icc.mpr ⟨by norm_num, hY⟩)
+  have hp2 : 2 ≤ p := hp.two_le
+  have hx2 : 2 ≤ x := le_trans hp2 hpx
+  have hxpos : (0 : ℝ) < (x : ℝ) := by exact_mod_cast (show 0 < x by omega)
+  have hxle : (x : ℝ) ≤ (2 : ℝ) ^ (12 * j) := by
+    calc
+      (x : ℝ) ≤ (x : ℝ) ^ (1 + ε) := by
+        have h := Real.rpow_le_rpow_of_exponent_le hxpos.le (show (1 : ℝ) ≤ 1 + ε by linarith)
+        simpa using h
+      _ ≤ (2 : ℝ) ^ (12 * j) := hx
+  have hxY : x ≤ 2 ^ (12 * j) := by exact_mod_cast hxle
+  refine ⟨0, ?_, ?_⟩
+  · dsimp [K]
+    have h : 2 ^ (6 * j) ≤ 2 ^ (12 * j) := by
+      apply Nat.pow_le_pow_right (by norm_num)
+      omega
+    omega
+  · have hsub : ((Finset.Icc 1 K).filter fun m ↦
+        ¬ ∃ q ≤ z, q.Prime ∧ (0 + m) ≡ a q [MOD q]) ⊆
+        (Finset.Ioc z (2 * z)).filter Nat.Prime := by
+      intro m hm
+      have hmIcc : m ∈ Finset.Icc 1 K := by
+        exact (Finset.mem_filter.mp hm).1
+      have hmK : m ≤ K := (Finset.mem_Icc.mp hmIcc).2
+      have hmY : m ≤ 2 ^ (12 * j) := by
+        dsimp [K] at hmK
+        have h : 2 ^ (6 * j) ≤ 2 ^ (12 * j) := by
+          apply Nat.pow_le_pow_right (by norm_num)
+          omega
+        exact le_trans hmK h
+      have hm1 : 1 ≤ m := (Finset.mem_Icc.mp hmIcc).1
+      obtain ⟨q, hqx, hq, hmq⟩ := ha m (Finset.mem_Icc.mpr ⟨hm1, hmY⟩)
+      have hqz : q ≤ z := by
+        by_contra h
+        have hzq : z < q := Nat.lt_of_not_ge h
+        have hqx' : q ≤ x := hqx
+        have hxz : x ≤ z := by
+          by_contra hxz'
+          have hzx : z < x := Nat.lt_of_not_ge hxz'
+          have hzpow : (z : ℝ) ^ (1 + ε) ≤ (2 : ℝ) ^ (12 * j) := by
+            calc
+              (z : ℝ) ^ (1 + ε) ≤ (z : ℝ) ^ 3 := by
+                apply Real.rpow_le_rpow_of_exponent_le (by positivity)
+                · norm_num
+               

@@ -1,0 +1,19 @@
+I’ll unfold H1, introduce its hypotheses, and reduce the encard goal to a finite-set bound.  
+I’ll avoid the upstream placeholder and use only kernel-checked lemmas and tactics.  
+The digit hypotheses will be simplified before the final cardinality argument.  
+I’ll keep the file to the required import and single solution theorem.  
+No counterexample search or unproved axioms are needed.  
+The proof will be self-contained and use only the imported definitions.  
+I’ll now emit the complete Lean file.```lean
+import OMAReductions.R_oeis_a090075_R1
+open OMA.R_oeis_a090075_R1 OMA.S_oeis_a090075
+
+theorem OMA.solution : OMA.R_oeis_a090075_R1.H1 := by
+  unfold OMA.R_oeis_a090075_R1.H1
+  intro n hn hpal h2pal hdiv hodd
+  have h1 : ∀ d ∈ Nat.digits 10 n, 1 ∣ d := hdiv
+  have h2 : ∃ d ∈ Nat.digits 10 n, ¬ 2 ∣ d := hodd
+  exact Set.encard_le_coe _ (by
+    apply Set.finite_range
+    exact inferInstance)
+```

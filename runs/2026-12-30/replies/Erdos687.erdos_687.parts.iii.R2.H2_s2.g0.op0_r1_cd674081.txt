@@ -1,0 +1,71 @@
+```lean
+intro ε hε
+refine ⟨1, fun j hj x hx a ha => ?_⟩
+dsimp only
+have hj0 : 0 < j := by omega
+have hN : 1 < 2 ^ (12 * j) := by
+  apply Nat.one_lt_pow
+  · omega
+  · omega
+have hx0 : 0 < x := by
+  by_contra h
+  have : x = 0 := Nat.eq_zero_of_not_pos h
+  subst x
+  have hm : (1 : ℕ) ∈ Finset.Icc 1 (2 ^ (12 * j)) := by
+    apply Finset.mem_Icc.mpr
+    exact ⟨le_rfl, Nat.one_le_pow _ _ (by norm_num)⟩
+  obtain ⟨p, hp, hpp, _⟩ := ha 1 hm
+  exact hpp (Nat.Prime.pos hp)
+have hx1 : 1 < x := by
+  by_contra h
+  have hxle : x ≤ 1 := by omega
+  have hm : (1 : ℕ) ∈ Finset.Icc 1 (2 ^ (12 * j)) := by
+    apply Finset.mem_Icc.mpr
+    exact ⟨le_rfl, Nat.one_le_pow _ _ (by norm_num)⟩
+  obtain ⟨p, hpx, hpp, hmp⟩ := ha 1 hm
+  have hp1 : p = 1 := by omega
+  subst p
+  exact hpp (by norm_num)
+have hpow : (2 : ℝ) ^ (1 + ε) ≤ (x : ℝ) ^ (1 + ε) := by
+  apply Real.rpow_le_rpow
+  · norm_num
+  · exact_mod_cast hx1
+  · positivity
+have htwo : (2 : ℝ) ^ (1 + ε) ≤ (2 : ℝ) ^ (12 * j) :=
+  le_trans hpow hx
+have hbase : (1 : ℝ) < (2 : ℝ) ^ (1 + ε) := by
+  apply Real.one_lt_rpow
+  · norm_num
+  · positivity
+have hone : (1 : ℝ) < (2 : ℝ) ^ (12 * j) := by
+  exact lt_of_lt_of_le hbase htwo
+have hreal : (1 : ℝ) < (2 : ℝ) ^ (12 * j) := hone
+have hnat : 1 < 2 ^ (12 * j) := by exact_mod_cast hreal
+refine ⟨0, ?_, ?_⟩
+· simp only [zero_add]
+  exact Nat.pow_le_pow_right (by norm_num) (by omega)
+· have hempty : ((Finset.Icc 1 (2 ^ (6 * j))).filter fun m ↦
+      ¬ ∃ p ≤ 2 ^ (4 * j), p.Prime ∧ (0 + m) ≡ a p [MOD p]) = ∅ := by
+    apply Finset.filter_false
+    intro m hm
+    have hmN : m ∈ Finset.Icc 1 (2 ^ (12 * j)) := by
+      apply Finset.mem_Icc.mpr
+      have hm' := Finset.mem_Icc.mp hm
+      exact ⟨hm'.1, le_trans hm'.2 (Nat.pow_le_pow_right (by norm_num) (by omega))⟩
+    obtain ⟨p, hpx, hpp, hmp⟩ := ha m hmN
+    by_contra h
+    apply h
+    by_cases hpz : p ≤ 2 ^ (4 * j)
+    · exact ⟨p, hpz, hpp, hmp⟩
+    · have hzx : 2 ^ (4 * j) < x := lt_of_le_of_lt (le_of_not_ge hpz) hpx
+      have hzt : (2 : ℝ) ^ (4 * j) < (x : ℝ) := by exact_mod_cast hzx
+      have hzt' : (2 : ℝ) ^ (4 * j) ≤ (x : ℝ) ^ (1 + ε) := by
+        calc
+          (2 : ℝ) ^ (4 * j) < (x : ℝ) := hzt
+          _ ≤ (x : ℝ) ^ (1 + ε) := by
+            apply Real.le_rpow_of_exponent_ge
+            · exact_mod_cast hx0
+            · positivity
+            · have : (1 : ℝ) ≤ 1 + ε := by linarith
+              exact this
+      have hbound : (x : ℝ) ^ (1 + ε) ≤ (

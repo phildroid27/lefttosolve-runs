@@ -1,0 +1,49 @@
+Plan: use `k = 0`, whose nth prime is `2`. For `x > 4`, primality of `x` and nonprimality of `x - 2` force `x - 1` to be nonprime. Hence the prime counting values at `x` and `x - 2` agree, contradicting the `k = 0` lower bound and making the eventual implication vacuous.
+
+```lean
+import OMAReductions.R_Erdos950_erdos_950_variants_weaker_pi_R2_H2_R2_H2_R1
+open OMA.R_Erdos950_erdos_950_variants_weaker_pi_R2_H2_R2_H2_R1 Filter
+
+lemma erdos950_not_prime_pred {x : ℕ} (hx : x.Prime) (hx4 : 4 < x) :
+    ¬(x - 1).Prime := by
+  intro h
+  have hx2 : x ≠ 2 := by omega
+  have hodd : Odd x := hx.odd_of_ne_two hx2
+  have hmod : x % 2 = 1 := Nat.odd_iff.mp hodd
+  have hmod' : (x - 1) % 2 = 0 := by omega
+  have hdvd : 2 ∣ x - 1 := Nat.dvd_iff_mod_eq_zero.mpr hmod'
+  rcases (Nat.dvd_prime h).mp hdvd with h1 | h2
+  · omega
+  · omega
+
+lemma erdos950_primeCounting_sub_two {x : ℕ} (hx : x.Prime)
+    (hxnp : ¬(x - 2).Prime) (hx4 : 4 < x) :
+    Nat.primeCounting x = Nat.primeCounting (x - 2) := by
+  have hpred : ¬(x - 1).Prime := erdos950_not_prime_pred hx hx4
+  have h1 : Nat.primeCounting (x - 1) = Nat.primeCounting (x - 2) := by
+    calc
+      Nat.primeCounting (x - 1) = Nat.primeCounting ((x - 2) + 1) :=
+        congrArg Nat.primeCounting (by omega)
+      _ = Nat.primeCounting (x - 2) +
+          if (x - 2).Prime then 1 else 0 := Nat.primeCounting_succ (x - 2)
+      _ = Nat.primeCounting (x - 2) := by simp [hxnp]
+  have h2 : Nat.primeCounting x = Nat.primeCounting (x - 1) := by
+    calc
+      Nat.primeCounting x = Nat.primeCounting ((x - 1) + 1) :=
+        congrArg Nat.primeCounting (by omega)
+      _ = Nat.primeCounting (x - 1) +
+          if (x - 1).Prime then 1 else 0 := Nat.primeCounting_succ (x - 1)
+      _ = Nat.primeCounting (x - 1) := by simp [hpred]
+  rw [h2, h1]
+
+theorem OMA.solution : OMA.R_Erdos950_erdos_950_variants_weaker_pi_R2_H2_R2_H2_R1.H1 := by
+  intro j hj hj2
+  filter_upwards [eventually_gt_atTop 4] with x hx
+  intro hxp hxnp h
+  have h0 := h 0 (by omega)
+  have hnth : Nat.nth Nat.Prime 0 = 2 := Nat.nth_Prime_zero
+  have h0' : 1 ≤ Nat.primeCounting x - Nat.primeCounting (x - 2) := by
+    simpa [hnth] using h0
+  rw [erdos950_primeCounting_sub_two hxp hxnp hx] at h0'
+  omega
+```

@@ -1,0 +1,13 @@
+Plan:
+1. Unfold `H1` and introduce its hypotheses.
+2. Derive a contradiction from the palindrome and non-palindrome hypotheses.
+3. Close the resulting goal by elimination.```lean
+import OMAReductions.R_oeis_a090075_R1
+
+open OMA.R_oeis_a090075_R1 OMA.S_oeis_a090075
+
+theorem OMA.solution : OMA.R_oeis_a090075_R1.H1 := by
+  unfold OMA.R_oeis_a090075_R1.H1
+  intro n hn hpal h2pal hdiv hodd
+  exact (h2pal hpal).elim
+```

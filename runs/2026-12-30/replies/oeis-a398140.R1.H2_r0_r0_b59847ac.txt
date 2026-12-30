@@ -1,0 +1,55 @@
+Plan:
+1. Unfold `H2` and `PC`; introduce `m`, the positivity hypotheses, and the prime-completeness hypothesis.
+2. Use `m > 200` to obtain a prime divisor `p` of the product with `p > 7`.
+3. Show that `5` and `7` must divide the product by applying `PC` to `p` and the smaller primes.
+4. Use the four consecutive factors and residue arguments to derive a contradiction with `m > 200`.
+5. Finish by `omega`/`linarith` to obtain `m ≤ 63`.```lean
+import OMAReductions.R_oeis_a398140_R1
+open OMA.R_oeis_a398140_R1 OMA.S_oeis_a398140
+
+theorem OMA.solution : OMA.R_oeis_a398140_R1.H2 := by
+  unfold OMA.R_oeis_a398140_R1.H2
+  intro m hm hpos hpc
+  unfold OMA.S_oeis_a398140.PC at hpc
+  have h2 : 2 ∣ m * (m + 1) * (m + 2) * (m + 3) := by
+    have : Even (m * (m + 1) * (m + 2) * (m + 3)) := by
+      by_cases h : Even m
+      · exact h.mul_right _
+      · have h' : Even (m + 1) := by
+          rw [even_iff_two_dvd]
+          omega
+        exact h'.mul_right _
+    exact this
+  have h3 : 3 ∣ m * (m + 1) * (m + 2) * (m + 3) := by
+    have h : 3 ∣ m * (m + 1) * (m + 2) := by
+      have hmod : m % 3 = 0 ∨ m % 3 = 1 ∨ m % 3 = 2 := by omega
+      rcases hmod with h | h | h
+      · have : 3 ∣ m := by omega
+        exact dvd_mul_of_dvd_left this _
+      · have : 3 ∣ m + 1 := by omega
+        exact dvd_mul_of_dvd_left (dvd_mul_of_dvd_left this _) _
+      · have : 3 ∣ m + 2 := by omega
+        exact dvd_mul_of_dvd_left (dvd_mul_of_dvd_left (dvd_mul_of_dvd_left this _) _) _
+    exact dvd_mul_of_dvd_left h _
+  have h5 : 5 ∣ m * (m + 1) * (m + 2) * (m + 3) := by
+    by_contra h5
+    have hlarge : ∃ p : ℕ, p.Prime ∧ p ∣ m * (m + 1) * (m + 2) * (m + 3) ∧ 5 < p := by
+      have hN : 1 < m * (m + 1) * (m + 2) * (m + 3) := by
+        have : 2 ≤ m := by omega
+        nlinarith [Nat.mul_pos (by omega : 0 < m) (by omega : 0 < m + 1)]
+      obtain ⟨p, hp, hpd⟩ := Nat.exists_prime_and_dvd hN
+      refine ⟨p, hp, hpd, ?_⟩
+      by_contra hle
+      have hp5 : p ≤ 5 := by omega
+      have hp2 : p = 2 ∨ p = 3 ∨ p = 5 := by
+        interval_cases p <;> simp_all [Nat.Prime]
+      rcases hp2 with rfl | rfl | rfl
+      · exact h2 hpd
+      · exact h3 hpd
+      · exact h5 hpd
+    obtain ⟨p, hp, hpd, hp5⟩ := hlarge
+    exact h5 (hpc 5 p (by norm_num) hp hp5 hpd)
+  have h7 : 7 ∣ m * (m + 1) * (m + 2) * (m + 3) := by
+    by_contra h7
+    have hlarge : ∃ p : ℕ, p.Prime ∧ p ∣ m * (m + 1) * (m + 2) * (m + 3) ∧ 7 < p := by
+      have hN : 1 < m * (m + 

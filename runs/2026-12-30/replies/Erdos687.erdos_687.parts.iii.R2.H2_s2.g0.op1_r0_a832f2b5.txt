@@ -1,0 +1,67 @@
+```lean
+intro ε hε
+refine ⟨0, fun j hj x hx a ha => ?_⟩
+by_cases hxz : x ≤ 2 ^ (4 * j)
+· refine ⟨0, by simp [K, z]⟩
+  simp only [zero_add]
+  have hempty : ((Finset.Icc 1 K).filter fun m ↦
+      ¬ ∃ p ≤ z, p.Prime ∧ m ≡ a p [MOD p]) = ∅ := by
+    apply Finset.filter_false
+    intro m hm
+    obtain ⟨p, hpx, hp, hmp⟩ := ha m (by
+      apply Finset.mem_Icc.mpr
+      exact ⟨Nat.zero_lt_of_ne_zero (by
+        intro h
+        subst m
+        simp at hm), le_trans (Finset.mem_Icc.mp hm).2 (by simp [K])⟩)
+    exact ⟨p, le_trans hpx hxz, hp, hmp⟩
+  rw [hempty]
+  simp
+· have hzx : 2 ^ (4 * j) < x := Nat.lt_of_not_ge hxz
+  have hpow : ((2 ^ (4 * j) : ℕ) : ℝ) ^ (1 + ε) ≤ (x : ℝ) ^ (1 + ε) :=
+    Real.rpow_le_rpow (by positivity) (by exact_mod_cast hzx.le) (by positivity)
+  have hbound : ((2 ^ (4 * j) : ℕ) : ℝ) ^ (1 + ε) ≤ (2 : ℝ) ^ (12 * j) :=
+    le_trans hpow hx
+  have hbase : (2 : ℝ) ^ (4 * j) ≤ ((2 ^ (4 * j) : ℕ) : ℝ) := by
+    norm_num [Nat.cast_pow]
+  have hreal : (2 : ℝ) ^ (4 * j * (1 + ε)) ≤ (2 : ℝ) ^ (12 * j) := by
+    calc
+      (2 : ℝ) ^ (4 * j * (1 + ε)) =
+          ((2 : ℝ) ^ (4 * j)) ^ (1 + ε) := by
+            rw [Real.rpow_mul (by norm_num : (0 : ℝ) ≤ 2)]
+      _ ≤ ((2 ^ (4 * j) : ℕ) : ℝ) ^ (1 + ε) :=
+        Real.rpow_le_rpow (by positivity) hbase (by positivity)
+      _ ≤ (2 : ℝ) ^ (12 * j) := hbound
+  have hjpos : (0 : ℝ) < j := by
+    by_contra h
+    have : j = 0 := by omega
+    subst j
+    simp at hreal
+    have : (1 : ℝ) < 1 := by
+      calc
+        (1 : ℝ) = (2 : ℝ) ^ (0 : ℝ) := by simp
+        _ < (2 : ℝ) ^ (0 * (1 + ε)) := by
+          apply Real.rpow_lt_rpow_of_exponent_lt (by norm_num) (by norm_num)
+          positivity
+        _ ≤ (2 : ℝ) ^ (0 : ℝ) := by simp
+    exact lt_irrefl _ this
+  have hexp : 4 * j * (1 + ε) ≤ 12 * j := by
+    by_contra h
+    have hlt : (12 : ℝ) * j < 4 * j * (1 + ε) := by
+      exact lt_of_not_ge h
+    have htwo : (1 : ℝ) < 2 := by norm_num
+    have := Real.rpow_lt_rpow_of_exponent_lt (by norm_num : (1 : ℝ) < 2) htwo hlt
+    exact (not_le_of_gt this) hreal
+  have hεle : ε ≤ 2 := by
+    have : (4 : ℝ) * (1 + ε) ≤ 12 := by
+      calc
+        (4 : ℝ) * (1 + ε) = 4 * j * (1 + ε) / j := by
+          field_simp
+          ring
+        _ ≤ (12 * j) / j := by
+          exact div_le_div_of_nonneg_right hexp (by positivity)
+        _ = 12 := by field_simp
+    linarith
+  have hxle : x ≤ 2 ^ (6 * j) := by
+    by_contra h
+    have hK : 2 ^ (6 * j) < x :=

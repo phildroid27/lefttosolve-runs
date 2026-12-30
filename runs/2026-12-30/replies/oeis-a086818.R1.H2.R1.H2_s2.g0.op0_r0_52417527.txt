@@ -1,0 +1,11 @@
+```lean
+  have h : 111 < 10 ^ r + 10000 := by
+    calc
+      111 < 10000 := by norm_num
+      _ ≤ 10 ^ r + 10000 := by simp
+  refine ⟨111, h.trans_le hbound, ?_, by decide, by decide⟩
+  intro x hx
+  have hle := Nat.le_of_dvd (show 0 < 111 by norm_num) hx
+  have hxle : x ≤ 10 := by nlinarith
+  interval_cases x <;> norm_num at hx ⊢
+```

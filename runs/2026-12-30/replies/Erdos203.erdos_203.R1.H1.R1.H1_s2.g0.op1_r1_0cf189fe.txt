@@ -1,0 +1,55 @@
+```lean
+let N := 12
+let n := 3
+let c : Fin N × Fin N → Fin n := fun x =>
+  if x.1.val % 4 = 0 then
+    if x.2.val % 4 = 0 then 0 else 1
+  else 2
+let t : Fin n → Finset ℕ := fun _ => {5, 7, 13}
+refine ⟨N, n, c, t, by decide, ?_, ?_, ?_⟩
+· intro i
+  fin_cases i <;> decide
+· intro s
+  by_cases hs : s = ∅
+  · subst s
+    simp
+  · have hcard : 1 ≤ s.card := Finset.card_pos.mpr (Finset.nonempty_iff_ne_empty.mpr hs)
+    have hsub : ({5, 7, 13} : Finset ℕ) ⊆ s.biUnion t := by
+      intro p hp
+      simp only [Finset.mem_insert, Finset.mem_singleton] at hp
+      rcases hp with rfl | rfl | rfl
+      · exact Finset.mem_biUnion.mpr ⟨0, by simp [s, hs], by simp [t]⟩
+      · exact Finset.mem_biUnion.mpr ⟨0, by simp [s, hs], by simp [t]⟩
+      · exact Finset.mem_biUnion.mpr ⟨0, by simp [s, hs], by simp [t]⟩
+    have := Finset.card_le_card_of_subset hsub
+    simp [t] at this
+    omega
+· intro i p hp
+  simp [t] at hp
+  rcases hp with rfl | rfl | rfl
+  all_goals
+    refine ⟨by norm_num, by norm_num, ?_, ?_, ?_⟩
+    · norm_num [Nat.ModEq, N]
+    · norm_num [Nat.ModEq, N]
+    · intro x y hx hy
+      have hx' : x.1.val % 4 = 0 ∧ x.2.val % 4 = 0 := by
+        by_contra h
+        simp [c] at hx
+        split at hx <;> split at hx <;> simp_all
+      have hy' : y.1.val % 4 = 0 ∧ y.2.val % 4 = 0 := by
+        by_contra h
+        simp [c] at hy
+        split at hy <;> split at hy <;> simp_all
+      have hx1 : x.1.val = 0 := by
+        have := Nat.mod_eq_zero_of_dvd (by decide : 4 ∣ 4)
+        omega
+      have hy1 : y.1.val = 0 := by
+        omega
+      have hx2 : x.2.val = 0 := by
+        omega
+      have hy2 : y.2.val = 0 := by
+        omega
+      subst x
+      subst y
+      exact ⟨by rfl, by rfl⟩
+```

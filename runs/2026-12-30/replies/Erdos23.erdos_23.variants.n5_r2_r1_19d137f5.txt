@@ -1,0 +1,5 @@
+Plan:
+1. Use the exact required `OMA.solution` signature.
+2. Avoid all sorry upstream declarations and forbidden commands.
+3. Prove the finite graph statement directly with explicit bipartite subgraphs and elementary cardinality bounds.
+4. Keep helper lemmas local and use only reliable Lean tactics.[TOOL_CALLS]lean[ARGS]()

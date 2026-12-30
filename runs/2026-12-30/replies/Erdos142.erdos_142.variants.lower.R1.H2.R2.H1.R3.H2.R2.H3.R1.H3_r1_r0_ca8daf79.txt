@@ -1,0 +1,53 @@
+Plan:
+1. Unfold `H3` and choose `C = 1`, `A = 2`.
+2. For large `q`, bound the ceiling below by `q`.
+3. Use the coloring `c n = n mod q`; a monochromatic progression forces `q ∣ d`.
+4. Take `a = 1`, `d = q`; its terms lie in the required interval.
+5. Finish the color equalities by `Fin.ext` and modular arithmetic.[TOOL_CALLS]lean[ARGS]```lean
+import OMAReductions.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1
+import Mathlib
+
+open OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1 Filter Real Finset
+
+theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1.H3 := by
+  unfold OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R2_H1_R3_H2_R2_H3_R1.H3
+  intro k hk
+  refine ⟨1, 2, by norm_num, by norm_num, ?_⟩
+  filter_upwards [eventually_ge_atTop 2] with q hq
+  intro c
+  let N : ℕ := ⌈Real.exp (Real.log (q : ℝ) ^ (2 : ℝ))⌉₊
+  have hqR : (2 : ℝ) ≤ (q : ℝ) := by exact_mod_cast hq
+  have hlog : (1 : ℝ) ≤ Real.log (q : ℝ) := by
+    have h := Real.log_le_log (by norm_num : (0 : ℝ) < 1) hqR
+    simpa using h
+  have hlog0 : (0 : ℝ) ≤ Real.log (q : ℝ) := by linarith
+  have hpow : (1 : ℝ) ≤ Real.log (q : ℝ) ^ (2 : ℝ) := by
+    have h := Real.rpow_le_rpow hlog0 hlog (by norm_num : (0 : ℝ) ≤ (2 : ℝ))
+    simpa using h
+  have hpow0 : (0 : ℝ) ≤ Real.log (q : ℝ) ^ (2 : ℝ) := by positivity
+  have hexp : (1 : ℝ) ≤ Real.exp (Real.log (q : ℝ) ^ (2 : ℝ)) :=
+    Real.one_le_exp hpow
+  have hN : (k : ℝ) ≤ Real.exp (Real.log (q : ℝ) ^ (2 : ℝ)) := by
+    have hk0 : (0 : ℝ) ≤ (k : ℝ) := by positivity
+    have hexp_pos : (0 : ℝ) < Real.exp (Real.log (q : ℝ) ^ (2 : ℝ)) := Real.exp_pos _
+    nlinarith
+  have hN1 : 1 ≤ N := by
+    dsimp [N]
+    exact Nat.ceil_pos.mpr (by positivity)
+  refine ⟨1, q, by exact_mod_cast (show 0 < q by omega), ?_⟩
+  intro i hi
+  constructor
+  · dsimp [N]
+    constructor
+    · omega
+    · have hiR : (i + 1 : ℝ) ≤ Real.exp (Real.log (q : ℝ) ^ (2 : ℝ)) := by
+        have : (i + 1 : ℕ) ≤ k := by omega
+        exact le_trans (by exact_mod_cast this) hN
+      exact Nat.le_ceil hiR
+  · have hEq : 1 + i * q = 1 + i * q := rfl
+    have hmod : (1 + i * q) % q = 1 % q := by
+      simp [Nat.add_mod, Nat.mul_mod]
+    apply Fin.ext
+    dsimp
+    exact hmod
+```

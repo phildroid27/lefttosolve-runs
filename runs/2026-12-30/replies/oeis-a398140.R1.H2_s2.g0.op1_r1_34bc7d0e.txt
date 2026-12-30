@@ -1,0 +1,30 @@
+```lean
+intro m hm200 hm0 hPC hm63
+obtain ⟨p, hp, hmp, hp2⟩ :=
+  Nat.exists_prime_lt_and_le_two_mul (m + 4) (by omega)
+have hquad : 2 * (m + 4) < m * (m + 1) := by
+  calc
+    2 * (m + 4) ≤ 4 * m := by omega
+    _ = m * 4 := Nat.mul_comm _ _
+    _ < m * (m + 1) := Nat.mul_lt_mul_of_pos_left (by omega) (by omega)
+have hle1 : m * (m + 1) ≤ m * (m + 1) * (m + 2) := by
+  calc
+    m * (m + 1) = m * (m + 1) * 1 := by simp
+    _ ≤ m * (m + 1) * (m + 2) := Nat.mul_le_mul_left _ (by omega)
+have hle2 : m * (m + 1) * (m + 2) ≤
+    m * (m + 1) * (m + 2) * (m + 3) := by
+  calc
+    m * (m + 1) * (m + 2) = m * (m + 1) * (m + 2) * 1 := by simp
+    _ ≤ m * (m + 1) * (m + 2) * (m + 3) := Nat.mul_le_mul_left _ (by omega)
+have hpN : p < m * (m + 1) * (m + 2) * (m + 3) :=
+  lt_of_le_of_lt hp2 (lt_of_lt_of_le hquad (hle1.trans hle2))
+have hdiv := hPC p p hp hpN (dvd_refl p)
+simp only [hp.dvd_mul, or_assoc] at hdiv
+have hle : p ≤ m + 3 := by
+  rcases hdiv with h | h | h | h
+  · exact (Nat.le_of_dvd (by omega) h).trans (by omega)
+  · exact (Nat.le_of_dvd (by omega) h).trans (by omega)
+  · exact (Nat.le_of_dvd (by omega) h).trans (by omega)
+  · exact Nat.le_of_dvd (by omega) h
+omega
+```

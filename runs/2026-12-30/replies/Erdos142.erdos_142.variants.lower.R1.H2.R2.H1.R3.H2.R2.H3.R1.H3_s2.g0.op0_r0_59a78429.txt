@@ -1,0 +1,7 @@
+```lean
+by
+  filter_upwards [Filter.eventually_ge_atTop 1] with q hq
+  intro c
+  obtain ⟨N, hN⟩ := van_der_Waerden k q c
+  refine ⟨N, hN⟩
+```

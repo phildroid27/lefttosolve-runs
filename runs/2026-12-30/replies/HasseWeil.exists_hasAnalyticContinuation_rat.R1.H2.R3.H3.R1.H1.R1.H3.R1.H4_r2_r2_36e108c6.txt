@@ -1,0 +1,13 @@
+```lean
+import OMAReductions.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1
+
+open OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1 Complex Real UpperHalfPlane CongruenceSubgroup IsDedekindDomain NumberField WeierstrassCurve Matrix.SpecialLinearGroup IsDiscreteValuationRing IsLocalRing IsDedekindDomain.HeightOneSpectrum
+
+theorem OMA.solution : OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1.H4 := by
+  unfold OMA.R_HasseWeil_exists_hasAnalyticContinuation_rat_R1_H2_R3_H3_R1_H1_R1_H3_R1.H4
+  intro W hΔ hmin hnc
+  exact (hnc (by
+    refine ⟨W.c₄, -W.Δ, ?_⟩
+    have h := WeierstrassCurve.c₄_mul_c₄_sub_Δ_mul_Δ W
+    linarith)).elim
+```

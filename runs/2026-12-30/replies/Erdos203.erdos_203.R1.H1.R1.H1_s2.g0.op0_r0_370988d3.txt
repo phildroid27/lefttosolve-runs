@@ -1,0 +1,47 @@
+```lean
+  let N := 12
+  let n := 3
+  let c : Fin N × Fin N → Fin n := fun x =>
+    if x.1.val % 4 = 0 then
+      if x.2.val % 4 = 0 then 0 else 1
+    else 2
+  let t : Fin n → Finset ℕ := fun i =>
+    if i = 0 then {5} else if i = 1 then {7} else {13}
+  refine ⟨N, n, c, t, by decide, ?_, ?_, ?_⟩
+  · intro i
+    fin_cases i <;> decide
+  · intro s
+    fin_cases s using Finset.induction_on with
+    | empty => simp
+    | insert i s hi ih =>
+      by_cases hi' : i ∈ s
+      · simp [hi'] at *
+        exact le_trans (Nat.le_succ _) ih
+      · have hcard : (insert i s).card = s.card + 1 := by
+          simp [hi']
+        rw [hcard]
+        fin_cases i <;> simp [t, hi'] at * <;> omega
+  · intro i p hp
+    fin_cases i <;> simp [t] at hp
+    · subst p
+      refine ⟨by norm_num, by norm_num, ?_, ?_, ?_⟩
+      · norm_num [Nat.ModEq, N]
+      · norm_num [Nat.ModEq, N]
+      · intro x y hx hy
+        simp [c] at hx hy
+        split at hx <;> split at hy <;> simp_all [Nat.ModEq, N] <;> decide
+    · subst p
+      refine ⟨by norm_num, by norm_num, ?_, ?_, ?_⟩
+      · norm_num [Nat.ModEq, N]
+      · norm_num [Nat.ModEq, N]
+      · intro x y hx hy
+        simp [c] at hx hy
+        split at hx <;> split at hy <;> simp_all [Nat.ModEq, N] <;> decide
+    · subst p
+      refine ⟨by norm_num, by norm_num, ?_, ?_, ?_⟩
+      · norm_num [Nat.ModEq, N]
+      · norm_num [Nat.ModEq, N]
+      · intro x y hx hy
+        simp [c] at hx hy
+        split at hx <;> split at hy <;> simp_all [Nat.ModEq, N] <;> decide
+```

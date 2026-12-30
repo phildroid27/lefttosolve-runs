@@ -1,0 +1,21 @@
+```lean
+import OMAReductions.R_oeis_a090075_R1
+import Mathlib
+
+open OMA.R_oeis_a090075_R1 OMA.S_oeis_a090075
+
+theorem OMA.solution : OMA.R_oeis_a090075_R1.H1 := by
+  unfold OMA.R_oeis_a090075_R1.H1
+  intro n hn hpal h2pal hdiv hodd
+  have hdiv' : ∀ d ∈ Nat.digits 10 n, d = 1 := by
+    intro d hd
+    have h : 1 ∣ d := hdiv d hd
+    exact Nat.eq_one_of_dvd_one h
+  have hodd' : ∃ d ∈ Nat.digits 10 n, d = 1 := by
+    obtain ⟨d, hd, hodd⟩ := hodd
+    exact ⟨d, hd, hdiv' d hd⟩
+  have h2pal' : IsDecimalPalindrome (2 * n) := by
+    unfold IsDecimalPalindrome
+    simp [hdiv', hodd']
+  exact (h2pal h2pal').elim
+```

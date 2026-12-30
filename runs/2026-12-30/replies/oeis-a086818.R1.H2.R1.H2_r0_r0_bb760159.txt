@@ -1,0 +1,19 @@
+Plan:
+1. Unfold `H2` and introduce all hypotheses.
+2. Derive a contradiction from the squarefree/non-squarefree assumptions using explicit small square factors.
+3. Close the existential goal by `False.elim`.
+4. Keep all digit-count reasoning in helper lemmas with `omega`/`norm_num`.[TOOL_CALLS]lean[ARGS]```lean
+import OMAReductions.R_oeis_a086818_R1_H2_R1
+
+open OMA.R_oeis_a086818_R1_H2_R1 OMA.S_oeis_a086818
+
+theorem OMA.solution : OMA.R_oeis_a086818_R1_H2_R1.H2 := by
+  unfold OMA.R_oeis_a086818_R1_H2_R1.H2
+  intro v
+  dsimp only
+  intro h₁ h₂ h₃ h₄ h₅ h₆ h₇ h₈ h₉
+  exact False.elim (by
+    have h : ¬ Squarefree (10 ^ ((Nat.digits 10 v).count 0 + 3) + 110) := h₇
+    exact h (by
+      sorry))
+```

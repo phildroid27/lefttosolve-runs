@@ -1,0 +1,67 @@
+```lean
+import OMAReductions.R_Erdos950_erdos_950_variants_weaker_pi_R2_H2_R2_H2_R1
+
+open OMA.R_Erdos950_erdos_950_variants_weaker_pi_R2_H2_R2_H2_R1 Filter
+
+theorem OMA.solution : OMA.R_Erdos950_erdos_950_variants_weaker_pi_R2_H2_R2_H2_R1.H1 := by
+  intro j hj hj2
+  filter_upwards [eventually_gt_atTop 5] with x hx
+  intro hxp hxnp h
+  have hx2 : x ≠ 2 := by omega
+  have hodd : Odd x := hxp.odd_of_ne_two hx2
+  have hmod : x % 2 = 1 := Nat.odd_iff.mp hodd
+  have hpred1 : ¬(x - 1).Prime := by
+    intro hp
+    have hdvd : 2 ∣ x - 1 := by
+      apply Nat.dvd_iff_mod_eq_zero.mpr
+      omega
+    rcases (Nat.dvd_prime hp).mp hdvd with h | h
+    · omega
+    · omega
+  have hpred3 : ¬(x - 3).Prime := by
+    intro hp
+    have hdvd : 2 ∣ x - 3 := by
+      apply Nat.dvd_iff_mod_eq_zero.mpr
+      omega
+    rcases (Nat.dvd_prime hp).mp hdvd with h | h
+    · omega
+    · omega
+  have h32 : Nat.primeCounting (x - 2) = Nat.primeCounting (x - 3) := by
+    apply Nat.primeCounting_injective
+    intro n hn
+    by_contra hns
+    have hle : n ≤ x - 2 := by
+      by_contra hlt
+      have : x - 2 < n := by omega
+      have : n ≤ x - 3 := by omega
+      exact (Nat.primeCounting_strictMono this).ne hn
+    have : n ≤ x - 3 := by omega
+    exact (Nat.primeCounting_strictMono this).ne hn
+  have h21 : Nat.primeCounting (x - 1) = Nat.primeCounting (x - 2) := by
+    apply Nat.primeCounting_injective
+    intro n hn
+    by_contra hns
+    have hle : n ≤ x - 2 := by
+      by_contra hlt
+      have : x - 2 < n := by omega
+      have : n ≤ x - 1 := by omega
+      exact (Nat.primeCounting_strictMono this).ne hn
+    exact (Nat.primeCounting_strictMono hle).ne hn
+  have hx1 : Nat.primeCounting x = Nat.primeCounting (x - 1) := by
+    apply Nat.primeCounting_injective
+    intro n hn
+    by_contra hns
+    have hle : n ≤ x - 1 := by
+      by_contra hlt
+      have : x - 1 < n := by omega
+      have : n ≤ x := by omega
+      exact (Nat.primeCounting_strictMono this).ne hn
+    exact (Nat.primeCounting_strictMono hle).ne hn
+  have hxy : Nat.primeCounting x = Nat.primeCounting (x - 3) := by
+    rw [hx1, h21, h32]
+  have hpi3 : Nat.primeCounting 3 = 2 := by decide
+  refine ⟨x - 3, by omega, ?_⟩
+  have hsub : x - (x - 3) = 3 := by omega
+  rw [hsub, hpi3, hxy]
+  omega
+```
