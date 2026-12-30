@@ -933,3 +933,85 @@
 09:40:49 free/deepseek-v4.1-flash-1214 on key1: 134s in 5185 out 3607 ~counted 43,960 (rem before 7,555,100) fin=stop
 09:40:51 STOP file present; ending 24/7 run
 09:40:51 LTS 2026-12-30: 4 problems, 0 Lean-passed, 0 drafts, 6 calls, ~0.2M counted. deepseek-v4.1-flash-1214 0/4 Q3 repair closes 1 (whole 0, subgoals 1) in 54 repair rounds.
+09:40:56 push rc=0 
+09:40:56 NAS log appended at \\MulTeraNAS\Share\ROMS\lefttosolve\lts_log.md
+09:40:56 === end
+09:41:20 free/deepseek-v4.1-flash-1214 on key1: 167s in None out None ~counted 0 (rem before 7,577,435) fin=length txt="I'm DeepSeek. DeepSeek is the company behind me.\n\nThe statement H1 is an implication with three negated existential hypo"
+09:41:20 [free/deepseek-v4.1-flash-1214] mo-308823.R2.H1 s1.d2.r0 junk reply (no_lean_block); retrying
+09:41:37 free/deepseek-v4.1-flash-1214 on key1: 183s in 5201 out 1373 ~counted 32,870 (rem before 7,555,100) fin=stop
+09:41:50 free/deepseek-v4.1-flash-1214 on key1: 103s in None out None ~counted 0 (rem before 7,448,260) fin=length txt='```lean\nimport OMAReductions.R_MaximalPrimeGap_shanks_maximal_prime_gap_conjecture_R1_H2_R1_H2_R1\n\nopen OMA.R_MaximalPri'
+09:42:01 free/deepseek-v4.1-flash-1214 on key1: 212s in 5197 out 478 ~counted 28,375 (rem before 7,577,435) fin=stop
+09:42:17 free/deepseek-v4.1-flash-1214 on key1: 224s in 6449 out 417 ~counted 34,330 (rem before 7,577,435) fin=stop
+09:42:22 free/deepseek-v4.1-flash-1214 on key1: 234s in 4047 out 375 ~counted 22,110 (rem before 7,577,435) fin=stop
+09:42:24 free/deepseek-v4.1-flash-1214 on key1: 210s in None out None ~counted 0 (rem before 7,520,230) fin=length txt='```lean\nimport OMAReductions.R_mo_308823_R2\nimport Mathlib\nimport Mathlib.Topology.Algebra.InfiniteSum.Basic\nimport Math'
+09:42:27 free/deepseek-v4.1-flash-1214 on key1: 237s in 5191 out 200 ~counted 26,955 (rem before 7,577,435) fin=stop
+09:42:31 free/deepseek-v4.1-flash-1214 on key1: 237s in 5192 out 440 ~counted 28,160 (rem before 7,555,100) fin=stop
+09:42:36 free/deepseek-v4.1-flash-1214 HTTP 429 (try 1/5), backoff 15s
+09:43:20 free/deepseek-v4.1-flash-1214 on key1: 291s in 5210 out 215 ~counted 27,125 (rem before 7,577,435) fin=stop
+09:43:25 free/deepseek-v4.1-flash-1214 on key1: 186s in 7752 out 1120 ~counted 44,360 (rem before 7,409,840) fin=stop
+09:43:32 free/deepseek-v4.1-flash-1214 on key1: 305s in 4066 out 494 ~counted 22,800 (rem before 7,577,435) fin=stop
+09:43:37 free/deepseek-v4.1-flash-1214 on key1: 307s in None out None ~counted 0 (rem before 7,577,435) fin=length txt="I'm DeepSeek, made by DeepSeek.\n\nLet me plan and create the Lean file for this problem.\n\n<plan>\nI need to prove H1: ∃ C "
+09:45:46 [free/deepseek-v4.1-flash-1214] mo-308823.R2.H1 Stage 1 finished without full pass; best saved=True
+09:45:46 [free/deepseek-v4.1-flash-1214] mo-308823.R2.H1 Stage 2 statement defs injected (27 chars)
+09:45:46 [free/deepseek-v4.1-flash-1214] mo-308823.R2.H1 Stage 2 namespace context injected (2040 chars)
+09:45:46 [free/deepseek-v4.1-flash-1214] mo-308823.R2.H1 attribution: entering fallback after Stage 1/Stage 2; key1 remaining 7577435 vs floor 300000
+09:45:46 [free/deepseek-v4.1-flash-1214] mo-308823.R2.H1 plan skipped: APInex budget floor
+09:45:46 [free/deepseek-v4.1-flash-1214] mo-308823.R2.H1 fallback prompt compacted (14437 chars)
+09:45:46 [NemoChonk-Nano-95B-A7B-OXIL-Q3-MTP] mo-308823.R2.H1 r0 OProver down (STOP file)
+09:45:46 [free/deepseek-v4.1-flash-1214] mo-308823.R2.H1 falling back to free/deepseek-v4.1-flash-1214 for this round
+09:45:46 [free/deepseek-v4.1-flash-1214] stop: budget floor reached (remaining STOP file)
+09:47:06 [free/deepseek-v4.1-flash-1214] Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 Stage 1 finished without full pass; best saved=True
+09:47:06 [free/deepseek-v4.1-flash-1214] Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 Stage 2 statement defs injected (249 chars)
+09:47:06 [free/deepseek-v4.1-flash-1214] Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 Stage 2 namespace context injected (1453 chars)
+09:47:06 [free/deepseek-v4.1-flash-1214] Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 attribution: entering fallback after Stage 1/Stage 2; key1 remaining 7577435 vs floor 300000
+09:47:06 [free/deepseek-v4.1-flash-1214] Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 plan skipped: APInex budget floor
+09:47:06 [free/deepseek-v4.1-flash-1214] Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 fallback prompt compacted (13332 chars)
+09:47:06 [NemoChonk-Nano-95B-A7B-OXIL-Q3-MTP] Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 r0 OProver down (STOP file)
+09:47:06 [free/deepseek-v4.1-flash-1214] Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 falling back to free/deepseek-v4.1-flash-1214 for this round
+09:47:06 [free/deepseek-v4.1-flash-1214] stop: budget floor reached (remaining STOP file)
+09:48:35 [free/deepseek-v4.1-flash-1214] oeis-a399492.R2.H1 Stage 1 finished without full pass; best saved=True
+09:48:35 [free/deepseek-v4.1-flash-1214] oeis-a399492.R2.H1 Stage 2 statement defs injected (27 chars)
+09:48:35 [free/deepseek-v4.1-flash-1214] oeis-a399492.R2.H1 Stage 2 namespace context injected (1147 chars)
+09:48:35 [free/deepseek-v4.1-flash-1214] oeis-a399492.R2.H1 attribution: entering fallback after Stage 1/Stage 2; key1 remaining 7577435 vs floor 300000
+09:48:35 [free/deepseek-v4.1-flash-1214] oeis-a399492.R2.H1 plan skipped: APInex budget floor
+09:48:35 [free/deepseek-v4.1-flash-1214] oeis-a399492.R2.H1 fallback prompt compacted (8304 chars)
+09:48:35 [NemoChonk-Nano-95B-A7B-OXIL-Q3-MTP] oeis-a399492.R2.H1 r0 OProver down (STOP file)
+09:48:35 [free/deepseek-v4.1-flash-1214] oeis-a399492.R2.H1 falling back to free/deepseek-v4.1-flash-1214 for this round
+09:48:35 [free/deepseek-v4.1-flash-1214] stop: budget floor reached (remaining STOP file)
+09:49:11 [free/deepseek-v4.1-flash-1214] MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.R1.H2.R1.H2.R1.H1 Stage 1 finished without full pass; best saved=True
+09:51:09 released stale lease -> 200
+09:51:10 start meters: key1 remaining=6926260 key2 remaining=0 (floors 300,000 / 1,200,000)
+09:51:10 daily_queue.json stale (day=2026-12-29, today=2026-12-30); will fall back to live query
+09:51:16 offline pool 0 tractable ['known'] problems (diff <= 30)
+09:51:16 === start v2 k96; lean_ready=True models=['free/deepseek-v4.1-flash-1214'] workers=4 rounds=5 max_rpm=4 daily_queue=0
+09:51:29 easy filter: refreshed 166 unsolved known; 1 available; bands {'hard': 1}
+09:51:29 [free/deepseek-v4.1-flash-1214] easy filter: Erdos40.erdos_40.variants.weaker.R2.H2.R1.H1.R1.H2 score 22.0 band hard
+09:51:30 [free/deepseek-v4.1-flash-1214] easy filter: OeisA76495.conjecture.R1.H2.R1.H1 score 20.0 band hard
+09:51:36 [free/deepseek-v4.1-flash-1214] took Erdos40.erdos_40.variants.weaker.R2.H2.R1.H1.R1.H2 (step, diff None)
+09:51:36 staged merged source(s): OMAReductions.R_Erdos40_erdos_40_variants_weaker_R2_H2_R1_H1_R1, OMAReductions.R_Erdos40_erdos_40_variants_weaker_R2_H2_R1
+09:51:36 hybrid mode -> GUIDED (key1 effective remaining 6926260)
+09:51:36 [free/deepseek-v4.1-flash-1214] Erdos40.erdos_40.variants.weaker.R2.H2.R1.H1.R1.H2 hybrid mode at start: GUIDED
+09:51:36 [free/deepseek-v4.1-flash-1214] Erdos40.erdos_40.variants.weaker.R2.H2.R1.H1.R1.H2 Stage 1: launching 4 parallel DeepSeek drafts (repairs=2)
+09:51:37 [free/deepseek-v4.1-flash-1214] took OeisA76495.conjecture.R1.H2.R1.H1 (step, diff None)
+09:51:37 staged merged source(s): OMAReductions.R_OeisA76495_conjecture_R1_H2_R1
+09:51:38 [free/deepseek-v4.1-flash-1214] OeisA76495.conjecture.R1.H2.R1.H1 hybrid mode at start: GUIDED
+09:51:38 [free/deepseek-v4.1-flash-1214] OeisA76495.conjecture.R1.H2.R1.H1 Stage 1: launching 4 parallel DeepSeek drafts (repairs=2)
+09:51:39 [free/deepseek-v4.1-flash-1214] easy filter: oeis-a067992.R4.H1 score 32.0 band hard
+09:51:43 [free/deepseek-v4.1-flash-1214] easy filter: oeis-a227456.R1.H2.R2.H1 score 36.0 band hard
+09:51:44 [free/deepseek-v4.1-flash-1214] took oeis-a067992.R4.H1 (step, diff None)
+09:51:44 staged merged source(s): OMAReductions.R_oeis_a067992_R4, OMAStatements.S_oeis_a067992
+09:51:44 [free/deepseek-v4.1-flash-1214] oeis-a067992.R4.H1 hybrid mode at start: GUIDED
+09:51:44 [free/deepseek-v4.1-flash-1214] oeis-a067992.R4.H1 Stage 1: launching 4 parallel DeepSeek drafts (repairs=2)
+09:51:46 [free/deepseek-v4.1-flash-1214] took oeis-a227456.R1.H2.R2.H1 (step, diff None)
+09:51:46 staged merged source(s): OMAReductions.R_oeis_a227456_R1_H2_R2, OMAReductions.R_oeis_a227456_R1, OMAStatements.S_oeis_a227456
+09:51:46 [free/deepseek-v4.1-flash-1214] oeis-a227456.R1.H2.R2.H1 hybrid mode at start: GUIDED
+09:51:46 [free/deepseek-v4.1-flash-1214] oeis-a227456.R1.H2.R2.H1 Stage 1: launching 4 parallel DeepSeek drafts (repairs=2)
+09:52:21 free/deepseek-v4.1-flash-1214 on key1: 43s in 4108 out 381 ~counted 22,445 (rem before 6,926,260) fin=stop
+09:52:52 free/deepseek-v4.1-flash-1214 on key1: 66s in 4198 out 499 ~counted 23,485 (rem before 6,926,260) fin=stop
+09:53:10 free/deepseek-v4.1-flash-1214 HTTP 502 (try 1/5), backoff 15s
+09:53:40 free/deepseek-v4.1-flash-1214 HTTP 502 (try 1/5), backoff 15s
+09:53:41 free/deepseek-v4.1-flash-1214 on key1: 116s in 5761 out 521 ~counted 31,410 (rem before 6,926,260) fin=stop
+09:53:45 free/deepseek-v4.1-flash-1214 on key1: 126s in 4099 out 238 ~counted 21,685 (rem before 6,926,260) fin=stop
+09:53:57 free/deepseek-v4.1-flash-1214 on key1: 132s in None out None ~counted 0 (rem before 6,926,260) fin=length txt='# Plan\n1. Import and open definitions from the target module\n2. Set up variables and assumptions from the skeleton\n3. De'
+09:54:06 STOP file present; ending 24/7 run
+09:54:06 LTS 2026-12-30: 4 problems, 0 Lean-passed, 0 drafts, 5 calls, ~0.1M counted. deepseek-v4.1-flash-1214 0/4 Q3 repair closes 1 (whole 0, subgoals 1) in 54 repair rounds.

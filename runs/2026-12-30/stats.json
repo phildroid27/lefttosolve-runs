@@ -1,14 +1,14 @@
 {
- "calls": 6,
- "counted_est": 211555,
+ "calls": 5,
+ "counted_est": 99025,
  "problems": 4,
  "passed": 0,
  "drafts": 0,
  "prs": 0,
  "by_model": {
   "free/deepseek-v4.1-flash-1214": {
-   "calls": 6,
-   "counted_est": 211555,
+   "calls": 5,
+   "counted_est": 99025,
    "passed": 0,
    "problems": 4,
    "fails": 0,
@@ -22,37 +22,37 @@
  "q3_repair_whole_closes": 0,
  "q3_repair_subgoal_closes": 0,
  "problem_list": {
-  "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.R1.H2.R1.H2.R1.H1": {
-   "id": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.R1.H2.R1.H2.R1.H1",
+  "Erdos40.erdos_40.variants.weaker.R2.H2.R1.H1.R1.H2": {
+   "id": "Erdos40.erdos_40.variants.weaker.R2.H2.R1.H1.R1.H2",
    "result": "none",
-   "title": "Step H1 of MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.R1.H2.R1.H2",
+   "title": "Step H2 of Erdos40.erdos_40.variants.weaker.R2.H2.R1.H1",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "09:38:26"
+   "ts": "09:51:36"
   },
-  "oeis-a399492.R2.H1": {
-   "id": "oeis-a399492.R2.H1",
+  "OeisA76495.conjecture.R1.H2.R1.H1": {
+   "id": "OeisA76495.conjecture.R1.H2.R1.H1",
    "result": "none",
-   "title": "Step H1 of A399492: a(0) = 0, a(1) = 1; for n >= 2, a(n) = a(n-1) + 1 + c(n), where c(n) is the number of pairs 0 <= i < j < n with a(j) - a(i) = a(n-",
+   "title": "Step H1 of OeisA76495.conjecture.R1.H2",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "09:38:28"
+   "ts": "09:51:37"
   },
-  "mo-308823.R2.H1": {
-   "id": "mo-308823.R2.H1",
+  "oeis-a067992.R4.H1": {
+   "id": "oeis-a067992.R4.H1",
    "result": "none",
-   "title": "Step H1 of Is $\\Box_{n\\in\\omega} \\mathbb{R}$ metacompact?",
+   "title": "Step H1 of A067992: a(0)=1 and, for n > 0, a(n) is the smallest positive integer such that the ratios min(a(k)/a(k-1), a(k-1)/a(k)) for 0 < k <= n are",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "09:38:32"
+   "ts": "09:51:44"
   },
-  "Erdos950.erdos_950.parts.iii.R1.H2.R2.H2": {
-   "id": "Erdos950.erdos_950.parts.iii.R1.H2.R2.H2",
+  "oeis-a227456.R1.H2.R2.H1": {
+   "id": "oeis-a227456.R1.H2.R2.H1",
    "result": "none",
-   "title": "Step H2 of Erdos950.erdos_950.parts.iii.R1.H2",
+   "title": "Step H1 of oeis-a227456.R1.H2",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "09:38:34"
+   "ts": "09:51:46"
   }
  }
 }
