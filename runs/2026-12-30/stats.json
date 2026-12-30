@@ -1,149 +1,58 @@
 {
- "calls": 339,
- "counted_est": 7257320,
- "problems": 13,
+ "calls": 6,
+ "counted_est": 211555,
+ "problems": 4,
  "passed": 0,
- "drafts": 9,
+ "drafts": 0,
  "prs": 0,
  "by_model": {
   "free/deepseek-v4.1-flash-1214": {
-   "calls": 253,
-   "counted_est": 7257320,
+   "calls": 6,
+   "counted_est": 211555,
    "passed": 0,
-   "problems": 13,
-   "fails": 47,
-   "junk": 5
-  },
-  "NemoChonk-Nano-95B-A7B-OXIL-Q3-MTP": {
-   "calls": 86,
-   "counted_est": 0,
-   "passed": 0,
-   "problems": 0,
+   "problems": 4,
    "fails": 0,
    "junk": 0
   }
  },
  "errors": 0,
- "junk_retries": 5,
- "q3_repair_rounds": 54,
- "q3_repair_closes": 1,
+ "junk_retries": 0,
+ "q3_repair_rounds": 0,
+ "q3_repair_closes": 0,
  "q3_repair_whole_closes": 0,
- "q3_repair_subgoal_closes": 1,
+ "q3_repair_subgoal_closes": 0,
  "problem_list": {
-  "Erdos723.erdos_723.variants.leq_11": {
-   "id": "Erdos723.erdos_723.variants.leq_11",
-   "result": "draft",
-   "title": "Erdos723.erdos_723.variants.leq_11",
-   "kind": "known",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "difficulty": 21,
-   "ts": "02:45:31",
-   "draft": true
-  },
-  "Erdos23.erdos_23.variants.n5": {
-   "id": "Erdos23.erdos_23.variants.n5",
-   "result": "draft",
-   "title": "Erdos23.erdos_23.variants.n5",
-   "kind": "known",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "difficulty": 22,
-   "ts": "03:21:50",
-   "draft": true
-  },
-  "Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R3.H2.R2.H3.R1.H3": {
-   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R3.H2.R2.H3.R1.H3",
-   "result": "draft",
-   "title": "Step H3 of Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R3.H2.R2.H3",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "07:06:17",
-   "draft": true
-  },
-  "Erdos950.erdos_950.variants.weaker_pi.R2.H2.R2.H2.R1.H1": {
-   "id": "Erdos950.erdos_950.variants.weaker_pi.R2.H2.R2.H2.R1.H1",
-   "result": "draft",
-   "title": "Step H1 of Erdos950.erdos_950.variants.weaker_pi.R2.H2.R2.H2",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "05:14:14",
-   "draft": true
-  },
-  "HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R3.H3.R1.H1.R1.H3.R1.H4": {
-   "id": "HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R3.H3.R1.H1.R1.H3.R1.H4",
-   "result": "draft",
-   "title": "Step H4 of HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R3.H3.R1.H1.R1.H3",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "06:34:20",
-   "draft": true
-  },
-  "oeis-a090075.R1.H1": {
-   "id": "oeis-a090075.R1.H1",
-   "result": "draft",
-   "title": "Step H1 of A090075: (Presumed) number of palindromes in the Reverse and Add! trajectory of 10^n.",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "06:13:58",
-   "draft": true
-  },
-  "Erdos203.erdos_203.R1.H1.R1.H1": {
-   "id": "Erdos203.erdos_203.R1.H1.R1.H1",
-   "result": "draft",
-   "title": "Step H1 of Erdos203.erdos_203.R1.H1",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "07:40:22",
-   "draft": true
-  },
-  "Erdos687.erdos_687.parts.iii.R2.H2": {
-   "id": "Erdos687.erdos_687.parts.iii.R2.H2",
-   "result": "draft",
-   "title": "Step H2 of Erd\u0151s Problem 687 \u2014 iii",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "08:43:43",
-   "draft": true
-  },
-  "oeis-a398140.R1.H2": {
-   "id": "oeis-a398140.R1.H2",
+  "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.R1.H2.R1.H2.R1.H1": {
+   "id": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.R1.H2.R1.H2.R1.H1",
    "result": "none",
-   "title": "Step H2 of A398140: Numbers m such that the distinct prime factors of the product m*(m+1)*(m+2)*(m+3) are all consecutive primes beginning with 2 (tha",
+   "title": "Step H1 of MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.R1.H2.R1.H2",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "06:35:32"
+   "ts": "09:38:26"
   },
-  "oeis-a086818.R1.H2.R1.H2": {
-   "id": "oeis-a086818.R1.H2.R1.H2",
+  "oeis-a399492.R2.H1": {
+   "id": "oeis-a399492.R2.H1",
    "result": "none",
-   "title": "Step H2 of oeis-a086818.R1.H2",
+   "title": "Step H1 of A399492: a(0) = 0, a(1) = 1; for n >= 2, a(n) = a(n-1) + 1 + c(n), where c(n) is the number of pairs 0 <= i < j < n with a(j) - a(i) = a(n-",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "07:07:33"
+   "ts": "09:38:28"
   },
-  "oeis-a371512.R1.H2.R1.H3": {
-   "id": "oeis-a371512.R1.H2.R1.H3",
+  "mo-308823.R2.H1": {
+   "id": "mo-308823.R2.H1",
    "result": "none",
-   "title": "Step H3 of oeis-a371512.R1.H2",
+   "title": "Step H1 of Is $\\Box_{n\\in\\omega} \\mathbb{R}$ metacompact?",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "08:08:12"
+   "ts": "09:38:32"
   },
-  "aist-loebl-komlos-sos-conjecture.R2.H2.R1.H2.R1.H1.R1.H1": {
-   "id": "aist-loebl-komlos-sos-conjecture.R2.H2.R1.H2.R1.H1.R1.H1",
-   "result": "draft",
-   "title": "Step H1 of aist-loebl-komlos-sos-conjecture.R2.H2.R1.H2.R1.H1",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "09:10:37",
-   "draft": true
-  },
-  "Erdos295.erdos_295.R1.H2.R1.H2.R1.H2": {
-   "id": "Erdos295.erdos_295.R1.H2.R1.H2.R1.H2",
+  "Erdos950.erdos_950.parts.iii.R1.H2.R2.H2": {
+   "id": "Erdos950.erdos_950.parts.iii.R1.H2.R2.H2",
    "result": "none",
-   "title": "Step H2 of Erdos295.erdos_295.R1.H2.R1.H2",
+   "title": "Step H2 of Erdos950.erdos_950.parts.iii.R1.H2",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "09:13:54"
+   "ts": "09:38:34"
   }
  }
 }

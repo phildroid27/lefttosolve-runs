@@ -891,3 +891,45 @@
 09:33:58 Q3 request model=NemoChonk-Nano-95B-A7B-OXIL-Q3-MTP reasoning_effort=high max_tokens=16384 timeout=3420s X-Left-To-Solve=idle-only
 09:34:49 STOP file present; ending 24/7 run
 09:34:49 LTS 2026-12-30: 13 problems, 0 Lean-passed, 9 drafts, 339 calls, ~7.3M counted. deepseek-v4.1-flash-1214 0/13, NemoChonk-Nano-95B-A7B-OXIL-Q3-MTP 0/0 Q3 repair closes 1 (whole 0, subgoals 1) in 54 repair rounds.
+09:34:55 push rc=0 
+09:34:55 NAS log appended at \\MulTeraNAS\Share\ROMS\lefttosolve\lts_log.md
+09:34:55 === end
+09:36:45 released stale lease -> 200
+09:36:48 released stale lease -> 200
+09:36:51 released stale lease -> 200
+09:36:54 released stale lease -> 200
+09:36:54 start meters: key1 remaining=7577435 key2 remaining=0 (floors 300,000 / 1,200,000)
+09:36:54 daily_queue.json stale (day=2026-12-29, today=2026-12-30); will fall back to live query
+09:37:01 offline pool 0 tractable ['known'] problems (diff <= 30)
+09:37:01 === start v2 k96; lean_ready=True models=['free/deepseek-v4.1-flash-1214'] workers=4 rounds=5 max_rpm=4 daily_queue=0
+09:37:05 desk next step -> 503 {"error":"steps_paused","hint":"Problems with steps are paused while the list of solved steps is renewed. Problems nobody has split yet are open (tools/oma.sh n
+09:38:15 [free/deepseek-v4.1-flash-1214] easy filter: MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.R1.H2.R1.H2.R1.H1 score 12.0 band hard
+09:38:19 easy filter: refreshed 166 unsolved known; 2 available; bands {'medium': 1, 'hard': 1}
+09:38:19 [free/deepseek-v4.1-flash-1214] easy filter: oeis-a399492.R2.H1 score 60.0 band medium
+09:38:26 [free/deepseek-v4.1-flash-1214] took MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.R1.H2.R1.H2.R1.H1 (step, diff None)
+09:38:27 easy filter score failed for mo-308823.R2.H1: PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\PHILIP~1\\flint-agent\\lts\\easy_filter\\rankings.json.tmp' -> 'C:\\Users\\PHILIP~1\\flint-agent\\lts\\easy_filter\\rankings.json'
+09:38:27 [free/deepseek-v4.1-flash-1214] easy filter: Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 score 44.0 band hard
+09:38:27 staged merged source(s): OMAReductions.R_MaximalPrimeGap_shanks_maximal_prime_gap_conjecture_R1_H2_R1_H2_R1, OMAReductions.R_MaximalPrimeGap_shanks_maximal_prime_gap_conjecture_R1_H2_R1, OMAReductions.R_MaximalPrimeGap_shanks_maximal_prime_gap_conjecture_R1
+09:38:27 hybrid mode -> GUIDED (key1 effective remaining 7577435)
+09:38:27 [free/deepseek-v4.1-flash-1214] MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.R1.H2.R1.H2.R1.H1 hybrid mode at start: GUIDED
+09:38:27 [free/deepseek-v4.1-flash-1214] MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.R1.H2.R1.H2.R1.H1 Stage 1: launching 4 parallel DeepSeek drafts (repairs=2)
+09:38:28 [free/deepseek-v4.1-flash-1214] took oeis-a399492.R2.H1 (step, diff None)
+09:38:28 staged merged source(s): OMAReductions.R_oeis_a399492_R2, OMAStatements.S_oeis_a399492
+09:38:29 [free/deepseek-v4.1-flash-1214] oeis-a399492.R2.H1 hybrid mode at start: GUIDED
+09:38:29 [free/deepseek-v4.1-flash-1214] oeis-a399492.R2.H1 Stage 1: launching 4 parallel DeepSeek drafts (repairs=2)
+09:38:32 [free/deepseek-v4.1-flash-1214] took mo-308823.R2.H1 (step, diff None)
+09:38:33 staged merged source(s): OMAReductions.R_mo_308823_R2, OMAStatements.S_mo_308823
+09:38:33 [free/deepseek-v4.1-flash-1214] mo-308823.R2.H1 hybrid mode at start: GUIDED
+09:38:33 [free/deepseek-v4.1-flash-1214] mo-308823.R2.H1 Stage 1: launching 4 parallel DeepSeek drafts (repairs=2)
+09:38:34 [free/deepseek-v4.1-flash-1214] took Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 (step, diff None)
+09:38:34 staged merged source(s): OMAReductions.R_Erdos950_erdos_950_parts_iii_R1_H2_R2, OMAReductions.R_Erdos950_erdos_950_parts_iii_R1
+09:38:34 [free/deepseek-v4.1-flash-1214] Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 hybrid mode at start: GUIDED
+09:38:34 [free/deepseek-v4.1-flash-1214] Erdos950.erdos_950.parts.iii.R1.H2.R2.H2 Stage 1: launching 4 parallel DeepSeek drafts (repairs=2)
+09:38:34 free/deepseek-v4.1-flash-1214 on key1: 7s in 4054 out 413 ~counted 22,335 (rem before 7,577,435) fin=stop
+09:38:54 free/deepseek-v4.1-flash-1214 on key1: 20s in 6438 out 536 ~counted 34,870 (rem before 7,577,435) fin=stop
+09:39:17 free/deepseek-v4.1-flash-1214 on key1: 42s in 5195 out 1236 ~counted 32,155 (rem before 7,555,100) fin=stop
+09:40:07 free/deepseek-v4.1-flash-1214 on key1: 99s in 4055 out 3908 ~counted 39,815 (rem before 7,577,435) fin=stop
+09:40:18 free/deepseek-v4.1-flash-1214 on key1: 105s in 6430 out 1254 ~counted 38,420 (rem before 7,577,435) fin=stop
+09:40:49 free/deepseek-v4.1-flash-1214 on key1: 134s in 5185 out 3607 ~counted 43,960 (rem before 7,555,100) fin=stop
+09:40:51 STOP file present; ending 24/7 run
+09:40:51 LTS 2026-12-30: 4 problems, 0 Lean-passed, 0 drafts, 6 calls, ~0.2M counted. deepseek-v4.1-flash-1214 0/4 Q3 repair closes 1 (whole 0, subgoals 1) in 54 repair rounds.
