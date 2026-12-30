@@ -6660,3 +6660,44 @@
 23:38:31 free/deepseek-v4.1-flash-1214 on key1: 57s in 4920 out 363 ~counted 26,415 (rem before 18,730,305) fin=stop
 23:38:35 STOP file present; ending 24/7 run
 23:38:35 LTS 2026-12-29: 504 problems, 0 Lean-passed, 21 drafts, 491 calls, ~9.4M counted. deepseek-v4.1-flash-1214 0/504, NemoChonk-Nano-95B-A7B-OXIL-Q3-MTP 0/0 Q3 repair closes 0 (whole 0, subgoals 0) in 46 repair rounds.
+23:38:42 push rc=0 
+23:38:43 NAS log appended at \\MulTeraNAS\Share\ROMS\lefttosolve\lts_log.md
+23:38:43 === end
+23:38:45 free/deepseek-v4.1-flash-1214 on key1: 72s in 4915 out 328 ~counted 26,215 (rem before 18,730,305) fin=stop
+23:39:54 free/deepseek-v4.1-flash-1214 on key1: 140s in None out None ~counted 0 (rem before 18,730,305) fin=length txt='The user message is in English, so I will respond in English. Let me analyze the problem carefully.\n\nThe target is:\n```l'
+23:41:24 released stale lease -> 200
+23:41:27 released stale lease -> 200
+23:41:30 released stale lease -> 200
+23:41:33 released stale lease -> 200
+23:41:34 start meters: key1 remaining=18595000 key2 remaining=0 (floors 300,000 / 1,200,000)
+23:41:34 loaded 0 prepped problems from daily_queue.json
+23:41:39 offline pool 2 tractable ['known'] problems (diff <= 30)
+23:41:39 === start v2 k96; lean_ready=True models=['free/deepseek-v4.1-flash-1214'] workers=4 rounds=5 max_rpm=4 daily_queue=0
+23:41:52 desk next step -> 503 error code: 1102
+
+23:41:53 [free/deepseek-v4.1-flash-1214] took Erdos723.erdos_723.variants.leq_11 (known, diff 21) [seeded]
+23:41:54 hybrid mode -> GUIDED (key1 effective remaining 18595000)
+23:41:54 [free/deepseek-v4.1-flash-1214] Erdos723.erdos_723.variants.leq_11 hybrid mode at start: GUIDED
+23:41:54 [free/deepseek-v4.1-flash-1214] Erdos723.erdos_723.variants.leq_11 Stage 1: launching 4 parallel DeepSeek drafts (repairs=2)
+23:41:55 desk next step -> 503 error code: 1102
+
+23:41:56 [free/deepseek-v4.1-flash-1214] took Erdos23.erdos_23.variants.n5 (known, diff 22) [seeded]
+23:41:56 [free/deepseek-v4.1-flash-1214] Erdos23.erdos_23.variants.n5 hybrid mode at start: GUIDED
+23:41:56 [free/deepseek-v4.1-flash-1214] Erdos23.erdos_23.variants.n5 Stage 1: launching 4 parallel DeepSeek drafts (repairs=2)
+23:41:58 desk next step -> 503 error code: 1102
+
+23:42:15 free/deepseek-v4.1-flash-1214 on key1: 18s in 15834 out 258 ~counted 80,460 (rem before 18,595,000) fin=stop
+23:42:16 free/deepseek-v4.1-flash-1214 on key1: 21s in 17589 out 1868 ~counted 97,285 (rem before 18,595,000) fin=stop
+23:42:57 free/deepseek-v4.1-flash-1214 on key1: 41s in 16205 out 1272 ~counted 87,385 (rem before 18,417,255) fin=stop
+23:43:00 free/deepseek-v4.1-flash-1214 on key1: 66s in 17580 out 12 ~counted 87,960 (rem before 18,595,000) fin=stop txt="You're talking to DeepSeek, from DeepSeek."
+23:43:00 [free/deepseek-v4.1-flash-1214] Erdos723.erdos_723.variants.leq_11 s1.d0.r0 junk reply (no_lean_block); retrying
+23:43:14 free/deepseek-v4.1-flash-1214 on key1: 80s in 17597 out 12 ~counted 88,045 (rem before 18,595,000) fin=stop txt="You're talking to DeepSeek, from DeepSeek."
+23:43:14 [free/deepseek-v4.1-flash-1214] Erdos723.erdos_723.variants.leq_11 s1.d1.r0 junk reply (no_lean_block); retrying
+23:43:21 free/deepseek-v4.1-flash-1214 on key1: 84s in 15841 out 2332 ~counted 90,865 (rem before 18,595,000) fin=stop
+23:43:45 free/deepseek-v4.1-flash-1214 on key1: 109s in 15824 out 305 ~counted 80,645 (rem before 18,595,000) fin=stop
+23:43:46 free/deepseek-v4.1-flash-1214 on key1: 110s in 14559 out 1318 ~counted 79,385 (rem before 18,595,000) fin=stop
+23:44:00 free/deepseek-v4.1-flash-1214 on key1: 60s in 17643 out 12 ~counted 88,275 (rem before 18,241,910) fin=stop txt="You're talking to DeepSeek, from DeepSeek."
+23:44:00 [free/deepseek-v4.1-flash-1214] Erdos723.erdos_723.variants.leq_11 s1.d0.r1 junk reply (no_lean_block); retrying
+23:44:39 free/deepseek-v4.1-flash-1214 on key1: 38s in 17705 out 2249 ~counted 99,770 (rem before 17,814,695) fin=stop
+23:44:44 STOP file present; ending 24/7 run
+23:44:44 LTS 2026-12-29: 2 problems, 0 Lean-passed, 0 drafts, 10 calls, ~0.9M counted. deepseek-v4.1-flash-1214 0/2 Q3 repair closes 0 (whole 0, subgoals 0) in 46 repair rounds.

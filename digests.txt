@@ -33,3 +33,4 @@ LTS 2026-12-28: 0 problems, 0 Lean-passed, 0 drafts, 0 calls, ~0.0M counted.
 LTS 2026-12-28: 85 problems, 0 Lean-passed, 81 drafts, 431 calls, ~7.8M counted. deepseek-v4.1-flash-1214 0/85, qwen-3.8-max 0/0
 LTS 2026-12-29: 40 problems, 0 Lean-passed, 36 drafts, 937 calls, ~15.9M counted. deepseek-v4.1-flash-1214 0/40, NemoChonk-Nano-95B-A7B-OXIL-Q3-MTP 0/0
 LTS 2026-12-29: 504 problems, 0 Lean-passed, 21 drafts, 491 calls, ~9.4M counted. deepseek-v4.1-flash-1214 0/504, NemoChonk-Nano-95B-A7B-OXIL-Q3-MTP 0/0 Q3 repair closes 0 (whole 0, subgoals 0) in 46 repair rounds.
+LTS 2026-12-29: 2 problems, 0 Lean-passed, 0 drafts, 10 calls, ~0.9M counted. deepseek-v4.1-flash-1214 0/2 Q3 repair closes 0 (whole 0, subgoals 0) in 46 repair rounds.
