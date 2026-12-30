@@ -1,21 +1,21 @@
 {
- "calls": 937,
- "counted_est": 15898590,
- "problems": 40,
+ "calls": 491,
+ "counted_est": 9364175,
+ "problems": 504,
  "passed": 0,
- "drafts": 36,
+ "drafts": 21,
  "prs": 0,
  "by_model": {
   "free/deepseek-v4.1-flash-1214": {
-   "calls": 653,
-   "counted_est": 15898590,
+   "calls": 392,
+   "counted_est": 9364175,
    "passed": 0,
-   "problems": 40,
-   "fails": 177,
-   "junk": 82
+   "problems": 504,
+   "fails": 91,
+   "junk": 12
   },
   "NemoChonk-Nano-95B-A7B-OXIL-Q3-MTP": {
-   "calls": 284,
+   "calls": 99,
    "counted_est": 0,
    "passed": 0,
    "problems": 0,
@@ -24,363 +24,4064 @@
   }
  },
  "errors": 0,
- "junk_retries": 82,
+ "junk_retries": 12,
+ "q3_repair_rounds": 46,
+ "q3_repair_closes": 0,
+ "q3_repair_whole_closes": 0,
+ "q3_repair_subgoal_closes": 0,
  "problem_list": {
-  "wp-hodge-conjecture.R2.H1.R1.H2.R2.H1": {
-   "id": "wp-hodge-conjecture.R2.H1.R1.H2.R2.H1",
+  "oeis-a186265.R3.H1": {
+   "id": "oeis-a186265.R3.H1",
    "result": "draft",
-   "title": "Step H1 of wp-hodge-conjecture.R2.H1.R1.H2",
+   "title": "Step H1 of A186265: a(n) = b_f(n) where f is the 2-periodic sequence f(k) = (-1)^k (see comments).",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "17:25:06",
+   "ts": "05:59:15",
    "draft": true
   },
-  "mo-315708.R1.H2.R1.H2": {
-   "id": "mo-315708.R1.H2.R1.H2",
+  "mo-292969.R1.H1": {
+   "id": "mo-292969.R1.H1",
    "result": "draft",
-   "title": "Step H2 of mo-315708.R1.H2",
+   "title": "Step H1 of 2-generator subgroups of an Artin group of small type",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "17:32:09",
+   "ts": "06:53:34",
    "draft": true
   },
-  "arxiv-2008.00561.R3.H2": {
-   "id": "arxiv-2008.00561.R3.H2",
+  "wpc-omega-equals-two.R1.H1": {
+   "id": "wpc-omega-equals-two.R1.H1",
    "result": "draft",
-   "title": "Step H2 of Tree pivot-minors and linear rank-width",
+   "title": "Step H1 of Is the exponent of matrix multiplication \u03c9 equal to 2?",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "16:51:01",
+   "ts": "05:33:01",
    "draft": true
   },
-  "Erdos1052.erdos_1052.R2.H1.R2.H2.R1.H2.R2.H2": {
-   "id": "Erdos1052.erdos_1052.R2.H1.R2.H2.R1.H2.R2.H2",
+  "Erdos13.erdos_13.variants.general.R1.H1": {
+   "id": "Erdos13.erdos_13.variants.general.R1.H1",
    "result": "draft",
-   "title": "Step H2 of Erdos1052.erdos_1052.R2.H1.R2.H2.R1.H2",
+   "title": "Step H1 of Erd\u0151s Problem 13 \u2014 general",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "16:51:26",
+   "ts": "05:22:32",
    "draft": true
   },
-  "Erdos886.erdos_886.R2.H2": {
-   "id": "Erdos886.erdos_886.R2.H2",
+  "Erdos30.erdos_30.R2.H1.R2.H2.R1.H2": {
+   "id": "Erdos30.erdos_30.R2.H1.R2.H2.R1.H2",
    "result": "draft",
-   "title": "Step H2 of Erd\u0151s Problem 886",
+   "title": "Step H2 of Erdos30.erdos_30.R2.H1.R2.H2",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "18:43:53",
+   "ts": "07:25:23",
    "draft": true
   },
-  "oeis-a006093.R2.H2.R1.H1.R1.H2.R1.H3": {
-   "id": "oeis-a006093.R2.H2.R1.H1.R1.H2.R1.H3",
+  "Erdos626.erdos_626.parts.ii.R1.H2.R1.H1": {
+   "id": "Erdos626.erdos_626.parts.ii.R1.H2.R1.H1",
    "result": "draft",
-   "title": "Step H3 of oeis-a006093.R2.H2.R1.H1.R1.H2",
+   "title": "Step H1 of Erdos626.erdos_626.parts.ii.R1.H2",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "18:30:27",
+   "ts": "07:28:42",
    "draft": true
   },
-  "Mandelbrot.density_of_hyperbolicity.R1.H2.R1.H2": {
-   "id": "Mandelbrot.density_of_hyperbolicity.R1.H2.R1.H2",
+  "mo-365478.R1.H2": {
+   "id": "mo-365478.R1.H2",
    "result": "draft",
-   "title": "Step H2 of Mandelbrot.density_of_hyperbolicity.R1.H2",
+   "title": "Step H2 of Differential birational equivalence",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "18:26:30",
+   "ts": "07:20:14",
    "draft": true
   },
-  "Erdos141.erdos_141.R3.H2": {
-   "id": "Erdos141.erdos_141.R3.H2",
-   "result": "draft",
-   "title": "Step H2 of Erd\u0151s Problem 141",
+  "oeis-a103785.R1.H2": {
+   "id": "oeis-a103785.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A103785: Primes of the form A019565(2^n-1-k)+A019565(k) with minimum k.",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "18:34:28",
-   "draft": true
+   "ts": "06:54:51"
   },
-  "oeis-a365020.R2.H1": {
-   "id": "oeis-a365020.R2.H1",
+  "mo-324100.R1.H2": {
+   "id": "mo-324100.R1.H2",
    "result": "draft",
-   "title": "Step H1 of A365020: Solutions k to the Diophantine equation k^5 = Sum{i=1..7} yi^5 with positive y_i.",
+   "title": "Step H2 of Consecutive integers each of which has a large prime factor",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "19:07:25",
+   "ts": "07:35:11",
    "draft": true
   },
-  "OpenQuantumProblem35.ame_10_10_open.R2.H1": {
-   "id": "OpenQuantumProblem35.ame_10_10_open.R2.H1",
+  "Erdos11.erdos_11.variants.finite_bound2.R1.H2.R1.H2": {
+   "id": "Erdos11.erdos_11.variants.finite_bound2.R1.H2.R1.H2",
    "result": "draft",
-   "title": "Step H1 of Open Quantum Problem 35: existence of absolutely maximally entangled pure states \u2014 ame 10 10 open",
+   "title": "Step H2 of Erdos11.erdos_11.variants.finite_bound2.R1.H2",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "19:36:41",
+   "ts": "07:35:11",
    "draft": true
   },
-  "oeis-a249949.R1.H2": {
-   "id": "oeis-a249949.R1.H2",
+  "oeis-a275972.R2.H3": {
+   "id": "oeis-a275972.R2.H3",
    "result": "draft",
-   "title": "Step H2 of A249949: Number of generations between each single 1 in the Kolakoski sequence A000002 and its nearest double 1 ancestor.",
+   "title": "Step H3 of A275972: Number of strict knapsack partitions of n.",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "19:27:17",
+   "ts": "07:35:11",
    "draft": true
   },
-  "oeis-a002387.R1.H2": {
-   "id": "oeis-a002387.R1.H2",
-   "result": "draft",
-   "title": "Step H2 of A002387: Least k such that H(k) > n, where H(k) is the harmonic number Sum_{i=1..k} 1/i.",
+  "oeis-a357735.R2.H1": {
+   "id": "oeis-a357735.R2.H1",
+   "result": "none",
+   "title": "Step H1 of A357735: a(1)=1, a(2)=2. Thereafter a(n+1) is least k != partial sum s(n) which has not occurred earlier, such that gcd(k, s(n)) > 1.",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "19:42:14",
-   "draft": true
+   "ts": "07:31:54"
   },
-  "mse-3534503.R3.H2": {
-   "id": "mse-3534503.R3.H2",
-   "result": "draft",
-   "title": "Step H2 of Conjecture : an odd perfect square $n>1$ raised to the $m$-th power is never divisible by the sum of $n$'s divisors",
+  "oeis-a082991.R1.H2": {
+   "id": "oeis-a082991.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A082991: a(1) = 1 and for n > 1, a(n) = 2 * length of the cycle reached for the map x -> A062401(x), starting at n [where A062401(n) = phi(",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "19:34:03",
-   "draft": true
+   "ts": "07:32:04"
   },
-  "OeisA110475.conjecture.R3.H3": {
-   "id": "OeisA110475.conjecture.R3.H3",
-   "result": "draft",
-   "title": "Step H3 of Number of symbols '*' and '^' to write the canonical prime factorization of n",
+  "oeis-a077038.R2.H1": {
+   "id": "oeis-a077038.R2.H1",
+   "result": "none",
+   "title": "Step H1 of A077038: Least difference of primes p, q such that p < n^3 < q.",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "20:27:33",
-   "draft": true
+   "ts": "07:35:37"
   },
-  "VizingConjecture.vizing_conjecture.R2.H2.R2.H2": {
-   "id": "VizingConjecture.vizing_conjecture.R2.H2.R2.H2",
-   "result": "draft",
-   "title": "Step H2 of VizingConjecture.vizing_conjecture.R2.H2",
+  "Andrica.andrica_conjecture.R3.H2.R1.H1": {
+   "id": "Andrica.andrica_conjecture.R3.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Andrica.andrica_conjecture.R3.H2",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "20:07:08",
-   "draft": true
+   "ts": "07:35:38"
   },
-  "OeisA245212.conjecture.R1.H2.R1.H2.R1.H2": {
-   "id": "OeisA245212.conjecture.R1.H2.R1.H2.R1.H2",
-   "result": "draft",
-   "title": "Step H2 of OeisA245212.conjecture.R1.H2.R1.H2",
+  "Erdos357.erdos_357.parts.i.R1.H1.R1.H1": {
+   "id": "Erdos357.erdos_357.parts.i.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos357.erdos_357.parts.i.R1.H1",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "20:14:17",
-   "draft": true
+   "ts": "07:35:44"
   },
-  "Erdos910.erdos_910.parts.i.R1.H2.R1.H2": {
-   "id": "Erdos910.erdos_910.parts.i.R1.H2.R1.H2",
-   "result": "draft",
-   "title": "Step H2 of Erdos910.erdos_910.parts.i.R1.H2",
+  "oeis-a350012.R1.H2": {
+   "id": "oeis-a350012.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A350012: Number of ways to write n as 4*x^4 + y^2 + (z^2 + 4^w)/2 with x,y,z,w nonnegative integers.",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "20:29:08",
-   "draft": true
+   "ts": "07:35:48"
   },
-  "OeisA234246.conjecture_3.R1.H2": {
-   "id": "OeisA234246.conjecture_3.R1.H2",
-   "result": "draft",
-   "title": "Step H2 of Number of integers $0 < k < n$ such that $k \\phi(n - k) + 1$ is a square \u2014 conjecture 3",
+  "oeis-a238940.R1.H3": {
+   "id": "oeis-a238940.R1.H3",
+   "result": "none",
+   "title": "Step H3 of A238940: Powers of 4 without the digit '0' in their decimal expansion.",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "20:50:48",
-   "draft": true
+   "ts": "07:46:48"
   },
-  "Erdos40.erdos_40.variants.weaker.R3.H2": {
-   "id": "Erdos40.erdos_40.variants.weaker.R3.H2",
-   "result": "draft",
+  "mo-514194.R1.H2": {
+   "id": "mo-514194.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Are these Ramanujan-like formulas for $1/\\pi^2$ new?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:46:58"
+  },
+  "oeis-a245853.R1.H2": {
+   "id": "oeis-a245853.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A245853: Powers of 12 without the digit '0' in their decimal expansion.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:47:04"
+  },
+  "Erdos142.erdos_142.variants.lower.R2.H1.R3.H2.R1.H1.R2.H3": {
+   "id": "Erdos142.erdos_142.variants.lower.R2.H1.R3.H2.R1.H1.R2.H3",
+   "result": "none",
+   "title": "Step H3 of Erdos142.erdos_142.variants.lower.R2.H1.R3.H2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:47:09"
+  },
+  "Erdos1004.erdos_1004.R1.H2": {
+   "id": "Erdos1004.erdos_1004.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 1004",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:50:22"
+  },
+  "CongruentNumber.Tunnell_odd.R2.H1.R2.H3": {
+   "id": "CongruentNumber.Tunnell_odd.R2.H1.R2.H3",
+   "result": "none",
+   "title": "Step H3 of CongruentNumber.Tunnell_odd.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:50:24"
+  },
+  "mo-404618.R1.H2": {
+   "id": "mo-404618.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Oscillator in Langton's ant",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:50:30"
+  },
+  "mo-463137.R1.H1.R1.H2": {
+   "id": "mo-463137.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of mo-463137.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:50:34"
+  },
+  "oeis-a274260.R1.H2.R1.H1": {
+   "id": "oeis-a274260.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a274260.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:51:01"
+  },
+  "oeis-a109925.R2.H1.R1.H2": {
+   "id": "oeis-a109925.R2.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a109925.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:51:03"
+  },
+  "Erdos1052.erdos_1052.R3.H2.R2.H2.R1.H3": {
+   "id": "Erdos1052.erdos_1052.R3.H2.R2.H2.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Erdos1052.erdos_1052.R3.H2.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:51:03"
+  },
+  "oeis-a064591.R1.H2": {
+   "id": "oeis-a064591.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A064591: Nonunitary perfect numbers: k is the sum of its nonunitary divisors; i.e., k = sigma(k) - usigma(k).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:51:07"
+  },
+  "oeis-a190638.R2.H1": {
+   "id": "oeis-a190638.R2.H1",
+   "result": "none",
+   "title": "Step H1 of A190638: Numbers n such that with b=n*(2n-1) two remainders x and y are defined via x = 2^(b-1) -1 mod b and y = (2*n-1)^(b-1) - 1 mod b wh",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:51:33"
+  },
+  "Green46.green_46.improve_upper_conjectured.R1.H2.R1.H2": {
+   "id": "Green46.green_46.improve_upper_conjectured.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Green46.green_46.improve_upper_conjectured.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:51:36"
+  },
+  "arxiv-2506.06463.R1.H2": {
+   "id": "arxiv-2506.06463.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Galois groups of random integer matrices",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:51:40"
+  },
+  "OeisA91591.conjecture.R1.H2.R1.H1": {
+   "id": "OeisA91591.conjecture.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of OeisA91591.conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:51:42"
+  },
+  "OeisA109671.conjecture.R1.H2.R2.H1": {
+   "id": "OeisA109671.conjecture.R1.H2.R2.H1",
+   "result": "none",
+   "title": "Step H1 of OeisA109671.conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:55:00"
+  },
+  "alspach-hamilton-decomposition-abelian-cayley.R1.H2.R2.H1.R1.H2": {
+   "id": "alspach-hamilton-decomposition-abelian-cayley.R1.H2.R2.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of alspach-hamilton-decomposition-abelian-cayley.R1.H2.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:55:03"
+  },
+  "Erdos288.erdos_288.R5.H2": {
+   "id": "Erdos288.erdos_288.R5.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 288",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:55:12"
+  },
+  "oeis-a246133.R1.H1.R2.H1": {
+   "id": "oeis-a246133.R1.H1.R2.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a246133.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:56:07"
+  },
+  "mo-326123.R1.H2": {
+   "id": "mo-326123.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A006517: Integers with $n\\mid 2^n+2$",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:56:17"
+  },
+  "mo-513120.R1.H1": {
+   "id": "mo-513120.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Must every even losing position in the subtract-a-prime-divisor game have at most two distinct odd prime factors?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:56:23"
+  },
+  "tau-conjecture.R1.H2": {
+   "id": "tau-conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Shub\u2013Smale \u03c4-conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:56:28"
+  },
+  "Schinzel.schinzel_conjecture.R1.H2.R2.H1.R1.H2": {
+   "id": "Schinzel.schinzel_conjecture.R1.H2.R2.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Schinzel.schinzel_conjecture.R1.H2.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:59:41"
+  },
+  "opg-coloring-the-union-of-degenerate-graphs.R3.H2": {
+   "id": "opg-coloring-the-union-of-degenerate-graphs.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Coloring the union of degenerate graphs",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:59:44"
+  },
+  "AlgebraicNormality.irrational_algebraic_absolutely_normal.R2.H1": {
+   "id": "AlgebraicNormality.irrational_algebraic_absolutely_normal.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Normality of Irrational Algebraic Numbers \u2014 irrational algebraic absolutely normal",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:59:51"
+  },
+  "Erdos931.erdos_931.R1.H2": {
+   "id": "Erdos931.erdos_931.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 931",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "07:59:53"
+  },
+  "oeis-a217501.R1.H1": {
+   "id": "oeis-a217501.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A217501: Primes of the form 2*n^2 + 78*n + 37.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:00:17"
+  },
+  "wp-conference-graph.R2.H1.R1.H2": {
+   "id": "wp-conference-graph.R2.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of wp-conference-graph.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:00:20"
+  },
+  "mse-1595838.R1.H2.R2.H1.R1.H2": {
+   "id": "mse-1595838.R1.H2.R2.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of mse-1595838.R1.H2.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:00:26"
+  },
+  "oeis-a269740.R1.H3.R1.H1": {
+   "id": "oeis-a269740.R1.H3.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a269740.R1.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:00:37"
+  },
+  "Green61.green_61.R2.H2.R3.H1": {
+   "id": "Green61.green_61.R2.H2.R3.H1",
+   "result": "none",
+   "title": "Step H1 of Green61.green_61.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:00:50"
+  },
+  "oeis-a056851.R1.H2": {
+   "id": "oeis-a056851.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A056851: Integers n such that the number of digits in n! is a cube.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:00:56"
+  },
+  "oeis-a066868.R2.H1": {
+   "id": "oeis-a066868.R2.H1",
+   "result": "none",
+   "title": "Step H1 of A066868: a(n) is the least k such that n + Sum_{i=1..k} A005385(i) is prime; or 0 if none exists.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:00:58"
+  },
+  "wpc-smale-6-central-configurations.R2.H2.R1.H2": {
+   "id": "wpc-smale-6-central-configurations.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of wpc-smale-6-central-configurations.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:01:01"
+  },
+  "OeisA218585.conjecture_1.R1.H2": {
+   "id": "OeisA218585.conjecture_1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Partitions $n = x + y$ with $x^2 + xy + y^2$ prime \u2014 conjecture 1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:15:06"
+  },
+  "wp-nakai-conjecture.R2.H1": {
+   "id": "wp-nakai-conjecture.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Nakai conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:15:12"
+  },
+  "oeis-a306826.R1.H2": {
+   "id": "oeis-a306826.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A306826: a(0) = 1; a(n) is the smallest integer k > a(n-1) such that 2^(k-1) == 1 (mod a(n-1)*k).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:15:16"
+  },
+  "OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.H2": {
+   "id": "OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of OeisA1599.eq_one_of_odd_of_a.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:15:18"
+  },
+  "Erdos142.erdos_142.variants.lower.R4.H1.R6.H2.R3.H2": {
+   "id": "Erdos142.erdos_142.variants.lower.R4.H1.R6.H2.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos142.erdos_142.variants.lower.R4.H1.R6.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:18:38"
+  },
+  "oeis-a143224.R1.H2.R1.H1": {
+   "id": "oeis-a143224.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a143224.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:18:38"
+  },
+  "oeis-a054925.R2.H2": {
+   "id": "oeis-a054925.R2.H2",
+   "result": "none",
+   "title": "Step H2 of A054925: a(n) = ceiling(n*(n-1)/4).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:18:42"
+  },
+  "opg-odd-incongruent-covering-systems.R1.H2": {
+   "id": "opg-odd-incongruent-covering-systems.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Odd incongruent covering systems",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:18:44"
+  },
+  "opg-bases-of-many-weights.R1.H1.R1.H2": {
+   "id": "opg-bases-of-many-weights.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of opg-bases-of-many-weights.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:19:12"
+  },
+  "OeisA153330.conjecture4.R3.H1": {
+   "id": "OeisA153330.conjecture4.R3.H1",
+   "result": "none",
+   "title": "Step H1 of Collatz step differences \u2014 conjecture4",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:19:14"
+  },
+  "OeisA237720.conjecture_3.R1.H2.R1.H2.R1.H2": {
+   "id": "OeisA237720.conjecture_3.R1.H2.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of OeisA237720.conjecture_3.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:19:21"
+  },
+  "oeis-a141399.R1.H2": {
+   "id": "oeis-a141399.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A141399: Positive integers k such that the distinct primes that divide k or k+1 form a set of consecutive primes. In other words, k is incl",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:19:30"
+  },
+  "oeis-a248029.R1.H1.R1.H1.R2.H2": {
+   "id": "oeis-a248029.R1.H1.R1.H1.R2.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a248029.R1.H1.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:19:49"
+  },
+  "PrimorialPrime.infinitely_many_primorial_primes.R2.H2.R1.H1": {
+   "id": "PrimorialPrime.infinitely_many_primorial_primes.R2.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of PrimorialPrime.infinitely_many_primorial_primes.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:19:51"
+  },
+  "Mathoverflow34145.rectangles_pack_unit_square.R2.H1.R1.H1": {
+   "id": "Mathoverflow34145.rectangles_pack_unit_square.R2.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Mathoverflow34145.rectangles_pack_unit_square.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:19:53"
+  },
+  "mse-470527.R2.H1": {
+   "id": "mse-470527.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Does the sum $\\sum_{n=1}^{\\infty}\\frac{\\tan n}{n^2}$ converge?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:19:56"
+  },
+  "oeis-a378550.R1.H2": {
+   "id": "oeis-a378550.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A378550: a(n) = 1 if sigma(n) >= 2*n-1, otherwise 0.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:23:19"
+  },
+  "oeis-a083214.R1.H2.R1.H2": {
+   "id": "oeis-a083214.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a083214.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:23:23"
+  },
+  "oeis-a005117.R1.H1.R1.H4": {
+   "id": "oeis-a005117.R1.H1.R1.H4",
+   "result": "none",
+   "title": "Step H4 of oeis-a005117.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:23:28"
+  },
+  "OeisA76495.conjecture.R1.H1.R1.H2": {
+   "id": "OeisA76495.conjecture.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of OeisA76495.conjecture.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:23:31"
+  },
+  "oeis-a160595.R1.H2.R1.H2": {
+   "id": "oeis-a160595.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a160595.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:23:57"
+  },
+  "DirichletCharacter.simple_prop_one_hundred.R1.H2.R1.H2.R1.H1": {
+   "id": "DirichletCharacter.simple_prop_one_hundred.R1.H2.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of DirichletCharacter.simple_prop_one_hundred.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:23:58"
+  },
+  "Mersenne.new_mersenne_conjecture.variants.prime.R1.H1": {
+   "id": "Mersenne.new_mersenne_conjecture.variants.prime.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Conjectures about Mersenne primes",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:24:01"
+  },
+  "Erdos138.erdos_138.variants.quotient.R1.H2.R1.H2": {
+   "id": "Erdos138.erdos_138.variants.quotient.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos138.erdos_138.variants.quotient.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:24:10"
+  },
+  "arxiv-2203.08178.R1.H2": {
+   "id": "arxiv-2203.08178.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A unified approach to embeddings of a line in 3-space",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:24:29"
+  },
+  "alspach-hamilton-decomposition-abelian-cayley.R3.H2": {
+   "id": "alspach-hamilton-decomposition-abelian-cayley.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Alspach's conjecture: Hamilton decompositions of Cayley graphs of abelian groups",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:24:36"
+  },
+  "opg-p-vs-bpp.R3.H2": {
+   "id": "opg-p-vs-bpp.R3.H2",
+   "result": "none",
+   "title": "Step H2 of P vs. BPP",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:24:38"
+  },
+  "Erdos677.erdos_677.R1.H4.R3.H2": {
+   "id": "Erdos677.erdos_677.R1.H4.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos677.erdos_677.R1.H4",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:24:40"
+  },
+  "MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture.R1.H2": {
+   "id": "MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Boyd's Strict Hierarchy Conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:33:12"
+  },
+  "oeis-a097144.R1.H1": {
+   "id": "oeis-a097144.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A097144: Primes not appearing in A097143.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:33:22"
+  },
+  "arxiv-2305.15293.R1.H2": {
+   "id": "arxiv-2305.15293.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Extending the support of $1$- and $2$-level densities for cusp form $L$-functions under square-root cancellation hypotheses",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:33:24"
+  },
+  "oeis-a324309.R1.H1": {
+   "id": "oeis-a324309.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A324309: Smallest number m such that m is not a multiple of 10 and m^n has two or more identical adjacent decimal digits.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:33:27"
+  },
+  "Erdos385.erdos_385.parts.i.R1.H2": {
+   "id": "Erdos385.erdos_385.parts.i.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 385 \u2014 i",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:36:42"
+  },
+  "wp-finite-lattice-representation-problem.R2.H1": {
+   "id": "wp-finite-lattice-representation-problem.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Finite lattice representation problem",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:36:47"
+  },
+  "opg-decomposing-a-connected-graph-into-paths.R2.H1": {
+   "id": "opg-decomposing-a-connected-graph-into-paths.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Decomposing a connected graph into paths.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:36:49"
+  },
+  "arxiv-2609.15591.R1.H2.R1.H2": {
+   "id": "arxiv-2609.15591.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of arxiv-2609.15591.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:37:00"
+  },
+  "NavierStokes.navier_stokes_existence_and_smoothness_R3.R2.H2": {
+   "id": "NavierStokes.navier_stokes_existence_and_smoothness_R3.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Existence And Smoothness Of The Navier\u2013Stokes Equation \u2014 navier stokes existence and smoothness R3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:37:16"
+  },
+  "Erdos1029.erdos_1029.R2.H2.R3.H2": {
+   "id": "Erdos1029.erdos_1029.R2.H2.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1029.erdos_1029.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:37:18"
+  },
+  "mo-368866.R3.H1": {
+   "id": "mo-368866.R3.H1",
+   "result": "none",
+   "title": "Step H1 of On $x^2 + y^3 = z!$ with $y \\ge 0$",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:37:31"
+  },
+  "SnakeInBox.coil_small_dimensions.R3.H2": {
+   "id": "SnakeInBox.coil_small_dimensions.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Snake in the box \u2014 coil small dimensions",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:37:39"
+  },
+  "oeis-a249241.R1.H1.R1.H1": {
+   "id": "oeis-a249241.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a249241.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:37:49"
+  },
+  "Erdos677.erdos_677.R3.H1.R1.H3": {
+   "id": "Erdos677.erdos_677.R3.H1.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Erdos677.erdos_677.R3.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:37:59"
+  },
+  "oeis-a087564.R1.H1": {
+   "id": "oeis-a087564.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A087564: a(n) = smallest prime of the form n*(n+1)*(n+2)*...*(n+k) + 1, or 0 if no such prime exists.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:38:02"
+  },
+  "wp-bass-quillen-conjecture.R1.H1.R2.H2": {
+   "id": "wp-bass-quillen-conjecture.R1.H1.R2.H2",
+   "result": "none",
+   "title": "Step H2 of wp-bass-quillen-conjecture.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:38:04"
+  },
+  "mo-83435.R1.H2": {
+   "id": "mo-83435.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Linear independence over Q of logarithmic powers of prime numbers",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:46:35"
+  },
+  "oeis-a100571.R1.H2": {
+   "id": "oeis-a100571.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A100571: Cubes m^3 such that m^3 is the sum of m-1 consecutive primes plus a larger prime.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:46:41"
+  },
+  "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.H2.R1.H1": {
+   "id": "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:46:46"
+  },
+  "Erdos323.erdos_323.parts.i.R1.H2": {
+   "id": "Erdos323.erdos_323.parts.i.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 323 \u2014 i",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:46:47"
+  },
+  "arxiv-2506.01830.R1.H2": {
+   "id": "arxiv-2506.01830.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A Divisor-Sum Analogue of the Collatz Map",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:50:05"
+  },
+  "Erdos663.erdos_663.R1.H2.R1.H2": {
+   "id": "Erdos663.erdos_663.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos663.erdos_663.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:50:11"
+  },
+  "HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R3.H3.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1": {
+   "id": "HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R3.H3.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R3.H3.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:50:14"
+  },
+  "oeis-a227864.R1.H2.R1.H2": {
+   "id": "oeis-a227864.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a227864.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:50:18"
+  },
+  "oeis-a363295.R1.H3": {
+   "id": "oeis-a363295.R1.H3",
+   "result": "none",
+   "title": "Step H3 of A363295: Numbers k such that k and k+20 are consecutive unitary weird numbers (A064114).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:50:42"
+  },
+  "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R3.H1.R1.H1": {
+   "id": "LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R3.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R3.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:50:44"
+  },
+  "oeis-a167161.R1.H2": {
+   "id": "oeis-a167161.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A167161: The Catapult Sequence.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:50:48"
+  },
+  "oeis-a188672.R1.H1.R1.H2": {
+   "id": "oeis-a188672.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a188672.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:50:58"
+  },
+  "mo-60011.R2.H2": {
+   "id": "mo-60011.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Trees in groups of exponential growth",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:51:18"
+  },
+  "Erdos40.erdos_40.variants.weaker.R3.H1": {
+   "id": "Erdos40.erdos_40.variants.weaker.R3.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 40 \u2014 weaker",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:51:21"
+  },
+  "LegendreConjecture.legendre_conjecture.R2.H2.R3.H2": {
+   "id": "LegendreConjecture.legendre_conjecture.R2.H2.R3.H2",
+   "result": "none",
+   "title": "Step H2 of LegendreConjecture.legendre_conjecture.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:51:23"
+  },
+  "HyperperfectNumber.minoli_bear_hyperperfect_conjecture.R2.H2.R1.H2": {
+   "id": "HyperperfectNumber.minoli_bear_hyperperfect_conjecture.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of HyperperfectNumber.minoli_bear_hyperperfect_conjecture.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:51:27"
+  },
+  "Erdos770.erdos_770.parts.ii.R3.H1.R1.H1": {
+   "id": "Erdos770.erdos_770.parts.ii.R3.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos770.erdos_770.parts.ii.R3.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:54:45"
+  },
+  "Hilbert5.hilbert_smith_conjecture.variants.dimension_three.R1.H3": {
+   "id": "Hilbert5.hilbert_smith_conjecture.variants.dimension_three.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Pardon's theorem",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:54:49"
+  },
+  "Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R3.H2.R2.H3.R1.H2": {
+   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R3.H2.R2.H3.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R3.H2.R2.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:54:56"
+  },
+  "oeis-a307512.R1.H2.R2.H2": {
+   "id": "oeis-a307512.R1.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a307512.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:55:00"
+  },
+  "mo-388795.R2.H1.R1.H2": {
+   "id": "mo-388795.R2.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of mo-388795.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:55:22"
+  },
+  "oeis-a350012.R1.H2.R1.H2": {
+   "id": "oeis-a350012.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a350012.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:55:24"
+  },
+  "oeis-a397445.R1.H2.R1.H1": {
+   "id": "oeis-a397445.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a397445.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:55:30"
+  },
+  "oeis-a202940.R3.H2": {
+   "id": "oeis-a202940.R3.H2",
+   "result": "none",
+   "title": "Step H2 of A202940: Positive numbers n such that n is not a multiple of 10 and n^3 has at most three different digits.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:55:37"
+  },
+  "Erdos151.erdos_151.variants.cliqueFree_four.R2.H2.R1.H2": {
+   "id": "Erdos151.erdos_151.variants.cliqueFree_four.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos151.erdos_151.variants.cliqueFree_four.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:55:58"
+  },
+  "Oppermann.oppermann_conjecture.parts.i.R2.H1": {
+   "id": "Oppermann.oppermann_conjecture.parts.i.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Oppermann's Conjecture \u2014 i",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:56:02"
+  },
+  "oeis-a077028.R1.H2": {
+   "id": "oeis-a077028.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A077028: The rascal triangle, read by rows: T(n,k) (n >= 0, 0 <= k <= n) = k(n-k) + 1.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:56:03"
+  },
+  "AlgebraicNormality.irrational_algebraic_normal_in_some_base.R1.H2": {
+   "id": "AlgebraicNormality.irrational_algebraic_normal_in_some_base.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Normality of Irrational Algebraic Numbers \u2014 irrational algebraic normal in some base",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "08:56:07"
+  },
+  "TuzaConjecture.tuza_conjecture.R1.H2.R1.H2": {
+   "id": "TuzaConjecture.tuza_conjecture.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of TuzaConjecture.tuza_conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:04:47"
+  },
+  "mo-366273.R1.H2.R1.H2": {
+   "id": "mo-366273.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of mo-366273.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:04:50"
+  },
+  "Erdos382.erdos_382.parts.i.R2.H2": {
+   "id": "Erdos382.erdos_382.parts.i.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 382 \u2014 i",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:04:56"
+  },
+  "wp-fujita-conjecture.R2.H3.R1.H2.R1.H2": {
+   "id": "wp-fujita-conjecture.R2.H3.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of wp-fujita-conjecture.R2.H3.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:05:00"
+  },
+  "wp-furstenberg.R1.H2.R1.H2.R1.H1": {
+   "id": "wp-furstenberg.R1.H2.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of wp-furstenberg.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:08:18"
+  },
+  "zariski-cancellation-affine-three-space.R2.H1": {
+   "id": "zariski-cancellation-affine-three-space.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Zariski cancellation problem for affine 3-space over \u2102",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:08:21"
+  },
+  "oeis-a008839.R2.H1": {
+   "id": "oeis-a008839.R2.H1",
+   "result": "none",
+   "title": "Step H1 of A008839: Numbers k such that the decimal expansion of 5^k contains no zeros.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:08:24"
+  },
+  "OeisA218656.conjecture_4.R1.H2": {
+   "id": "OeisA218656.conjecture_4.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Partitions $2n + 1 = x + y$ with $x^4 + y^4$ prime \u2014 conjecture 4",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:08:33"
+  },
+  "arxiv-2310.05248.R3.H3": {
+   "id": "arxiv-2310.05248.R3.H3",
+   "result": "none",
+   "title": "Step H3 of A Hall-type condition for path covers in bipartite graphs",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:08:54"
+  },
+  "Erdos1003.erdos_1003.R3.H2": {
+   "id": "Erdos1003.erdos_1003.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 1003",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:08:57"
+  },
+  "oeis-a275169.R1.H2.R1.H2.R1.H2": {
+   "id": "oeis-a275169.R1.H2.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a275169.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:09:03"
+  },
+  "Erdos64.erdos_64.R1.H2.R1.H1": {
+   "id": "Erdos64.erdos_64.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos64.erdos_64.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:09:06"
+  },
+  "Erdos414.erdos_414.R1.H2": {
+   "id": "Erdos414.erdos_414.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 414",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:09:30"
+  },
+  "RegularPrimes.regularprime_conjecture.R1.H2": {
+   "id": "RegularPrimes.regularprime_conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Infinite Regular Primes \u2014 regularprime conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:09:33"
+  },
+  "opg-p-vs-np.R2.H2": {
+   "id": "opg-p-vs-np.R2.H2",
+   "result": "none",
+   "title": "Step H2 of P vs. NP",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:09:36"
+  },
+  "oeis-a306526.R1.H2": {
+   "id": "oeis-a306526.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A306526: a(n) = greatest integer N such that (number of primes <= N) >= (number of numbers <= N that contain a zero in base n).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:09:39"
+  },
+  "oeis-a175424.R1.H2.R3.H2": {
+   "id": "oeis-a175424.R1.H2.R3.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a175424.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:13:00"
+  },
+  "oeis-a014688.R2.H1": {
+   "id": "oeis-a014688.R2.H1",
+   "result": "none",
+   "title": "Step H1 of A014688: a(n) = n-th prime + n.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:13:03"
+  },
+  "mo-431054.R2.H2": {
+   "id": "mo-431054.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Is this cardinal characteristic trivial? (Number of strategies needed to guarantee at least one win)",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:13:12"
+  },
+  "mo-153208.R1.H2": {
+   "id": "mo-153208.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Is the Poset of Graphs Automorphism-free?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:13:16"
+  },
+  "Mersenne.catalans_mersenne_conjecture.R1.H3": {
+   "id": "Mersenne.catalans_mersenne_conjecture.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Conjectures about Mersenne primes \u2014 catalans mersenne conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:13:33"
+  },
+  "burdzy-percolation-dimension-planar-brownian-trace.R1.H2.R2.H1": {
+   "id": "burdzy-percolation-dimension-planar-brownian-trace.R1.H2.R2.H1",
+   "result": "none",
+   "title": "Step H1 of burdzy-percolation-dimension-planar-brownian-trace.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:13:39"
+  },
+  "mo-347464.R3.H2": {
+   "id": "mo-347464.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Solutions of a Diophantine equation with large common divisors",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:13:48"
+  },
+  "Erdos412.erdos_412.R1.H2": {
+   "id": "Erdos412.erdos_412.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 412",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:13:51"
+  },
+  "Erdos85.erdos_85.R1.H1.R1.H2": {
+   "id": "Erdos85.erdos_85.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos85.erdos_85.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:14:09"
+  },
+  "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2": {
+   "id": "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:14:17"
+  },
+  "DiophantineTuple.hasUniqueExtension_of_forall.R1.H2.R1.H3": {
+   "id": "DiophantineTuple.hasUniqueExtension_of_forall.R1.H2.R1.H3",
+   "result": "none",
+   "title": "Step H3 of DiophantineTuple.hasUniqueExtension_of_forall.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:14:18"
+  },
+  "erdos-181.R1.H1": {
+   "id": "erdos-181.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 181",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:14:21"
+  },
+  "JacobianConjecture.jacobian_conjecture_two_variables.R2.H2": {
+   "id": "JacobianConjecture.jacobian_conjecture_two_variables.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Jacobian conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:17:43"
+  },
+  "oeis-a374464.R1.H2.R2.H3": {
+   "id": "oeis-a374464.R1.H2.R2.H3",
+   "result": "none",
+   "title": "Step H3 of oeis-a374464.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:17:46"
+  },
+  "wp-unique-games-conjecture.R1.H2.R1.H1": {
+   "id": "wp-unique-games-conjecture.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of wp-unique-games-conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:17:55"
+  },
+  "OeisA238568.conjecture_4.R2.H2": {
+   "id": "OeisA238568.conjecture_4.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Number of positive integers $k < n$ such that $n^2 - \\pi(k n)$ is prime \u2014 conjecture 4",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:17:58"
+  },
+  "oeis-a192718.R2.H2": {
+   "id": "oeis-a192718.R2.H2",
+   "result": "none",
+   "title": "Step H2 of A192718: Elements of A192628 which are congruent to 7 (mod 8) (equivalently, 7 (mod 16)).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:18:17"
+  },
+  "mo-331481.R1.H2": {
+   "id": "mo-331481.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Brauer groups over local fields",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:18:20"
+  },
+  "oeis-a365009.R1.H4": {
+   "id": "oeis-a365009.R1.H4",
+   "result": "none",
+   "title": "Step H4 of A365009: Semiprimes that are the concatenation of two or more semiprimes.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:18:32"
+  },
+  "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1": {
+   "id": "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H4",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:18:43"
+  },
+  "oh-clifford-torus-area-minimization-cp2.R1.H2": {
+   "id": "oh-clifford-torus-area-minimization-cp2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Oh's area minimization conjecture for the Clifford torus in CP^2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:18:51"
+  },
+  "oeis-a231635.R1.H3": {
+   "id": "oeis-a231635.R1.H3",
+   "result": "none",
+   "title": "Step H3 of A231635: Number of ways to write n = x + y with 0 < x <= y such that lcm(x, y) + 1 is prime.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:18:55"
+  },
+  "opg-chords-of-longest-cycles.R1.H2": {
+   "id": "opg-chords-of-longest-cycles.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Chords of longest cycles",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:19:02"
+  },
+  "oeis-a178307.R1.H1": {
+   "id": "oeis-a178307.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A178307: Remove powers of 2 from A000069. Let b(n) be n-th term of the remaining sequence. Then a(n) is the least number m such that (b(n))",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:19:04"
+  },
+  "oeis-a327969.R1.H2.R1.H2": {
+   "id": "oeis-a327969.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a327969.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:38:10"
+  },
+  "oeis-a370740.R1.H1.R1.H1": {
+   "id": "oeis-a370740.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a370740.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:38:13"
+  },
+  "arxiv-2210.06768.R1.H2": {
+   "id": "arxiv-2210.06768.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Rational function approximations of the special function $e^{x}E_{1}(x)$ and applications to irrationality of Euler-Gompertz constant $\u03b4$",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:38:16"
+  },
+  "mse-3202090.R1.H2.R1.H2": {
+   "id": "mse-3202090.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of mse-3202090.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:38:37"
+  },
+  "mo-111422.R2.H2": {
+   "id": "mo-111422.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Is $2$ always a $p^{\\rm th}$-power nonresidue modulo $2^p-1$?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:41:42"
+  },
+  "oeis-a073330.R1.H1": {
+   "id": "oeis-a073330.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A073330: Let c(1)=n and c(k+1)=floor(c(k)/Pi) if c(k) is even, or c(k+1)=floor(Pi*c(k)) otherwise; sequence gives the smallest value a(n) s",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:41:45"
+  },
+  "mo-152929.R1.H2": {
+   "id": "mo-152929.R1.H2",
+   "result": "none",
+   "title": "Step H2 of On the multiplicative order of 2 mod primes - II",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:41:51"
+  },
+  "alspach-hamilton-decomposition-abelian-cayley.R4.H2": {
+   "id": "alspach-hamilton-decomposition-abelian-cayley.R4.H2",
+   "result": "none",
+   "title": "Step H2 of Alspach's conjecture: Hamilton decompositions of Cayley graphs of abelian groups",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:41:56"
+  },
+  "opg-small-universal-point-sets-for-planar-graphs.R1.H2": {
+   "id": "opg-small-universal-point-sets-for-planar-graphs.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Universal point sets for planar graphs",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:42:18"
+  },
+  "opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2": {
+   "id": "opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of opg-list-colorings-of-edge-critical-graphs.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:42:21"
+  },
+  "mo-338437.R3.H1": {
+   "id": "mo-338437.R3.H1",
+   "result": "none",
+   "title": "Step H1 of Move one element of finite set out from A in plane",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:42:24"
+  },
+  "mo-315770.R1.H2.R1.H2.R1.H2": {
+   "id": "mo-315770.R1.H2.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of mo-315770.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:42:33"
+  },
+  "mo-413935.R1.H2.R1.H1": {
+   "id": "mo-413935.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of mo-413935.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:42:54"
+  },
+  "wp-are-there-infinitely-many-safe-and-sophie-germain-primes.R1.H1": {
+   "id": "wp-are-there-infinitely-many-safe-and-sophie-germain-primes.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Are there infinitely many safe and Sophie Germain primes?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:42:57"
+  },
+  "arxiv-2603.17434.R1.H2": {
+   "id": "arxiv-2603.17434.R1.H2",
+   "result": "none",
+   "title": "Step H2 of On the size of $\\{a: 1\\leq a<n, n|a^2-1, a|n^2-1\\}$ for number $n$: Connections to Fibonacci-like Sequences and Twin Primes",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:43:00"
+  },
+  "wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.R2.H2": {
+   "id": "wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:43:02"
+  },
+  "IrvingLeather.irving_leather_pow_two.R2.H2": {
+   "id": "IrvingLeather.irving_leather_pow_two.R2.H2",
+   "result": "none",
+   "title": "Step H2 of The Irving\u2013Leather conjecture on stable matchings \u2014 irving leather pow two",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:51:38"
+  },
+  "oeis-a085807.R1.H1.R3.H1": {
+   "id": "oeis-a085807.R1.H1.R3.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a085807.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:51:45"
+  },
+  "arxiv-2511.19744.R2.H2.R1.H2.R3.H1": {
+   "id": "arxiv-2511.19744.R2.H2.R1.H2.R3.H1",
+   "result": "none",
+   "title": "Step H1 of arxiv-2511.19744.R2.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:51:52"
+  },
+  "Erdos1052.erdos_1052.R3.H2.R2.H2.R2.H3.R2.H1": {
+   "id": "Erdos1052.erdos_1052.R3.H2.R2.H2.R2.H3.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos1052.erdos_1052.R3.H2.R2.H2.R2.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:51:55"
+  },
+  "Erdos770.erdos_770.parts.i.R1.H2.R1.H2.R1.H2": {
+   "id": "Erdos770.erdos_770.parts.i.R1.H2.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos770.erdos_770.parts.i.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:55:11"
+  },
+  "oeis-a397519.R1.H1.R1.H1": {
+   "id": "oeis-a397519.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a397519.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:55:12"
+  },
+  "Erdos1135.erdos_1135.R1.H2.R3.H2.R2.H1": {
+   "id": "Erdos1135.erdos_1135.R1.H2.R3.H2.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos1135.erdos_1135.R1.H2.R3.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:55:18"
+  },
+  "oeis-a257534.R1.H1": {
+   "id": "oeis-a257534.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A257534: Numbers n such that the decimal expansions of both n and n^2 have 4 as the digit with the smallest value and 7 as the digit with t",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:55:32"
+  },
+  "oeis-a175403.R1.H4": {
+   "id": "oeis-a175403.R1.H4",
+   "result": "none",
+   "title": "Step H4 of A175403: a(n) is the smallest number m requiring n iterations {((((D1^D2)^D3)^D4)^...)^Dk to reach a one-digit number starting at r = n, wh",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:55:43"
+  },
+  "Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2": {
+   "id": "Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos126.erdos_126.variants.isLittleO.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:55:48"
+  },
+  "EuclidNumbers.euclid_numbers_are_square_free.R3.H2": {
+   "id": "EuclidNumbers.euclid_numbers_are_square_free.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Euclid Numbers conjecture \u2014 euclid numbers are square free",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:55:54"
+  },
+  "OeisA1146.conjecture.R3.H1": {
+   "id": "OeisA1146.conjecture.R3.H1",
+   "result": "none",
+   "title": "Step H1 of $a(n) = 2^(2^n)$",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:56:07"
+  },
+  "wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H1": {
+   "id": "wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Opaque forest problem on finding opaque sets for various planar shapes",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:56:18"
+  },
+  "opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2.R1.H1.R1.H2": {
+   "id": "opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:56:24"
+  },
+  "oeis-a007497.R2.H2": {
+   "id": "oeis-a007497.R2.H2",
+   "result": "none",
+   "title": "Step H2 of A007497: a(1) = 2, a(n) = sigma(a(n-1)).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:56:27"
+  },
+  "wpc-log-rank-conjecture.R5.H1": {
+   "id": "wpc-log-rank-conjecture.R5.H1",
+   "result": "none",
+   "title": "Step H1 of Log-rank conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:56:30"
+  },
+  "OeisA218585.conjecture_2.R1.H2": {
+   "id": "OeisA218585.conjecture_2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Partitions $n = x + y$ with $x^2 + xy + y^2$ prime \u2014 conjecture 2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:59:45"
+  },
+  "oeis-a214923.R1.H1": {
+   "id": "oeis-a214923.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A214923: Total count of 1's in binary representation of Fibonacci(n) and previous Fibonacci numbers, minus total count of 0's. That is, par",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "09:59:48"
+  },
+  "oeis-a319018.R2.H1": {
+   "id": "oeis-a319018.R2.H1",
+   "result": "none",
+   "title": "Step H1 of A319018: Number of ON cells after n generations of two-dimensional automaton based on knight moves (see Comments for definition).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:02:06"
+  },
+  "Erdos40.erdos_40.variants.weaker.R2.H2": {
+   "id": "Erdos40.erdos_40.variants.weaker.R2.H2",
+   "result": "none",
    "title": "Step H2 of Erd\u0151s Problem 40 \u2014 weaker",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "20:40:29",
-   "draft": true
+   "ts": "10:02:15"
   },
-  "oeis-a143836.R1.H1": {
-   "id": "oeis-a143836.R1.H1",
-   "result": "draft",
-   "title": "Step H1 of A143836: Triangle read by rows: T(r,c) = (prime(r+2) + prime(c+1))/2.",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "21:59:04",
-   "draft": true
-  },
-  "wp-first-move-advantage-in-chess.R3.H2": {
-   "id": "wp-first-move-advantage-in-chess.R3.H2",
-   "result": "draft",
-   "title": "Step H2 of Outcome of perfectly played chess",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "22:21:49",
-   "draft": true
-  },
-  "hartsfield-ringel-antimagic-conjecture.R4.H1.R1.H1": {
-   "id": "hartsfield-ringel-antimagic-conjecture.R4.H1.R1.H1",
-   "result": "draft",
-   "title": "Step H1 of hartsfield-ringel-antimagic-conjecture.R4.H1",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "23:34:17",
-   "draft": true
-  },
-  "oeis-a006487.R2.H1": {
-   "id": "oeis-a006487.R2.H1",
-   "result": "draft",
-   "title": "Step H1 of A006487: Denominators of greedy Egyptian fraction for square root of 2.",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "23:42:33",
-   "draft": true
-  },
-  "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2.R1.H2": {
-   "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2.R1.H2",
-   "result": "draft",
-   "title": "Step H2 of WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "01:17:46",
-   "draft": true
-  },
-  "Erdos1191.erdos_1191.parts.i.R2.H1.R3.H1": {
-   "id": "Erdos1191.erdos_1191.parts.i.R2.H1.R3.H1",
-   "result": "draft",
-   "title": "Step H1 of Erdos1191.erdos_1191.parts.i.R2.H1",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "00:51:44",
-   "draft": true
-  },
-  "opg-forcing-a-k-6-minor.R2.H1": {
-   "id": "opg-forcing-a-k-6-minor.R2.H1",
-   "result": "draft",
-   "title": "Step H1 of Forcing a $K_6$-minor",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "01:14:05",
-   "draft": true
-  },
-  "Erdos50.erdos_50.R2.H1.R2.H1": {
-   "id": "Erdos50.erdos_50.R2.H1.R2.H1",
-   "result": "draft",
-   "title": "Step H1 of Erdos50.erdos_50.R2.H1",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "01:19:03",
-   "draft": true
-  },
-  "oeis-a216590.R1.H2": {
-   "id": "oeis-a216590.R1.H2",
-   "result": "draft",
-   "title": "Step H2 of A216590: Primes p with property that there exists a number d>0 such that numbers p-k*d, k=1...7, are seven primes.",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "02:33:40",
-   "draft": true
-  },
-  "oeis-a090698.R1.H2": {
-   "id": "oeis-a090698.R1.H2",
-   "result": "draft",
-   "title": "Step H2 of A090698: Primes of the form 2*n^2+1.",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "02:54:43",
-   "draft": true
-  },
-  "CunninghamChain.infinitely_many_firstKind_chains.R1.H2": {
-   "id": "CunninghamChain.infinitely_many_firstKind_chains.R1.H2",
-   "result": "draft",
-   "title": "Step H2 of Cunningham chains \u2014 Jones's conjecture \u2014 infinitely many firstKind chains",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "02:53:56",
-   "draft": true
-  },
-  "Erdos23.erdos_23.variants.n5.R3.H2.R3.H2.R1.H1.R1.H2": {
-   "id": "Erdos23.erdos_23.variants.n5.R3.H2.R3.H2.R1.H1.R1.H2",
-   "result": "draft",
-   "title": "Step H2 of Erdos23.erdos_23.variants.n5.R3.H2.R3.H2.R1.H1",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "02:55:04",
-   "draft": true
-  },
-  "oeis-a082871.R1.H2.R1.H2": {
-   "id": "oeis-a082871.R1.H2.R1.H2",
-   "result": "draft",
-   "title": "Step H2 of oeis-a082871.R1.H2",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "04:09:38",
-   "draft": true
-  },
-  "Erdos467.erdos_467.R1.H2.R1.H1": {
-   "id": "Erdos467.erdos_467.R1.H2.R1.H1",
-   "result": "draft",
-   "title": "Step H1 of Erdos467.erdos_467.R1.H2",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "04:14:20",
-   "draft": true
-  },
-  "Erdos726.erdos_726.R1.H2.R2.H1": {
-   "id": "Erdos726.erdos_726.R1.H2.R2.H1",
-   "result": "draft",
-   "title": "Step H1 of Erdos726.erdos_726.R1.H2",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "04:02:38",
-   "draft": true
-  },
-  "wp-rokhlin-s.R2.H2": {
-   "id": "wp-rokhlin-s.R2.H2",
-   "result": "draft",
-   "title": "Step H2 of Rokhlin's multiple mixing problem",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "03:38:34",
-   "draft": true
-  },
-  "SolitaryNumber.is_ten_solitary.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2": {
-   "id": "SolitaryNumber.is_ten_solitary.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2",
-   "result": "draft",
-   "title": "Step H2 of SolitaryNumber.is_ten_solitary.R1.H3.R1.H2.R1.H2.R1.H2",
-   "kind": "step",
-   "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "04:20:14",
-   "draft": true
-  },
-  "erdos-84.R3.H3": {
-   "id": "erdos-84.R3.H3",
+  "oeis-a186080.R2.H1": {
+   "id": "oeis-a186080.R2.H1",
    "result": "none",
-   "title": "Step H3 of Erd\u0151s Problem 84",
+   "title": "Step H1 of A186080: Fourth powers that are palindromic in base 10.",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "04:02:45"
+   "ts": "10:02:27"
   },
-  "oeis-a290735.R3.H2": {
-   "id": "oeis-a290735.R3.H2",
+  "mo-485037.R2.H1": {
+   "id": "mo-485037.R2.H1",
    "result": "none",
-   "title": "Step H2 of A290735: a(n) = weighted sum over all the self-conjugate partitions of 4n + 1 into odd parts, with respect to a certain weight.",
+   "title": "Step H1 of Perfect powers as products of two Fibonacci or Lucas numbers",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "04:09:45"
+   "ts": "10:02:34"
   },
-  "wp-regularity-of-solutions-of-vlasov-maxwell-equations.R1.H1.R1.H1.R1.H2": {
-   "id": "wp-regularity-of-solutions-of-vlasov-maxwell-equations.R1.H1.R1.H1.R1.H2",
+  "Erdos849.erdos_849.R1.H1": {
+   "id": "Erdos849.erdos_849.R1.H1",
    "result": "none",
-   "title": "Step H2 of wp-regularity-of-solutions-of-vlasov-maxwell-equations.R1.H1.R1.H1",
+   "title": "Step H1 of Erd\u0151s Problem 849",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "04:14:27"
+   "ts": "10:16:13"
   },
-  "Erdos1062.erdos_1062.parts.ii.R3.H2": {
-   "id": "Erdos1062.erdos_1062.parts.ii.R3.H2",
+  "oeis-a006093.R2.H2.R2.H1": {
+   "id": "oeis-a006093.R2.H2.R2.H1",
    "result": "none",
-   "title": "Step H2 of Erd\u0151s Problem 1062 \u2014 ii",
+   "title": "Step H1 of oeis-a006093.R2.H2",
    "kind": "step",
    "model": "free/deepseek-v4.1-flash-1214",
-   "ts": "04:20:21"
+   "ts": "10:16:22"
+  },
+  "oeis-a281622.R1.H3.R1.H2": {
+   "id": "oeis-a281622.R1.H3.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a281622.R1.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:16:25"
+  },
+  "oeis-a368546.R1.H2": {
+   "id": "oeis-a368546.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A368546: Alternative version of the Markov tree A327345.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:16:29"
+  },
+  "oeis-a284027.R2.H2.R1.H2.R2.H1": {
+   "id": "oeis-a284027.R2.H2.R1.H2.R2.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a284027.R2.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:25:00"
+  },
+  "oeis-a256855.R1.H2.R1.H2": {
+   "id": "oeis-a256855.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a256855.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:29:20"
+  },
+  "oeis-a283196.R1.H2.R1.H2": {
+   "id": "oeis-a283196.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a283196.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:29:33"
+  },
+  "ComplexityTheory.P_eq_BPP.R1.H1": {
+   "id": "ComplexityTheory.P_eq_BPP.R1.H1",
+   "result": "none",
+   "title": "Step H1 of P = BPP",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:29:38"
+  },
+  "OeisA308734.conjecture.R1.H2": {
+   "id": "OeisA308734.conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Zhi-Wei Sun's Four-Square Conjecture (A308734)",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:29:49"
+  },
+  "oeis-a018894.R1.H2.R1.H2": {
+   "id": "oeis-a018894.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a018894.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:29:53"
+  },
+  "WilsonPrime.infinitely_many_wilson_primes.R3.H2": {
+   "id": "WilsonPrime.infinitely_many_wilson_primes.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Wilson primes",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:29:57"
+  },
+  "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R3.H2": {
+   "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R3.H2",
+   "result": "none",
+   "title": "Step H2 of WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:43:45"
+  },
+  "sync-aperiodic-strong-n-1.R2.H2.R1.H1.R1.H1": {
+   "id": "sync-aperiodic-strong-n-1.R2.H2.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of sync-aperiodic-strong-n-1.R2.H2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:43:48"
+  },
+  "OeisA71524.conjecture1.R1.H1": {
+   "id": "OeisA71524.conjecture1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Determinant of matrix with entries indicating primality of $i^2 + j^2$ \u2014 conjecture1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:43:53"
+  },
+  "wp-mckay-conjecture.R2.H2": {
+   "id": "wp-mckay-conjecture.R2.H2",
+   "result": "none",
+   "title": "Step H2 of McKay conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:43:54"
+  },
+  "Erdos830.erdos_830.parts.i.R1.H2.R1.H2": {
+   "id": "Erdos830.erdos_830.parts.i.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos830.erdos_830.parts.i.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:47:25"
+  },
+  "WrittenOnTheWallII.GraphConjecture40.conjecture40.R1.H1.R3.H2.R1.H2": {
+   "id": "WrittenOnTheWallII.GraphConjecture40.conjecture40.R1.H1.R3.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of WrittenOnTheWallII.GraphConjecture40.conjecture40.R1.H1.R3.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:47:28"
+  },
+  "mo-424953.R1.H3.R1.H3": {
+   "id": "mo-424953.R1.H3.R1.H3",
+   "result": "none",
+   "title": "Step H3 of mo-424953.R1.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:47:34"
+  },
+  "opg-hamiltonian-cycles-in-line-graphs-of-infinite-graphs.R1.H1.R1.H2": {
+   "id": "opg-hamiltonian-cycles-in-line-graphs-of-infinite-graphs.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of opg-hamiltonian-cycles-in-line-graphs-of-infinite-graphs.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:47:40"
+  },
+  "oeis-a154800.R1.H2": {
+   "id": "oeis-a154800.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A154800: List of pairs of primes that are equidistant from and nearest to n, or the pair (0,0) if there is no such pair.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:47:59"
+  },
+  "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval.R1.H3": {
+   "id": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Montgomery's GUE pair correlation conjecture for zeta zeros \u2014 general interval",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:48:07"
+  },
+  "aist-zieve-conjecture-three-branch-points.R1.H2.R1.H1.R1.H2.R1.H3": {
+   "id": "aist-zieve-conjecture-three-branch-points.R1.H2.R1.H1.R1.H2.R1.H3",
+   "result": "none",
+   "title": "Step H3 of aist-zieve-conjecture-three-branch-points.R1.H2.R1.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:48:10"
+  },
+  "mo-156813.R1.H1": {
+   "id": "mo-156813.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u00f6s-Fuchs Theorem for multivariate linear forms",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:48:19"
+  },
+  "oeis-a369375.R1.H1": {
+   "id": "oeis-a369375.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A369375: Numbers m such that the Mersenne number 2^m - 1 is a de Polignac number (A006285).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:48:33"
+  },
+  "wp-hopf-conjecture.R1.H1.R1.H1": {
+   "id": "wp-hopf-conjecture.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of wp-hopf-conjecture.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:48:40"
+  },
+  "oeis-a247342.R1.H2.R1.H2": {
+   "id": "oeis-a247342.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a247342.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:48:43"
+  },
+  "Bugeaud01.problem_10_3.R1.H1": {
+   "id": "Bugeaud01.problem_10_3.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Bugeaud Collection of Conjectures and Open Questions: Fractional Parts of Powers \u2014 problem 10 3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:48:46"
+  },
+  "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R3.H2.R1.H1.R1.H2": {
+   "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R3.H2.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R3.H2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:52:05"
+  },
+  "oeis-a389852.R1.H2.R1.H1.R1.H2": {
+   "id": "oeis-a389852.R1.H2.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a389852.R1.H2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:52:08"
+  },
+  "mse-4632595.R1.H1.R1.H2.R1.H1": {
+   "id": "mse-4632595.R1.H1.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of mse-4632595.R1.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:52:12"
+  },
+  "SnakeInBox.snake_small_dimensions.R1.H3": {
+   "id": "SnakeInBox.snake_small_dimensions.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Snake in the box \u2014 snake small dimensions",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:52:20"
+  },
+  "Transcendental.pi_pow_exp_transcendental.R2.H2": {
+   "id": "Transcendental.pi_pow_exp_transcendental.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Open questions on transcendence of numbers \u2014 pi pow exp transcendental",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:52:41"
+  },
+  "oeis-a176545.R1.H2": {
+   "id": "oeis-a176545.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A176545: Numbers k>0 such that 2*k^2+14*k+5 is prime.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:52:44"
+  },
+  "Erdos85.erdos_85.R2.H1": {
+   "id": "Erdos85.erdos_85.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 85",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:52:55"
+  },
+  "NavierStokes.navier_stokes_existence_and_smoothness_R3.R1.H2.R1.H2": {
+   "id": "NavierStokes.navier_stokes_existence_and_smoothness_R3.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of NavierStokes.navier_stokes_existence_and_smoothness_R3.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:52:56"
+  },
+  "WrittenOnTheWallII.GraphConjecture133.conjecture133.R2.H1": {
+   "id": "WrittenOnTheWallII.GraphConjecture133.conjecture133.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Written on the Wall II - Conjecture 133",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:53:15"
+  },
+  "Erdos147.erdos_147.variants.janzer_conjecture.R3.H2": {
+   "id": "Erdos147.erdos_147.variants.janzer_conjecture.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 147 \u2014 janzer conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:53:20"
+  },
+  "Erdos695.erdos_695.R1.H1": {
+   "id": "Erdos695.erdos_695.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 695",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:53:23"
+  },
+  "oeis-a083338.R1.H2.R1.H2": {
+   "id": "oeis-a083338.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a083338.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:53:26"
+  },
+  "Erdos409.erdos_409.variants.sigma_termination.R1.H2.R1.H3": {
+   "id": "Erdos409.erdos_409.variants.sigma_termination.R1.H2.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Erdos409.erdos_409.variants.sigma_termination.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:56:45"
+  },
+  "oeis-a003679.R3.H3": {
+   "id": "oeis-a003679.R3.H3",
+   "result": "none",
+   "title": "Step H3 of A003679: Numbers that are not the sum of 3 pentagonal numbers.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:56:47"
+  },
+  "Erdos385.erdos_385.variants.lb.R1.H2": {
+   "id": "Erdos385.erdos_385.variants.lb.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 385 \u2014 lb",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:58:02"
+  },
+  "OeisA227923.conjecture_3.R2.H1": {
+   "id": "OeisA227923.conjecture_3.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Representations using Sophie Germain primes and twin prime pairs \u2014 conjecture 3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:58:05"
+  },
+  "oeis-a352148.R1.H1": {
+   "id": "oeis-a352148.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A352148: Integers m such that nonzero digits of A000217(m) are all the same.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:58:08"
+  },
+  "oeis-a303255.R1.H2": {
+   "id": "oeis-a303255.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A303255: \"Wondrous representation\" [left to right] of positive integer n, n >= 2.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "10:58:19"
+  },
+  "Erdos743.erdos_743.R3.H1.R1.H2": {
+   "id": "Erdos743.erdos_743.R3.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos743.erdos_743.R3.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:01:31"
+  },
+  "arxiv-2509.13432.R3.H2.R1.H2": {
+   "id": "arxiv-2509.13432.R3.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of arxiv-2509.13432.R3.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:05:42"
+  },
+  "arxiv-2604.17847.R1.H1.R1.H1.R1.H1": {
+   "id": "arxiv-2604.17847.R1.H1.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of arxiv-2604.17847.R1.H1.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:05:47"
+  },
+  "JugglerConjecture.juggler_conjecture.R2.H2.R1.H2": {
+   "id": "JugglerConjecture.juggler_conjecture.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of JugglerConjecture.juggler_conjecture.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:05:51"
+  },
+  "oeis-a265211.R1.H2": {
+   "id": "oeis-a265211.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A265211: Squares that become prime when their rightmost digit is removed.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:05:59"
+  },
+  "mo-408178.R1.H3": {
+   "id": "mo-408178.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Non-rigid ultrapowers in $\\mathsf{ZFC}$?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:19:47"
+  },
+  "OeisA160324.conjecture1.R1.H2": {
+   "id": "OeisA160324.conjecture1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers \u2014 conjecture1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:19:49"
+  },
+  "oeis-a067523.R1.H2.R1.H1": {
+   "id": "oeis-a067523.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a067523.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:19:52"
+  },
+  "mo-510865.R1.H2": {
+   "id": "mo-510865.R1.H2",
+   "result": "none",
+   "title": "Step H2 of For compact manifolds, is the space of homeomorphisms homotopy equivalent to a CW complex?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:19:56"
+  },
+  "opg-seymours-self-minor-conjecture.R2.H2": {
+   "id": "opg-seymours-self-minor-conjecture.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Seymour's self-minor conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:23:23"
+  },
+  "mo-368866.R2.H1": {
+   "id": "mo-368866.R2.H1",
+   "result": "none",
+   "title": "Step H1 of On $x^2 + y^3 = z!$ with $y \\ge 0$",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:23:27"
+  },
+  "wp-agrawal-s-conjecture.R3.H1": {
+   "id": "wp-agrawal-s-conjecture.R3.H1",
+   "result": "none",
+   "title": "Step H1 of Agrawal's conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:23:33"
+  },
+  "mo-313507.R2.H2.R1.H1": {
+   "id": "mo-313507.R2.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of mo-313507.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:23:38"
+  },
+  "oeis-a000043.R1.H2.R2.H2.R1.H2": {
+   "id": "oeis-a000043.R1.H2.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a000043.R1.H2.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:23:56"
+  },
+  "oeis-a003001.R1.H1.R2.H1": {
+   "id": "oeis-a003001.R1.H1.R2.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a003001.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:24:02"
+  },
+  "wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1": {
+   "id": "wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Does every rational number with an odd denominator have an odd greedy expansion?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:24:08"
+  },
+  "Erdos687.erdos_687.parts.iii.R1.H2": {
+   "id": "Erdos687.erdos_687.parts.iii.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 687 \u2014 iii",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:24:20"
+  },
+  "oeis-a186267.R1.H1": {
+   "id": "oeis-a186267.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A186267: a(n) = b_f(n) where f is the 3-periodic sequence [-1,1,5] (see comments).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:24:32"
+  },
+  "oeis-a364654.R1.H2": {
+   "id": "oeis-a364654.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A364654: Numbers which are the sum or difference of two seventh powers.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:24:38"
+  },
+  "arxiv-1810.06660.R2.H2": {
+   "id": "arxiv-1810.06660.R2.H2",
+   "result": "none",
+   "title": "Step H2 of The chromatic index of strongly regular graphs",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:24:41"
+  },
+  "oeis-a131617.R1.H2": {
+   "id": "oeis-a131617.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A131617: Numbers k such that the decimal expansion of 3^k contains no 5.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:24:44"
+  },
+  "oeis-a244272.R1.H2.R1.H2": {
+   "id": "oeis-a244272.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a244272.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:28:05"
+  },
+  "mo-177894.R2.H2": {
+   "id": "mo-177894.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Properties of a smallest tournament with domination number $k$",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:28:08"
+  },
+  "type-ii-code-72.R1.H2": {
+   "id": "type-ii-code-72.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Does a binary self-dual [72,36,16] code exist?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:28:13"
+  },
+  "oeis-a247821.R1.H2": {
+   "id": "oeis-a247821.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A247821: Numbers k such that sigma(sigma(2k-1)) is a prime p.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:28:17"
+  },
+  "wp-grand-riemann-hypothesis.R1.H1": {
+   "id": "wp-grand-riemann-hypothesis.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Grand Riemann hypothesis",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:28:40"
+  },
+  "mo-295408.R2.H2": {
+   "id": "mo-295408.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Partitions of a multiset into equal parts",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:28:43"
+  },
+  "OeisA262824.conjecture_1.R2.H2.R1.H1.R1.H1": {
+   "id": "OeisA262824.conjecture_1.R2.H2.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of OeisA262824.conjecture_1.R2.H2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:28:46"
+  },
+  "oeis-a243889.R1.H1": {
+   "id": "oeis-a243889.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A243889: Primes of the form 2*n^2+30*n+13.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:28:55"
+  },
+  "mo-13444.R1.H1": {
+   "id": "mo-13444.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Prime divisors of numbers 2^n + 3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:29:16"
+  },
+  "mse-158293.R1.H2.R2.H2": {
+   "id": "mse-158293.R1.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of mse-158293.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:29:19"
+  },
+  "oeis-a292114.R1.H2.R1.H1": {
+   "id": "oeis-a292114.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a292114.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:29:22"
+  },
+  "oeis-a356295.R1.H1": {
+   "id": "oeis-a356295.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A356295: Numbers that are not the sum of a nonnegative cube and a prime.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:29:25"
+  },
+  "Erdos340.erdos_340.variants.co_density_zero_sub.R1.H2": {
+   "id": "Erdos340.erdos_340.variants.co_density_zero_sub.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 340 \u2014 co density zero sub",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:53:54"
+  },
+  "oeis-a185351.R1.H1.R1.H2": {
+   "id": "oeis-a185351.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a185351.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:53:57"
+  },
+  "opg-5-local-tensions.R1.H2.R1.H1": {
+   "id": "opg-5-local-tensions.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of opg-5-local-tensions.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:54:06"
+  },
+  "opg-kriesells-conjecture.R1.H1": {
+   "id": "opg-kriesells-conjecture.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Kriesell's Conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:54:09"
+  },
+  "oeis-a271510.R1.H2": {
+   "id": "oeis-a271510.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A271510: Number of ordered ways to write n as x^2 + y^2 + z^2 + w^2 with x >= y >= 0, z >= 0 and w >= 0 such that x^2 + 8*y^2 + 16*z^2 is a",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:57:26"
+  },
+  "oeis-a218830.R1.H2": {
+   "id": "oeis-a218830.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A218830: Largest odd integer not of the form p+2q with p, q, p^2+4(2^n-1)q^2 all prime, or 0 if there would be no such upper bound.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:57:29"
+  },
+  "bondy-small-cycle-double-cover.R2.H2": {
+   "id": "bondy-small-cycle-double-cover.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Bondy's small cycle double cover conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:57:32"
+  },
+  "mo-262802.R1.H2": {
+   "id": "mo-262802.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Exponential diophantine equation system",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:57:41"
+  },
+  "PerfectNumbers.odd_perfect_number.lower_bound.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1": {
+   "id": "PerfectNumbers.odd_perfect_number.lower_bound.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of PerfectNumbers.odd_perfect_number.lower_bound.R1.H1.R1.H1.R1.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:58:02"
+  },
+  "OeisA238568.conjecture_4.R2.H2.R1.H2": {
+   "id": "OeisA238568.conjecture_4.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of OeisA238568.conjecture_4.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:58:05"
+  },
+  "oeis-a395528.R1.H2": {
+   "id": "oeis-a395528.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A395528: Triangle read by rows: T(n,k) is the number of unlabeled trees with n vertices and burning number k, for k = 1..ceiling(sqrt(n)).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:58:12"
+  },
+  "wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.R2.H2": {
+   "id": "wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Halperin conjecture on rational Serre spectral sequences of certain fibrations.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:58:14"
+  },
+  "opg-olsons-conjecture.R1.H2": {
+   "id": "opg-olsons-conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Olson's Conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:58:38"
+  },
+  "wp-more-than-seven-faces.R2.H1": {
+   "id": "wp-more-than-seven-faces.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Polyhedra with more than seven mutually adjacent faces",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:58:40"
+  },
+  "oeis-a235920.R1.H2": {
+   "id": "oeis-a235920.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A235920: Primes p with prime(p) - p + 1 and (p^2 - 1)/4 - prime(p) both prime.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:58:45"
+  },
+  "mo-468145.R1.H2": {
+   "id": "mo-468145.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Number of $F_p$-matrices ac=ca, bd = db , ad - da = cb - bc is polynomial in p ? (\"Manin matrix variety\" - normal ? Cohen\u2013Macaulay ? )",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "11:58:47"
+  },
+  "opg-intersecting-two-perfect-matchings.R2.H1": {
+   "id": "opg-intersecting-two-perfect-matchings.R2.H1",
+   "result": "none",
+   "title": "Step H1 of The intersection of two perfect matchings",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:12:47"
+  },
+  "OeisA255916.conjecture_3.R1.H1.R2.H3": {
+   "id": "OeisA255916.conjecture_3.R1.H1.R2.H3",
+   "result": "none",
+   "title": "Step H3 of OeisA255916.conjecture_3.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:12:55"
+  },
+  "oeis-a304525.R1.H1": {
+   "id": "oeis-a304525.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A304525: Star chromatic indices of complete graphs.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:12:59"
+  },
+  "OeisA153330.conjecture4.R3.H2.R1.H1": {
+   "id": "OeisA153330.conjecture4.R3.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of OeisA153330.conjecture4.R3.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:13:02"
+  },
+  "OeisA38771.conjecture2.R1.H2.R1.H1": {
+   "id": "OeisA38771.conjecture2.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of OeisA38771.conjecture2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:16:18"
+  },
+  "oeis-a193555.R1.H2": {
+   "id": "oeis-a193555.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A193555: Numerators of the squared radii of the smallest enclosing circles of n points with integer coordinates and distinct mutual distanc",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:16:21"
+  },
+  "opg-limiting-subsequence-sums-in-z-n-x-z-n.R3.H1.R1.H3": {
+   "id": "opg-limiting-subsequence-sums-in-z-n-x-z-n.R3.H1.R1.H3",
+   "result": "none",
+   "title": "Step H3 of opg-limiting-subsequence-sums-in-z-n-x-z-n.R3.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:16:25"
+  },
+  "mo-471583.R1.H2": {
+   "id": "mo-471583.R1.H2",
+   "result": "none",
+   "title": "Step H2 of On two \"versions\" of abc conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:16:34"
+  },
+  "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H2": {
+   "id": "oeis-a372030.R1.H1.R1.H2.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a372030.R1.H1.R1.H2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:16:55"
+  },
+  "Borsuk.borsuk_conjecture.four.R1.H1": {
+   "id": "Borsuk.borsuk_conjecture.four.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Borsuk's conjecture \u2014 four",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:16:57"
+  },
+  "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R1.H2.R3.H1.R1.H2.R1.H1": {
+   "id": "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R1.H2.R3.H1.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R1.H2.R3.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:17:06"
+  },
+  "opg-minimum-number-of-transitive-subtournaments-of-order-3-in-a-tournament.R2.H1": {
+   "id": "opg-minimum-number-of-transitive-subtournaments-of-order-3-in-a-tournament.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Minimum number of arc-disjoint transitive subtournaments of order 3 in a tournament",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:17:06"
+  },
+  "wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow.R1.H2.R1.H2.R1.H2": {
+   "id": "wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow.R1.H2.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:17:31"
+  },
+  "OeisA238585.conjecture_3.R1.H2.R1.H2": {
+   "id": "OeisA238585.conjecture_3.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of OeisA238585.conjecture_3.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:17:34"
+  },
+  "OeisA233566.conjecture_2.R1.H2": {
+   "id": "OeisA233566.conjecture_2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Number of primes $p < n$ such that $p \\phi(n - p) - 1$ is also prime \u2014 conjecture 2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:17:36"
+  },
+  "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R3.H2.R1.H1.R1.H1.R1.H4": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R3.H2.R1.H1.R1.H1.R1.H4",
+   "result": "none",
+   "title": "Step H4 of Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R3.H2.R1.H1.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:17:47"
+  },
+  "oeis-a154404.R1.H2": {
+   "id": "oeis-a154404.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A154404: Number of ways to express n as the sum of an odd prime, a positive Fibonacci number and a Catalan number.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:21:04"
+  },
+  "OeisA76495.conjecture.R2.H3.R1.H1.R1.H2.R1.H3.R1.H2": {
+   "id": "OeisA76495.conjecture.R2.H3.R1.H1.R1.H2.R1.H3.R1.H2",
+   "result": "none",
+   "title": "Step H2 of OeisA76495.conjecture.R2.H3.R1.H1.R1.H2.R1.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:21:07"
+  },
+  "oeis-a037063.R1.H1": {
+   "id": "oeis-a037063.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A037063: Smallest prime containing exactly n 5's.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:21:09"
+  },
+  "HyperperfectNumber.mccranie_odd_hyperperfect_conjecture.R1.H2.R1.H2.R1.H2": {
+   "id": "HyperperfectNumber.mccranie_odd_hyperperfect_conjecture.R1.H2.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of HyperperfectNumber.mccranie_odd_hyperperfect_conjecture.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:21:21"
+  },
+  "wp-fatou-conjecture.R2.H2": {
+   "id": "wp-fatou-conjecture.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Fatou conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:21:40"
+  },
+  "opg-domination-in-cubic-graphs.R2.H2.R2.H2": {
+   "id": "opg-domination-in-cubic-graphs.R2.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of opg-domination-in-cubic-graphs.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:21:42"
+  },
+  "oeis-a085495.R2.H2.R1.H2": {
+   "id": "oeis-a085495.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a085495.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:21:51"
+  },
+  "oeis-a350742.R1.H1.R2.H1": {
+   "id": "oeis-a350742.R1.H1.R2.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a350742.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:21:54"
+  },
+  "arxiv-2010.05775.R1.H2": {
+   "id": "arxiv-2010.05775.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Sums of four rational squares with certain restrictions",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:22:12"
+  },
+  "oeis-a285797.R1.H3": {
+   "id": "oeis-a285797.R1.H3",
+   "result": "none",
+   "title": "Step H3 of A285797: Number of ways to write n as an ordered sum of two numbers that are the product of an odd number of distinct primes.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:22:18"
+  },
+  "mo-444412.R1.H2": {
+   "id": "mo-444412.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Is 'weak' Strassen Conjecture true?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:23:15"
+  },
+  "MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area.R1.H1": {
+   "id": "MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area.R1.H1",
+   "result": "none",
+   "title": "Step H1 of MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:23:18"
+  },
+  "SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9.R1.H2": {
+   "id": "SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Sum of three cubes",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:36:19"
+  },
+  "mo-490214.R3.H2.R1.H1": {
+   "id": "mo-490214.R3.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of mo-490214.R3.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:36:23"
+  },
+  "oeis-a282561.R1.H2.R1.H4": {
+   "id": "oeis-a282561.R1.H2.R1.H4",
+   "result": "none",
+   "title": "Step H4 of oeis-a282561.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:36:26"
+  },
+  "Erdos564.erdos_564.R3.H2": {
+   "id": "Erdos564.erdos_564.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 564",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:36:29"
+  },
+  "Erdos665.erdos_665.R2.H1.R2.H3": {
+   "id": "Erdos665.erdos_665.R2.H1.R2.H3",
+   "result": "none",
+   "title": "Step H3 of Erdos665.erdos_665.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:44:57"
+  },
+  "Erdos852.erdos_852.parts.ii.R2.H2": {
+   "id": "Erdos852.erdos_852.parts.ii.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 852 \u2014 ii",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:45:06"
+  },
+  "mo-324100.R1.H2.R1.H2": {
+   "id": "mo-324100.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of mo-324100.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:45:09"
+  },
+  "mo-495431.R1.H2": {
+   "id": "mo-495431.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Are there infinitely many $A_4$-quartic fields of prime square discriminant?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:45:12"
+  },
+  "sierksma-tverberg-partitions-conjecture.R2.H1.R1.H1": {
+   "id": "sierksma-tverberg-partitions-conjecture.R2.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of sierksma-tverberg-partitions-conjecture.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:53:41"
+  },
+  "arxiv-2407.01198.R1.H2.R2.H2": {
+   "id": "arxiv-2407.01198.R1.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of arxiv-2407.01198.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:53:47"
+  },
+  "mo-268590.R2.H2.R2.H1": {
+   "id": "mo-268590.R2.H2.R2.H1",
+   "result": "none",
+   "title": "Step H1 of mo-268590.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:53:53"
+  },
+  "wp-chern-s-conjecture-affine-geometry.R1.H2": {
+   "id": "wp-chern-s-conjecture-affine-geometry.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Chern's conjecture (affine geometry)",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:53:57"
+  },
+  "Erdos138.erdos_138.variants.upper.R1.H2.R1.H1": {
+   "id": "Erdos138.erdos_138.variants.upper.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos138.erdos_138.variants.upper.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:57:16"
+  },
+  "OeisA38552.mod_24_of_isA038552.R1.H1.R1.H2.R1.H2": {
+   "id": "OeisA38552.mod_24_of_isA038552.R1.H1.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of OeisA38552.mod_24_of_isA038552.R1.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:57:18"
+  },
+  "mo-26890.R1.H3": {
+   "id": "mo-26890.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Is every k-edge-connected graph also k-trail-ordered?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:57:22"
+  },
+  "OeisA5258.conjecture.R2.H2": {
+   "id": "OeisA5258.conjecture.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Ap\u00e9ry numbers",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:57:31"
+  },
+  "oeis-a185023.R1.H1": {
+   "id": "oeis-a185023.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A185023: Number of steps to reach the number 1 of the map n -> n/3 if x==0 (mod 3), n -> (4n-1)/3 if x==1 (mod 3), n -> (4n+1)/3 if x==2 (m",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:57:51"
+  },
+  "wp-hilbert-arnold-problem.R1.H2.R1.H2": {
+   "id": "wp-hilbert-arnold-problem.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of wp-hilbert-arnold-problem.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:57:55"
+  },
+  "oeis-a262922.R3.H1.R1.H2": {
+   "id": "oeis-a262922.R3.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a262922.R3.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:57:57"
+  },
+  "oeis-a087790.R1.H2.R1.H2": {
+   "id": "oeis-a087790.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a087790.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:58:09"
+  },
+  "Erdos324.erdos_324.variants.quintic.R3.H1": {
+   "id": "Erdos324.erdos_324.variants.quintic.R3.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 324 \u2014 quintic",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:58:25"
+  },
+  "kolakoski-recurrent.R1.H1.R1.H2": {
+   "id": "kolakoski-recurrent.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of kolakoski-recurrent.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:58:26"
+  },
+  "wp-keating-snaith-conjecture.R1.H2": {
+   "id": "wp-keating-snaith-conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Keating\u2013Snaith conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:58:34"
+  },
+  "OeisA63880.mod_216_of_a.R2.H2": {
+   "id": "OeisA63880.mod_216_of_a.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Conjectures associated with A063880 \u2014 mod 216 of a",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "12:58:36"
+  },
+  "Erdos114.erdos_114.R1.H2": {
+   "id": "Erdos114.erdos_114.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 114",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:12:37"
+  },
+  "oeis-a213653.R2.H3": {
+   "id": "oeis-a213653.R2.H3",
+   "result": "none",
+   "title": "Step H3 of A213653: Least semiprime whose digital sum is n, or 0 if no such integer exists.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:12:55"
+  },
+  "Erdos668.erdos_668.parts.i.R1.H2": {
+   "id": "Erdos668.erdos_668.parts.i.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 668 \u2014 i",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:12:59"
+  },
+  "Erdos1192.erdos_1192.R2.H2": {
+   "id": "Erdos1192.erdos_1192.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 1192",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:13:01"
+  },
+  "oeis-a359795.R1.H2.R2.H2": {
+   "id": "oeis-a359795.R1.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a359795.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:16:08"
+  },
+  "PudlakFiniteDomain.up_no_complete_language.R3.H1": {
+   "id": "PudlakFiniteDomain.up_no_complete_language.R3.H1",
+   "result": "none",
+   "title": "Step H1 of UP has no complete language",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:16:11"
+  },
+  "wp-hodge-conjecture.R3.H2.R3.H1.R1.H1": {
+   "id": "wp-hodge-conjecture.R3.H2.R3.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of wp-hodge-conjecture.R3.H2.R3.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:16:17"
+  },
+  "aist-latin-square-imbalance-1-mod-3.R1.H2.R1.H2": {
+   "id": "aist-latin-square-imbalance-1-mod-3.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of aist-latin-square-imbalance-1-mod-3.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:16:20"
+  },
+  "oeis-a347228.R1.H2.R1.H2": {
+   "id": "oeis-a347228.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a347228.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:16:45"
+  },
+  "oeis-a391118.R1.H2": {
+   "id": "oeis-a391118.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A391118: Let Bn = {b1 < b2 < ...} be the set of those integers in [n, n^2] which have a divisor in (n, 2n). a(n) = max(b(i+1) - b_i).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:16:49"
+  },
+  "oeis-a342031.R1.H2": {
+   "id": "oeis-a342031.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A342031: Starts of runs of 5 consecutive numbers that have mutually distinct exponents in their prime factorization (A130091).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:16:54"
+  },
+  "wp-falconer-s-conjecture.R1.H2.R1.H1": {
+   "id": "wp-falconer-s-conjecture.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of wp-falconer-s-conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:17:00"
+  },
+  "oeis-a269304.R3.H2.R1.H1.R1.H2": {
+   "id": "oeis-a269304.R3.H2.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a269304.R3.H2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:17:20"
+  },
+  "oeis-a344620.R2.H2": {
+   "id": "oeis-a344620.R2.H2",
+   "result": "none",
+   "title": "Step H2 of A344620: Primes p such that there is no positive integer a with 2*a, a^2-1 and a^2+1 not only smaller than p but also quadratic residues mo",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:17:24"
+  },
+  "oeis-a250209.R2.H1.R1.H2.R1.H2": {
+   "id": "oeis-a250209.R2.H1.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a250209.R2.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:17:27"
+  },
+  "Erdos835.johnson_chromaticNumber.R2.H1": {
+   "id": "Erdos835.johnson_chromaticNumber.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 835 \u2014 johnson chromaticNumber",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:17:31"
+  },
+  "mo-212093.R2.H1": {
+   "id": "mo-212093.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Does the proof of Conjectures B and D of Hardy and Littlewood have any implication on the generalized Riemann hypothesis they used?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:31:25"
+  },
+  "oeis-a127441.R1.H2": {
+   "id": "oeis-a127441.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A127441: Numbers n such that between n and n+sqrt(n) there are no primes.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:31:31"
+  },
+  "oeis-a346308.R2.H3.R1.H1": {
+   "id": "oeis-a346308.R2.H3.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a346308.R2.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:31:34"
+  },
+  "mo-301662.R1.H2": {
+   "id": "mo-301662.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Are all the numbers $\\pi(n^2)/n^2\\ (n=1,2,3,\\ldots)$ pairwise distinct?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:31:37"
+  },
+  "oeis-a122537.R2.H3": {
+   "id": "oeis-a122537.R2.H3",
+   "result": "none",
+   "title": "Step H3 of A122537: a(1) = 1; for n>1, a(n) is smallest number greater than a(n-1), divisible by n and not equal to any a(i)+a(j) with i and j <= n-1.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:34:58"
+  },
+  "oeis-a324385.R1.H1.R1.H2": {
+   "id": "oeis-a324385.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a324385.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:35:01"
+  },
+  "mo-515272.R1.H2": {
+   "id": "mo-515272.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Is the real accumulation set of zeros of a polynomial recurrence always semialgebraic?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:35:05"
+  },
+  "riemannZeta.simple_prop_one_hundred.R1.H1.R2.H3": {
+   "id": "riemannZeta.simple_prop_one_hundred.R1.H1.R2.H3",
+   "result": "none",
+   "title": "Step H3 of riemannZeta.simple_prop_one_hundred.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:35:08"
+  },
+  "Erdos342.erdos_342.parts.iii.R1.H2.R2.H2.R1.H1": {
+   "id": "Erdos342.erdos_342.parts.iii.R1.H2.R2.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos342.erdos_342.parts.iii.R1.H2.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:35:34"
+  },
+  "oeis-a027833.R2.H2": {
+   "id": "oeis-a027833.R2.H2",
+   "result": "none",
+   "title": "Step H2 of A027833: Distances between successive 2's in sequence A001223 of differences between consecutive primes.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:35:35"
+  },
+  "mo-128865.R1.H1": {
+   "id": "mo-128865.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Can one characterize amenable groups with $C_G(x)$ cyclic for all $x\\neq 1$?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:35:39"
+  },
+  "Erdos461.erdos_461.R1.H1.R1.H3": {
+   "id": "Erdos461.erdos_461.R1.H1.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Erdos461.erdos_461.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:35:50"
+  },
+  "aist-three-mols-order-10.R1.H2.R1.H1.R1.H1": {
+   "id": "aist-three-mols-order-10.R1.H2.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of aist-three-mols-order-10.R1.H2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:36:05"
+  },
+  "CunninghamChain.infinitely_many_firstKind_chains.R2.H1.R2.H2": {
+   "id": "CunninghamChain.infinitely_many_firstKind_chains.R2.H1.R2.H2",
+   "result": "none",
+   "title": "Step H2 of CunninghamChain.infinitely_many_firstKind_chains.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:36:09"
+  },
+  "arxiv-2511.18952.R3.H1.R1.H2": {
+   "id": "arxiv-2511.18952.R3.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of arxiv-2511.18952.R3.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:36:14"
+  },
+  "oeis-a303601.R1.H2": {
+   "id": "oeis-a303601.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A303601: Number of ways to write n as a*(a+1)/2 + b*(b+1)/2 + Bell(k) + Bell(m) with 0 <= a <= b and 0 < k <= m, where Bell(k) denotes the ",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:36:18"
+  },
+  "oeis-a113889.R1.H2": {
+   "id": "oeis-a113889.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A113889: Smallest prime of the form: all sevens followed by prime(n); a(n) > prime(n); or 0 if no such prime exists.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:55:27"
+  },
+  "Erdos64.erdos_64.R2.H1.R1.H1": {
+   "id": "Erdos64.erdos_64.R2.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos64.erdos_64.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:55:33"
+  },
+  "oeis-a064708.R1.H1": {
+   "id": "oeis-a064708.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A064708: Initial term of run of (at least) n consecutive numbers with just 2 distinct prime factors.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:55:37"
+  },
+  "wpc-restriction-conjecture.R2.H2": {
+   "id": "wpc-restriction-conjecture.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Stein's Fourier restriction conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:55:40"
+  },
+  "OeisA255916.conjecture_3.R1.H1.R3.H2": {
+   "id": "OeisA255916.conjecture_3.R1.H1.R3.H2",
+   "result": "none",
+   "title": "Step H2 of OeisA255916.conjecture_3.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:58:55"
+  },
+  "oeis-a118072.R1.H2.R1.H2": {
+   "id": "oeis-a118072.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a118072.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:58:57"
+  },
+  "e-erdos-girth.R1.H2": {
+   "id": "e-erdos-girth.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s girth conjecture (lower bound for spanners)",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:59:02"
+  },
+  "mo-196319.R2.H2.R1.H2": {
+   "id": "mo-196319.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of mo-196319.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:59:15"
+  },
+  "opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2.R2.H1.R1.H2": {
+   "id": "opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2.R2.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:59:26"
+  },
+  "mo-379789.R1.H1.R1.H2": {
+   "id": "mo-379789.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of mo-379789.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:59:33"
+  },
+  "Erdos64.erdos_64.R3.H1": {
+   "id": "Erdos64.erdos_64.R3.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 64",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:59:40"
+  },
+  "Hadamard.HadamardConjecture.R2.H2.R1.H2": {
+   "id": "Hadamard.HadamardConjecture.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Hadamard.HadamardConjecture.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "13:59:48"
+  },
+  "oeis-a246907.R1.H2.R1.H3": {
+   "id": "oeis-a246907.R1.H2.R1.H3",
+   "result": "none",
+   "title": "Step H3 of oeis-a246907.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:00:04"
+  },
+  "WeierstrassCurve.Affine.Rat.weakBSD.R3.H4.R1.H1.R1.H2": {
+   "id": "WeierstrassCurve.Affine.Rat.weakBSD.R3.H4.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of WeierstrassCurve.Affine.Rat.weakBSD.R3.H4.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:00:09"
+  },
+  "wp-hadwiger-conjecture.R1.H2.R2.H2": {
+   "id": "wp-hadwiger-conjecture.R1.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of wp-hadwiger-conjecture.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:00:11"
+  },
+  "oeis-a340274.R1.H2.R1.H2.R1.H2": {
+   "id": "oeis-a340274.R1.H2.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a340274.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:00:15"
+  },
+  "Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H1.R1.H1.R1.H2.R1.H2": {
+   "id": "Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H1.R1.H1.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H1.R1.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:08:54"
+  },
+  "arxiv-2104.12281.R2.H1": {
+   "id": "arxiv-2104.12281.R2.H1",
+   "result": "none",
+   "title": "Step H1 of On groups of finite upper rank",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:08:55"
+  },
+  "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R2.H1.R1.H2": {
+   "id": "MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R2.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:08:59"
+  },
+  "oeis-a347755.R1.H2": {
+   "id": "oeis-a347755.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A347755: Least k that does not appear in A347113(m), 1 <= m <= n.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:09:02"
+  },
+  "Erdos889.erdos_889.variants.general.R1.H1": {
+   "id": "Erdos889.erdos_889.variants.general.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 889 \u2014 general",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:12:25"
+  },
+  "opg-coloring-and-immersion.R1.H2": {
+   "id": "opg-coloring-and-immersion.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Coloring and immersion",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:12:28"
+  },
+  "vizing-independence-critical-graphs.R1.H1.R1.H2": {
+   "id": "vizing-independence-critical-graphs.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of vizing-independence-critical-graphs.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:12:37"
+  },
+  "NavierStokes.navier_stokes_existence_and_smoothness_R3.R1.H2.R1.H2.R1.H1": {
+   "id": "NavierStokes.navier_stokes_existence_and_smoothness_R3.R1.H2.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of NavierStokes.navier_stokes_existence_and_smoothness_R3.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:12:40"
+  },
+  "Erdos120.erdos_120.R2.H2": {
+   "id": "Erdos120.erdos_120.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 120",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:12:59"
+  },
+  "oeis-a074777.R1.H1.R1.H2": {
+   "id": "oeis-a074777.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a074777.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:13:05"
+  },
+  "wp-quantum-unique-ergodicity-conjecture.R2.H1.R1.H1": {
+   "id": "wp-quantum-unique-ergodicity-conjecture.R2.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of wp-quantum-unique-ergodicity-conjecture.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:13:13"
+  },
+  "Erdos7.erdos_7.R1.H1.R2.H1": {
+   "id": "Erdos7.erdos_7.R1.H1.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos7.erdos_7.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:13:19"
+  },
+  "OeisA219838.conjecture_1.R1.H2": {
+   "id": "OeisA219838.conjecture_1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Partitions of $n$ into $x + y$ with $(xy)^2 + xy + 1$ prime \u2014 conjecture 1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:13:35"
+  },
+  "oeis-a199307.R2.H3": {
+   "id": "oeis-a199307.R2.H3",
+   "result": "none",
+   "title": "Step H3 of A199307: Primes of the form 4*k^3 + 1.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:13:40"
+  },
+  "arxiv-1808.09719.R1.H2": {
+   "id": "arxiv-1808.09719.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Testing the transcendence conjectures of a modular involution of the real line and its continued fraction statistics",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:13:46"
+  },
+  "Erdos78.erdos_78.R2.H2.R2.H2": {
+   "id": "Erdos78.erdos_78.R2.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos78.erdos_78.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:13:46"
+  },
+  "oeis-a144104.R1.H2.R1.H1": {
+   "id": "oeis-a144104.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a144104.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:27:52"
+  },
+  "mo-249258.R1.H2.R1.H1": {
+   "id": "mo-249258.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of mo-249258.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:27:56"
+  },
+  "mo-104444.R2.H2": {
+   "id": "mo-104444.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Small geometric progression modulo N",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:27:58"
+  },
+  "OeisA1157.conjecture.R2.H1.R1.H2.R1.H2": {
+   "id": "OeisA1157.conjecture.R2.H1.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of OeisA1157.conjecture.R2.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:28:00"
+  },
+  "Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H2.R1.H1": {
+   "id": "Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:31:22"
+  },
+  "OeisA103151.conjecture.R1.H2.R1.H2.R1.H2": {
+   "id": "OeisA103151.conjecture.R1.H2.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of OeisA103151.conjecture.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:31:25"
+  },
+  "Erdos49.erdos_49.variants.primes_maximal.R1.H1": {
+   "id": "Erdos49.erdos_49.variants.primes_maximal.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 49 \u2014 primes maximal",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:31:31"
+  },
+  "opg-monochromatoc-reachability-in-arc-colored-digraphs.R2.H1.R3.H2": {
+   "id": "opg-monochromatoc-reachability-in-arc-colored-digraphs.R2.H1.R3.H2",
+   "result": "none",
+   "title": "Step H2 of opg-monochromatoc-reachability-in-arc-colored-digraphs.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:31:34"
+  },
+  "Erdos829.erdos_829.R1.H2": {
+   "id": "Erdos829.erdos_829.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 829 (open).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:42:41"
+  },
+  "Erdos128.erdos_128.R3.H1.R3.H1": {
+   "id": "Erdos128.erdos_128.R3.H1.R3.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos128.erdos_128.R3.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:42:46"
+  },
+  "wpc-mumford-tate-conjecture.R1.H1": {
+   "id": "wpc-mumford-tate-conjecture.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Mumford\u2013Tate conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:42:55"
+  },
+  "opg-seymours-self-minor-conjecture.R4.H1": {
+   "id": "opg-seymours-self-minor-conjecture.R4.H1",
+   "result": "none",
+   "title": "Step H1 of Seymour's self-minor conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:42:57"
+  },
+  "Erdos89.erdos_89.R3.H2.R2.H2": {
+   "id": "Erdos89.erdos_89.R3.H2.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos89.erdos_89.R3.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:56:49"
+  },
+  "mo-501888.R2.H2": {
+   "id": "mo-501888.R2.H2",
+   "result": "none",
+   "title": "Step H2 of How to solve Diophantine equations with deleted digits",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:56:51"
+  },
+  "mo-475478.R1.H2": {
+   "id": "mo-475478.R1.H2",
+   "result": "none",
+   "title": "Step H2 of An $m$-positivity conjecture related to bivariate Jacobi-Trudi matrices",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:56:54"
+  },
+  "mo-91350.R1.H2.R1.H1": {
+   "id": "mo-91350.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of mo-91350.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "14:56:57"
+  },
+  "LamLitt.lam_litt.variants.omega_integrality_implies_algebraicity.R2.H1": {
+   "id": "LamLitt.lam_litt.variants.omega_integrality_implies_algebraicity.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Lam--Litt conjecture \u2014 omega integrality implies algebraicity",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:00:21"
+  },
+  "oeis-a350768.R2.H1.R1.H1": {
+   "id": "oeis-a350768.R2.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a350768.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:00:23"
+  },
+  "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H1.R2.H1.R1.H2.R1.H1": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H1.R2.H1.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H1.R2.H1.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:00:24"
+  },
+  "mo-429059.R1.H2": {
+   "id": "mo-429059.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Average of $\\lambda(n+1)$ for $n$ smooth, or smooth-and-rough? What follows?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:00:47"
+  },
+  "Erdos930.erdos_930.R2.H1": {
+   "id": "Erdos930.erdos_930.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 930",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:00:51"
+  },
+  "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3": {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3",
+   "result": "none",
+   "title": "Step H3 of Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H2.R1.H1.R1.H1.R1.H4",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:00:52"
+  },
+  "wp-dade-s-conjecture.R1.H2": {
+   "id": "wp-dade-s-conjecture.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Dade's conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:01:14"
+  },
+  "mse-2161989.R2.H2": {
+   "id": "mse-2161989.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Can we prove this conjecture concerning Pell equations?",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:01:17"
+  },
+  "aist-latin-square-imbalance-1-mod-3.R1.H2": {
+   "id": "aist-latin-square-imbalance-1-mod-3.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Minimum imbalance of Latin squares of order n \u2261 1 (mod 3)",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:01:24"
+  },
+  "oeis-a364969.R1.H2.R1.H1.R2.H2": {
+   "id": "oeis-a364969.R1.H2.R1.H1.R2.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a364969.R1.H2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:01:32"
+  },
+  "arxiv-2403.17783.R3.H1": {
+   "id": "arxiv-2403.17783.R3.H1",
+   "result": "none",
+   "title": "Step H1 of Intersecting subsets in finite permutation groups",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:01:44"
+  },
+  "OeisA182126.conjecture2.R1.H2.R2.H1": {
+   "id": "OeisA182126.conjecture2.R1.H2.R2.H1",
+   "result": "none",
+   "title": "Step H1 of OeisA182126.conjecture2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:01:49"
+  },
+  "Erdos382.erdos_382.parts.i.R2.H2.R1.H2": {
+   "id": "Erdos382.erdos_382.parts.i.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos382.erdos_382.parts.i.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:01:53"
+  },
+  "OeisA160324.conjecture4.R1.H1": {
+   "id": "OeisA160324.conjecture4.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers \u2014 conjecture4",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:10:21"
+  },
+  "wpc-mumford-tate-conjecture.R1.H1.R3.H2.R1.H2": {
+   "id": "wpc-mumford-tate-conjecture.R1.H1.R3.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of wpc-mumford-tate-conjecture.R1.H1.R3.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:10:24"
+  },
+  "oeis-a275471.R1.H1": {
+   "id": "oeis-a275471.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A275471: Number of ordered ways to write n as 4^k*(1+x^2+y^2)+z^2, where k,x,y,z are nonnegative integers with x <= y and x == y (mod 2).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:10:27"
+  },
+  "RiemannZetaMoments.moment_isEquiv.R2.H1.R1.H1": {
+   "id": "RiemannZetaMoments.moment_isEquiv.R2.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of RiemannZetaMoments.moment_isEquiv.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:10:30"
+  },
+  "oeis-a346211.R1.H2": {
+   "id": "oeis-a346211.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A346211: Numbers m such that abs(K(m+1) - K(m)) = 1, where K(m) = A002034(m) is the Kempner function.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:19:07"
+  },
+  "oeis-a214294.R2.H2": {
+   "id": "oeis-a214294.R2.H2",
+   "result": "none",
+   "title": "Step H2 of A214294: The maximum number of V-pentominoes covering the cells of square n X n.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:19:10"
+  },
+  "wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected.R1.H1.R1.H2": {
+   "id": "wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:19:13"
+  },
+  "Green43.green_43.variants.alon_peres.R2.H2": {
+   "id": "Green43.green_43.variants.alon_peres.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Ben Green's Open Problem 43 \u2014 alon peres",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:19:16"
+  },
+  "oeis-a279612.R2.H2": {
+   "id": "oeis-a279612.R2.H2",
+   "result": "none",
+   "title": "Step H2 of A279612: Number of ways to write n = x^2 + y^2 + z^2 + w^2 with x + 2*y - 2*z a power of 4 (including 4^0 = 1), where x,y,z,w are nonnegati",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:22:35"
+  },
+  "mo-203696.R1.H1.R1.H1.R1.H2": {
+   "id": "mo-203696.R1.H1.R1.H1.R1.H2",
+   "result": "none",
+   "title": "Step H2 of mo-203696.R1.H1.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:22:37"
+  },
+  "oeis-a061357.R2.H2.R1.H2": {
+   "id": "oeis-a061357.R2.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a061357.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:22:44"
+  },
+  "mse-4977548.R1.H2.R1.H2": {
+   "id": "mse-4977548.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of mse-4977548.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:22:52"
+  },
+  "oeis-a235919.R1.H2": {
+   "id": "oeis-a235919.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A235919: a(n) = |{0 < k < n - 2: p = prime(k) + phi(n-k)/2, prime(p) - p + 1 and (p^2 - 1)/4 - prime(p) are all prime}|, where phi(.) is Eu",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:23:07"
+  },
+  "oeis-a105018.R1.H1": {
+   "id": "oeis-a105018.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A105018: Indices of the irregular primes.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:23:14"
+  },
+  "arxiv-2605.04792.R1.H2": {
+   "id": "arxiv-2605.04792.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Statistics of the Genus Number of $S_3 \\times C_q$ and $D_4$-fields",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:23:19"
+  },
+  "oeis-a094405.R1.H2": {
+   "id": "oeis-a094405.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A094405: a(1) = 1; a(n) = (sum of previous terms) mod n.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:23:30"
+  },
+  "oeis-a219157.R1.H2": {
+   "id": "oeis-a219157.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A219157: Number of prime pairs {p,q} with p>q and p-2,q+2 also prime such that p+(1+mod(-n,6))q=n if n is not congruent to 2 mod 6, and p-q",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:23:43"
+  },
+  "oeis-a007675.R1.H1": {
+   "id": "oeis-a007675.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A007675: Numbers m such that m, m+1 and m+2 are squarefree.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:23:49"
+  },
+  "wpc-vp-vs-vnp.R2.H3.R1.H2": {
+   "id": "wpc-vp-vs-vnp.R2.H3.R1.H2",
+   "result": "none",
+   "title": "Step H2 of wpc-vp-vs-vnp.R2.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:23:54"
+  },
+  "OeisA281976.conjecture.R1.H1": {
+   "id": "OeisA281976.conjecture.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Zhi-Wei Sun's Conjecture (A281976)",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:23:56"
+  },
+  "oeis-a238509.R1.H3": {
+   "id": "oeis-a238509.R1.H3",
+   "result": "none",
+   "title": "Step H3 of A238509: a(n) = |{0 < k < n: p(n) + p(k) - 1 is prime}|, where p(.) is the partition function (A000041).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:27:10"
+  },
+  "oeis-a251360.R1.H2": {
+   "id": "oeis-a251360.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A251360: Numbers k such that k is the concatenation of prime factors of pi(k), in increasing order.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:27:13"
+  },
+  "oeis-a340274.R1.H2.R1.H1": {
+   "id": "oeis-a340274.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of oeis-a340274.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:27:16"
+  },
+  "wpc-evasiveness-conjecture.R1.H1.R1.H3.R1.H1": {
+   "id": "wpc-evasiveness-conjecture.R1.H1.R1.H3.R1.H1",
+   "result": "none",
+   "title": "Step H1 of wpc-evasiveness-conjecture.R1.H1.R1.H3",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:27:28"
+  },
+  "arxiv-1905.07494.R1.H2": {
+   "id": "arxiv-1905.07494.R1.H2",
+   "result": "none",
+   "title": "Step H2 of On groups in which Engel sinks are cyclic",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:27:42"
+  },
+  "oeis-a002620.R2.H2": {
+   "id": "oeis-a002620.R2.H2",
+   "result": "none",
+   "title": "Step H2 of A002620: Quarter-squares: a(n) = floor(n/2)*ceiling(n/2). Equivalently, a(n) = floor(n^2/4).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:27:52"
+  },
+  "Erdos19.erdos_19.R1.H1.R3.H2.R1.H2": {
+   "id": "Erdos19.erdos_19.R1.H1.R3.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos19.erdos_19.R1.H1.R3.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:27:59"
+  },
+  "oeis-a303821.R1.H2": {
+   "id": "oeis-a303821.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A303821: Number of ways to write 2*n as p + 2^x + 5^y, where p is a prime, and x and y are nonnegative integers.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:28:04"
+  },
+  "oeis-a078719.R1.H2": {
+   "id": "oeis-a078719.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A078719: Number of odd terms among n, f(n), f(f(n)), ...., 1 for the Collatz function (that is, until reaching \"1\" for the first time), or ",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:28:20"
+  },
+  "Erdos1083.erdos_1083.R2.H2.R1.H2.R1.H2": {
+   "id": "Erdos1083.erdos_1083.R2.H2.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1083.erdos_1083.R2.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:28:25"
+  },
+  "Erdos241.erdos_241.R1.H2.R3.H2": {
+   "id": "Erdos241.erdos_241.R1.H2.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos241.erdos_241.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:28:27"
+  },
+  "oeis-a005434.R1.H1": {
+   "id": "oeis-a005434.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A005434: Number of distinct autocorrelations of binary words of length n.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:28:32"
+  },
+  "Erdos1020.erdos_1020.R1.H2.R3.H2": {
+   "id": "Erdos1020.erdos_1020.R1.H2.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Erdos1020.erdos_1020.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:31:58"
+  },
+  "arxiv-2511.03668.R3.H2": {
+   "id": "arxiv-2511.03668.R3.H2",
+   "result": "none",
+   "title": "Step H2 of Borsuk's conjecture for two-distance sets and its equivalent formulation for graphs",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:32:01"
+  },
+  "Mathoverflow75792.complexity_two_pow.R2.H2": {
+   "id": "Mathoverflow75792.complexity_two_pow.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Mathoverflow 75792 \u2014 complexity two pow",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:32:06"
+  },
+  "oeis-a373633.R1.H3": {
+   "id": "oeis-a373633.R1.H3",
+   "result": "none",
+   "title": "Step H3 of A373633: Positive integers that cannot be written as a sum of a practical number and a 15-gonal number.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:32:08"
+  },
+  "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices.R1.H1": {
+   "id": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Shanks's asymptotic conjecture for maximal prime gaps \u2014 record indices",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:32:33"
+  },
+  "wp-unknotting-problem.R1.H1": {
+   "id": "wp-unknotting-problem.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Unknotting problem",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:32:36"
+  },
+  "OeisA7468.conjecture.R1.H2.R1.H2.R2.H1": {
+   "id": "OeisA7468.conjecture.R1.H2.R1.H2.R2.H1",
+   "result": "none",
+   "title": "Step H1 of OeisA7468.conjecture.R1.H2.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:32:39"
+  },
+  "mo-261273.R2.H2": {
+   "id": "mo-261273.R2.H2",
+   "result": "none",
+   "title": "Step H2 of Graph gadget related to uniquely hamiltionian regular graphs",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:32:47"
+  },
+  "mo-346737.R2.H1": {
+   "id": "mo-346737.R2.H1",
+   "result": "none",
+   "title": "Step H1 of Constructibility of LCTs of graded sequence of ideals from symbolic powers",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:33:10"
+  },
+  "arxiv-2203.16439.R1.H4": {
+   "id": "arxiv-2203.16439.R1.H4",
+   "result": "none",
+   "title": "Step H4 of Self-dual Hadamard bent sequences",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:33:13"
+  },
+  "oeis-a347865.R1.H2.R1.H2": {
+   "id": "oeis-a347865.R1.H2.R1.H2",
+   "result": "none",
+   "title": "Step H2 of oeis-a347865.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:33:16"
+  },
+  "Erdos770.erdos_770.parts.ii.R1.H2": {
+   "id": "Erdos770.erdos_770.parts.ii.R1.H2",
+   "result": "none",
+   "title": "Step H2 of Erd\u0151s Problem 770 \u2014 ii",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:33:17"
+  },
+  "OeisA233544.conjecture_1.R1.H1": {
+   "id": "OeisA233544.conjecture_1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Representations $n = k^2 + m$ ($0 < k^2 \\le m$) with $\\sigma(k^2) + \\phi(m)$ prime \u2014 conjecture 1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:41:54"
+  },
+  "oeis-a230223.R1.H2": {
+   "id": "oeis-a230223.R1.H2",
+   "result": "none",
+   "title": "Step H2 of A230223: Primes p such that 3*p-4, 3*p-10, and 3*p-14 are all prime.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:41:58"
+  },
+  "Erdos50.erdos_50.R3.H1": {
+   "id": "Erdos50.erdos_50.R3.H1",
+   "result": "none",
+   "title": "Step H1 of Erd\u0151s Problem 50 \u2014 erdos 50",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:42:00"
+  },
+  "oeis-a391251.R2.H2": {
+   "id": "oeis-a391251.R2.H2",
+   "result": "none",
+   "title": "Step H2 of A391251: Numbers k such that the square of Stern polynomial B(k,x) is also a Stern polynomial.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "15:42:05"
+  },
+  "oeis-a373490.R2.H1.R2.H2": {
+   "id": "oeis-a373490.R2.H1.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of oeis-a373490.R2.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "18:17:21",
+   "draft": true
+  },
+  "oeis-a321576.R2.H2": {
+   "id": "oeis-a321576.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of A321576: a(n) is the smallest b > 1 such that b^n - (b-1)^n has all divisors d == 1 (mod n).",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "18:48:57",
+   "draft": true
+  },
+  "oeis-a254130.R1.H2": {
+   "id": "oeis-a254130.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of A254130: Numbers whose factorials are exclusionary: numbers n such that n and n! have no digits in common.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "17:45:16",
+   "draft": true
+  },
+  "Erdos295.erdos_295.R2.H2": {
+   "id": "Erdos295.erdos_295.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Erd\u0151s Problem 295 \u2014 erdos 295",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "17:43:47",
+   "draft": true
+  },
+  "Erdos695.erdos_695.R1.H2.R1.H1": {
+   "id": "Erdos695.erdos_695.R1.H2.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Erdos695.erdos_695.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "19:39:36",
+   "draft": true
+  },
+  "Green68.green_68.variants.blocking_set.R2.H2": {
+   "id": "Green68.green_68.variants.blocking_set.R2.H2",
+   "result": "draft",
+   "title": "Step H2 of Ben Green's Open Problem 68 \u2014 blocking set",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "18:09:42",
+   "draft": true
+  },
+  "oeis-a273929.R1.H1": {
+   "id": "oeis-a273929.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of A273929: Numbers that are congruent to {5, 6, 7} mod 8 and are squarefree.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "20:40:46",
+   "draft": true
+  },
+  "OeisA262824.conjecture_1.R2.H2.R1.H2": {
+   "id": "OeisA262824.conjecture_1.R2.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of OeisA262824.conjecture_1.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "21:02:51",
+   "draft": true
+  },
+  "Erdos687.erdos_687.parts.iii.R2.H2.R1.H2": {
+   "id": "Erdos687.erdos_687.parts.iii.R2.H2.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Erdos687.erdos_687.parts.iii.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "21:36:56",
+   "draft": true
+  },
+  "Erdos50.erdos_50.R2.H2.R1.H1": {
+   "id": "Erdos50.erdos_50.R2.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Erdos50.erdos_50.R2.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "19:52:29"
+  },
+  "oeis-a337648.R1.H1": {
+   "id": "oeis-a337648.R1.H1",
+   "result": "none",
+   "title": "Step H1 of A337648: Odd primes p such that the first term in A336957 that is divisible by p is 2*p.",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "20:53:40"
+  },
+  "Erdos357.erdos_357.parts.i.R1.H1.R1.H2": {
+   "id": "Erdos357.erdos_357.parts.i.R1.H1.R1.H2",
+   "result": "draft",
+   "title": "Step H2 of Erdos357.erdos_357.parts.i.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "23:14:29",
+   "draft": true
+  },
+  "wp-selberg-s-1-4-conjecture.R1.H1": {
+   "id": "wp-selberg-s-1-4-conjecture.R1.H1",
+   "result": "draft",
+   "title": "Step H1 of Selberg's 1/4 conjecture",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "21:52:26",
+   "draft": true
+  },
+  "Rule30.centerColumn_frequency_half.R1.H2.R1.H1": {
+   "id": "Rule30.centerColumn_frequency_half.R1.H2.R1.H1",
+   "result": "none",
+   "title": "Step H1 of Rule30.centerColumn_frequency_half.R1.H2",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "22:46:47"
+  },
+  "OeisA237348.conjecture_2.R1.H1.R1.H1": {
+   "id": "OeisA237348.conjecture_2.R1.H1.R1.H1",
+   "result": "none",
+   "title": "Step H1 of OeisA237348.conjecture_2.R1.H1",
+   "kind": "step",
+   "model": "free/deepseek-v4.1-flash-1214",
+   "ts": "23:37:32"
   }
  }
 }

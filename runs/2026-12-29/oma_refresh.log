@@ -7,3 +7,32 @@
 03:00:45 updated: oma-check 0e6ad88c5 -> 41c032a4c (hourly, 43s)
 04:00:28 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected 'acknowledgments'
 04:00:28 WARNING: failed: fetch failed and origin/main == HEAD 41c032a4c (hourly, 27s)
+05:03:10 WARNING: blob backfill attempt 1 rc=124, missing=878: [timeout after 150s; git process tree killed]
+05:03:10 WARNING: failed: could not download 878 missing blob(s) for 3ff4141ed (GitHub 429/network?); checkout left at 41c032a4c (hourly, 188s)
+06:02:53 WARNING: blob backfill attempt 1 rc=124, missing=1267: [timeout after 150s; git process tree killed]
+06:02:53 WARNING: failed: could not download 1267 missing blob(s) for 4a9176f78 (GitHub 429/network?); checkout left at 41c032a4c (hourly, 171s)
+07:00:27 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected 'acknowledgments'
+07:01:06 WARNING: blob backfill attempt 1 rc=128, missing=1267: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected 'packfile' fatal: could not fetch ecf370db5f9aa8a3dd592a516aee30c238410622 from promisor remote
+07:01:40 WARNING: blob backfill attempt 2 rc=128, missing=1267: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected 'packfile' fatal: could not fetch ecf370db5f9aa8a3dd592a516aee30c238410622 from promisor remote
+07:04:23 WARNING: blob backfill attempt 3 rc=124, missing=1267: [timeout after 150s; git process tree killed]
+07:04:23 WARNING: failed: could not download 1267 missing blob(s) for 4a9176f78 (GitHub 429/network?); checkout left at 41c032a4c (hourly, 261s)
+08:03:01 WARNING: blob backfill attempt 1 rc=124, missing=2470: [timeout after 150s; git process tree killed]
+08:03:01 WARNING: failed: could not download 2470 missing blob(s) for ef762b15d (GitHub 429/network?); checkout left at 41c032a4c (hourly, 179s)
+09:01:51 updated: oma-check 41c032a4c -> afa4d8f4f (hourly, 109s)
+10:00:21 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected 'acknowledgments'
+10:00:21 WARNING: failed: fetch failed and origin/main == HEAD afa4d8f4f (hourly, 19s)
+11:00:47 updated: oma-check afa4d8f4f -> 41ca57667 (hourly, 45s)
+12:00:28 updated: oma-check 41ca57667 -> 0536c3e79 (hourly, 26s)
+13:00:29 updated: oma-check 0536c3e79 -> 12aaadeb3 (hourly, 28s)
+14:00:40 updated: oma-check 12aaadeb3 -> 36898c9a8 (hourly, 39s)
+15:00:28 updated: oma-check f63a1605b -> 72015952e (hourly, 26s)
+16:01:03 WARNING: blob backfill attempt 1 rc=128, missing=668: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected 'packfile' fatal: could not fetch e46c7a1d783edd806cdfe0f50d6e8e70b0c2e1ed from promisor remote
+16:01:44 updated: oma-check 72015952e -> d4cc81261 (hourly, 102s)
+17:00:56 updated: oma-check d4cc81261 -> 2be200eda (hourly, 54s)
+18:00:12 WARNING: git fetch rc=128: error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429 fatal: expected flush after ref listing
+18:00:12 WARNING: failed: fetch failed and origin/main == HEAD 2be200eda (hourly, 10s)
+19:01:34 updated: oma-check 2be200eda -> 16fae4813 (hourly, 92s)
+20:01:40 updated: oma-check 16fae4813 -> c356b5298 (hourly, 99s)
+21:01:10 updated: oma-check c356b5298 -> 0da719936 (hourly, 68s)
+22:00:46 updated: oma-check 0da719936 -> 223c2478d (hourly, 45s)
+23:00:36 updated: oma-check 223c2478d -> f654c3d34 (hourly, 34s)

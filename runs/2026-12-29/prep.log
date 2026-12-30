@@ -1,0 +1,7 @@
+14:45:01 === lts_prep start ===
+14:45:02 quarantined 61 untracked proof file(s) to C:\Users\PHILIP~1\flint-agent\lts\backup\oma_check_untracked_20261229_144502
+14:45:28 oma-check synced to origin/main
+14:45:28 oma-check HEAD=f63a1605b098 fc HEAD=9097e2f90e66 (upstreamCommit match)
+14:46:01 found 0 candidate tractable problems; validating briefs & lint for top 8...
+14:46:01 wrote 0 problems to C:\Users\PHILIP~1\flint-agent\lts\daily_queue.json
+14:46:01 === lts_prep end ===
